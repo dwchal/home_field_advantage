@@ -1332,3 +1332,18 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824919,2026-06-04,MLB,2026,Atlanta Braves,Toronto Blue Jays,2,7,False
 825076,2026-06-04,MLB,2026,Arizona Diamondbacks,Los Angeles Dodgers,3,2,False
 2025030412,2026-06-04,NHL,20252026,Carolina Hurricanes,Vegas Golden Knights,4,3,False
+822810,2026-06-05,MLB,2026,Toronto Blue Jays,Baltimore Orioles,3,13,False
+822892,2026-06-05,MLB,2026,Texas Rangers,Cleveland Guardians,3,2,False
+823049,2026-06-05,MLB,2026,St. Louis Cardinals,Cincinnati Reds,10,3,False
+823293,2026-06-05,MLB,2026,San Diego Padres,New York Mets,0,5,False
+823455,2026-06-05,MLB,2026,Philadelphia Phillies,Chicago White Sox,8,6,False
+823538,2026-06-05,MLB,2026,New York Yankees,Boston Red Sox,3,5,False
+823699,2026-06-05,MLB,2026,Minnesota Twins,Kansas City Royals,5,3,False
+823860,2026-06-05,MLB,2026,Miami Marlins,Tampa Bay Rays,0,6,False
+823943,2026-06-05,MLB,2026,Los Angeles Dodgers,Los Angeles Angels,1,0,False
+824186,2026-06-05,MLB,2026,Houston Astros,Athletics,5,1,False
+824271,2026-06-05,MLB,2026,Detroit Tigers,Seattle Mariners,7,3,False
+824350,2026-06-05,MLB,2026,Colorado Rockies,Milwaukee Brewers,7,9,False
+824673,2026-06-05,MLB,2026,Chicago Cubs,San Francisco Giants,3,18,False
+824914,2026-06-05,MLB,2026,Atlanta Braves,Pittsburgh Pirates,6,3,False
+825073,2026-06-05,MLB,2026,Arizona Diamondbacks,Washington Nationals,1,14,False
