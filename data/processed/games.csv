@@ -1424,3 +1424,18 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824346,2026-06-11,MLB,2026,Colorado Rockies,Chicago Cubs,3,9,False
 824827,2026-06-11,MLB,2026,Baltimore Orioles,Seattle Mariners,7,5,False
 2025030415,2026-06-11,NHL,20252026,Carolina Hurricanes,Vegas Golden Knights,4,2,False
+822726,2026-06-12,MLB,2026,Washington Nationals,Seattle Mariners,2,10,False
+822803,2026-06-12,MLB,2026,Toronto Blue Jays,New York Yankees,8,5,False
+823211,2026-06-12,MLB,2026,San Francisco Giants,Chicago Cubs,1,5,False
+823370,2026-06-12,MLB,2026,Pittsburgh Pirates,Miami Marlins,3,8,False
+823617,2026-06-12,MLB,2026,New York Mets,Atlanta Braves,7,5,False
+823695,2026-06-12,MLB,2026,Minnesota Twins,St. Louis Cardinals,9,8,False
+823778,2026-06-12,MLB,2026,Milwaukee Brewers,Philadelphia Phillies,6,0,False
+824020,2026-06-12,MLB,2026,Los Angeles Angels,Tampa Bay Rays,4,3,False
+824102,2026-06-12,MLB,2026,Kansas City Royals,Houston Astros,8,10,False
+824425,2026-06-12,MLB,2026,Cleveland Guardians,Detroit Tigers,3,2,False
+824507,2026-06-12,MLB,2026,Cincinnati Reds,Arizona Diamondbacks,2,5,False
+824588,2026-06-12,MLB,2026,Chicago White Sox,Los Angeles Dodgers,8,2,False
+824752,2026-06-12,MLB,2026,Boston Red Sox,Texas Rangers,10,1,False
+824826,2026-06-12,MLB,2026,Baltimore Orioles,San Diego Padres,7,3,False
+824997,2026-06-12,MLB,2026,Athletics,Colorado Rockies,6,4,False
