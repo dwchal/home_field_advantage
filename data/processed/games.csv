@@ -1491,6 +1491,20 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824504,2026-06-16,MLB,2026,Cincinnati Reds,New York Mets,5,3,False
 824667,2026-06-16,MLB,2026,Chicago Cubs,Colorado Rockies,2,5,False
 824750,2026-06-16,MLB,2026,Boston Red Sox,Toronto Blue Jays,1,6,False
-824912,2026-06-16,MLB,2026,Atlanta Braves,San Francisco Giants,2,3,False
+824912,2026-06-16,MLB,2026,Atlanta Braves,San Francisco Giants,2,7,False
 824991,2026-06-16,MLB,2026,Athletics,Pittsburgh Pirates,5,6,False
 825070,2026-06-16,MLB,2026,Arizona Diamondbacks,Los Angeles Angels,0,7,False
+822721,2026-06-17,MLB,2026,Washington Nationals,Kansas City Royals,2,6,False
+823044,2026-06-17,MLB,2026,St. Louis Cardinals,San Diego Padres,1,6,False
+823127,2026-06-17,MLB,2026,Seattle Mariners,Baltimore Orioles,3,5,False
+823450,2026-06-17,MLB,2026,Philadelphia Phillies,Miami Marlins,4,12,False
+823536,2026-06-17,MLB,2026,New York Yankees,Chicago White Sox,10,5,False
+823774,2026-06-17,MLB,2026,Milwaukee Brewers,Cleveland Guardians,9,4,False
+823940,2026-06-17,MLB,2026,Los Angeles Dodgers,Tampa Bay Rays,5,4,False
+824178,2026-06-17,MLB,2026,Houston Astros,Detroit Tigers,4,2,False
+824503,2026-06-17,MLB,2026,Cincinnati Reds,New York Mets,1,9,False
+824668,2026-06-17,MLB,2026,Chicago Cubs,Colorado Rockies,8,6,False
+824746,2026-06-17,MLB,2026,Boston Red Sox,Toronto Blue Jays,0,3,False
+824913,2026-06-17,MLB,2026,Atlanta Braves,San Francisco Giants,5,7,False
+824992,2026-06-17,MLB,2026,Athletics,Pittsburgh Pirates,4,12,False
+825072,2026-06-17,MLB,2026,Arizona Diamondbacks,Los Angeles Angels,8,1,False
