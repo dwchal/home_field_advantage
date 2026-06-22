@@ -1544,3 +1544,17 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824909,2026-06-20,MLB,2026,Atlanta Braves,Milwaukee Brewers,4,3,False
 824988,2026-06-20,MLB,2026,Athletics,Los Angeles Angels,0,7,False
 825068,2026-06-20,MLB,2026,Arizona Diamondbacks,Minnesota Twins,8,16,False
+822883,2026-06-21,MLB,2026,Texas Rangers,San Diego Padres,4,3,False
+822968,2026-06-21,MLB,2026,Tampa Bay Rays,Washington Nationals,4,3,False
+823123,2026-06-21,MLB,2026,Seattle Mariners,Boston Red Sox,3,1,False
+823449,2026-06-21,MLB,2026,Philadelphia Phillies,New York Mets,6,2,False
+823531,2026-06-21,MLB,2026,New York Yankees,Cincinnati Reds,1,4,False
+823852,2026-06-21,MLB,2026,Miami Marlins,San Francisco Giants,2,1,False
+823934,2026-06-21,MLB,2026,Los Angeles Dodgers,Baltimore Orioles,1,12,False
+824095,2026-06-21,MLB,2026,Kansas City Royals,St. Louis Cardinals,10,12,False
+824177,2026-06-21,MLB,2026,Houston Astros,Cleveland Guardians,2,1,False
+824260,2026-06-21,MLB,2026,Detroit Tigers,Chicago White Sox,5,4,False
+824343,2026-06-21,MLB,2026,Colorado Rockies,Pittsburgh Pirates,6,8,False
+824908,2026-06-21,MLB,2026,Atlanta Braves,Milwaukee Brewers,4,9,False
+824987,2026-06-21,MLB,2026,Athletics,Los Angeles Angels,7,9,False
+825067,2026-06-21,MLB,2026,Arizona Diamondbacks,Minnesota Twins,2,4,False
