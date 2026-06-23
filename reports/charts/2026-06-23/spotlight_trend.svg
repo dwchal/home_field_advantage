@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="system-ui, -apple-system, sans-serif" font-size="12">
+<rect width="760" height="360" fill="white"/>
+<text x="380.0" y="22" text-anchor="middle" font-size="16" font-weight="600">Season-to-date Home Win % (Spotlight Teams)</text>
+<line x1="60" y1="310.0" x2="560" y2="310.0" stroke="#eee"/>
+<text x="54" y="314.0" text-anchor="end" fill="#666">0%</text>
+<line x1="60" y1="242.5" x2="560" y2="242.5" stroke="#eee"/>
+<text x="54" y="246.5" text-anchor="end" fill="#666">25%</text>
+<line x1="60" y1="175.0" x2="560" y2="175.0" stroke="#eee"/>
+<text x="54" y="179.0" text-anchor="end" fill="#666">50%</text>
+<line x1="60" y1="107.5" x2="560" y2="107.5" stroke="#eee"/>
+<text x="54" y="111.5" text-anchor="end" fill="#666">75%</text>
+<line x1="60" y1="40.0" x2="560" y2="40.0" stroke="#eee"/>
+<text x="54" y="44.0" text-anchor="end" fill="#666">100%</text>
+<line x1="60.0" y1="310" x2="60.0" y2="314" stroke="#999"/>
+<text x="60.0" y="328" text-anchor="middle" fill="#666">2025-09-14</text>
+<line x1="185.0" y1="310" x2="185.0" y2="314" stroke="#999"/>
+<text x="185.0" y="328" text-anchor="middle" fill="#666">2025-11-23</text>
+<line x1="310.0" y1="310" x2="310.0" y2="314" stroke="#999"/>
+<text x="310.0" y="328" text-anchor="middle" fill="#666">2026-02-01</text>
+<line x1="435.0" y1="310" x2="435.0" y2="314" stroke="#999"/>
+<text x="435.0" y="328" text-anchor="middle" fill="#666">2026-04-13</text>
+<line x1="560.0" y1="310" x2="560.0" y2="314" stroke="#999"/>
+<text x="560.0" y="328" text-anchor="middle" fill="#666">2026-06-22</text>
+<line x1="60" y1="40" x2="60" y2="310" stroke="#444"/>
+<line x1="60" y1="310" x2="560" y2="310" stroke="#444"/>
+<line x1="60" y1="175.0" x2="560" y2="175.0" stroke="#bbb" stroke-dasharray="4,4"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2" points="134.7,40.0 136.5,175.0 140.1,220.0"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="2" points="417.7,40.0 419.4,175.0 421.2,220.0 423.0,175.0 424.8,148.0 426.5,130.0 428.3,117.1 435.4,107.5 437.2,100.0 439.0,121.0 442.6,138.2 444.3,152.5 446.1,164.6 460.4,155.7 462.1,166.0 463.9,175.0 465.7,167.1 467.5,175.0 469.3,182.1 471.0,175.0 487.0,168.6 488.8,175.0 490.6,169.1 492.4,175.0 494.2,180.4 495.9,175.0 497.7,170.0 499.5,175.0 501.3,170.3 522.6,166.0 524.4,161.9 526.2,166.6 528.0,170.9 529.8,167.1 531.5,171.1 533.3,175.0 542.2,171.4 544.0,175.0 545.8,171.5 560.0,175.0"/>
+<polyline fill="none" stroke="#2ca02c" stroke-width="2" points="61.8,310.0 72.5,175.0 122.3,220.0 159.6,242.5 172.1,256.0 209.5,220.0 241.5,194.3 259.3,175.0"/>
+<polyline fill="none" stroke="#d62728" stroke-width="2" points="417.7,40.0 419.4,40.0 421.2,40.0 423.0,107.5 424.8,94.0 426.5,130.0 435.4,117.1 437.2,141.2 439.0,130.0 440.8,148.0 442.6,138.2 444.3,152.5 446.1,143.8 460.4,155.7 462.1,166.0 463.9,175.0 465.7,182.9 467.5,175.0 469.3,167.9 471.0,161.5 487.0,155.7 488.8,162.7 490.6,157.4 492.4,163.8 494.2,169.6 495.9,175.0 510.2,170.0 512.0,165.4 513.7,170.3 515.5,175.0 517.3,170.6 519.1,166.6 520.9,162.7 536.9,167.1 538.6,163.4 540.4,167.5 542.2,171.4 544.0,167.9 545.8,171.5"/>
+<polyline fill="none" stroke="#9467bd" stroke-width="2" points="60.0,310.0 109.8,175.0 136.5,220.0 147.2,175.0 172.1,148.0 197.0,175.0 225.5,155.7 261.1,141.2 275.3,160.0"/>
+<rect x="576" y="31" width="12" height="12" fill="#1f77b4"/>
+<text x="594" y="41" fill="#333">Minnesota Timberwolves</text>
+<rect x="576" y="51" width="12" height="12" fill="#ff7f0e"/>
+<text x="594" y="61" fill="#333">Minnesota Twins</text>
+<rect x="576" y="71" width="12" height="12" fill="#2ca02c"/>
+<text x="594" y="81" fill="#333">Minnesota Vikings</text>
+<rect x="576" y="91" width="12" height="12" fill="#d62728"/>
+<text x="594" y="101" fill="#333">Pittsburgh Pirates</text>
+<rect x="576" y="111" width="12" height="12" fill="#9467bd"/>
+<text x="594" y="121" fill="#333">Pittsburgh Steelers</text>
+</svg>
