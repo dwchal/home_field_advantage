@@ -1570,3 +1570,18 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824344,2026-06-22,MLB,2026,Colorado Rockies,Boston Red Sox,3,2,False
 824502,2026-06-22,MLB,2026,Cincinnati Reds,Milwaukee Brewers,1,2,False
 824585,2026-06-22,MLB,2026,Chicago White Sox,Cleveland Guardians,6,5,False
+822718,2026-06-23,MLB,2026,Washington Nationals,Philadelphia Phillies,9,14,False
+822799,2026-06-23,MLB,2026,Toronto Blue Jays,Houston Astros,7,9,False
+822963,2026-06-23,MLB,2026,Tampa Bay Rays,Kansas City Royals,5,12,False
+823043,2026-06-23,MLB,2026,St. Louis Cardinals,Arizona Diamondbacks,3,4,False
+823210,2026-06-23,MLB,2026,San Francisco Giants,Athletics,3,1,False
+823286,2026-06-23,MLB,2026,San Diego Padres,Atlanta Braves,7,6,False
+823365,2026-06-23,MLB,2026,Pittsburgh Pirates,Seattle Mariners,2,3,False
+823614,2026-06-23,MLB,2026,New York Mets,Chicago Cubs,6,9,False
+823690,2026-06-23,MLB,2026,Minnesota Twins,Los Angeles Dodgers,3,12,False
+823849,2026-06-23,MLB,2026,Miami Marlins,Texas Rangers,6,4,False
+824017,2026-06-23,MLB,2026,Los Angeles Angels,Baltimore Orioles,5,1,False
+824262,2026-06-23,MLB,2026,Detroit Tigers,New York Yankees,3,4,False
+824340,2026-06-23,MLB,2026,Colorado Rockies,Boston Red Sox,2,5,False
+824501,2026-06-23,MLB,2026,Cincinnati Reds,Milwaukee Brewers,0,2,False
+824584,2026-06-23,MLB,2026,Chicago White Sox,Cleveland Guardians,2,1,False
