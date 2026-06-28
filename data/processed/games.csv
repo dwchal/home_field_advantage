@@ -1624,3 +1624,18 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824582,2026-06-26,MLB,2026,Chicago White Sox,Kansas City Royals,22,1,False
 824743,2026-06-26,MLB,2026,Boston Red Sox,New York Yankees,6,1,False
 824824,2026-06-26,MLB,2026,Baltimore Orioles,Washington Nationals,3,1,False
+822794,2026-06-27,MLB,2026,Toronto Blue Jays,Texas Rangers,4,7,False
+822960,2026-06-27,MLB,2026,Tampa Bay Rays,Arizona Diamondbacks,4,2,False
+823038,2026-06-27,MLB,2026,St. Louis Cardinals,Miami Marlins,1,5,False
+823207,2026-06-27,MLB,2026,San Francisco Giants,Atlanta Braves,5,0,False
+823283,2026-06-27,MLB,2026,San Diego Padres,Los Angeles Dodgers,3,15,False
+823364,2026-06-27,MLB,2026,Pittsburgh Pirates,Cincinnati Reds,7,9,False
+823609,2026-06-27,MLB,2026,New York Mets,Philadelphia Phillies,6,2,False
+823689,2026-06-27,MLB,2026,Minnesota Twins,Colorado Rockies,5,8,False
+823770,2026-06-27,MLB,2026,Milwaukee Brewers,Chicago Cubs,2,8,False
+824015,2026-06-27,MLB,2026,Los Angeles Angels,Athletics,5,2,False
+824257,2026-06-27,MLB,2026,Detroit Tigers,Houston Astros,6,8,False
+824421,2026-06-27,MLB,2026,Cleveland Guardians,Seattle Mariners,4,3,False
+824581,2026-06-27,MLB,2026,Chicago White Sox,Kansas City Royals,2,1,False
+824745,2026-06-27,MLB,2026,Boston Red Sox,New York Yankees,4,1,False
+824825,2026-06-27,MLB,2026,Baltimore Orioles,Washington Nationals,3,4,False
