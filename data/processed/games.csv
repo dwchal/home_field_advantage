@@ -1654,3 +1654,16 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824580,2026-06-28,MLB,2026,Chicago White Sox,Kansas City Royals,4,5,False
 824744,2026-06-28,MLB,2026,Boston Red Sox,New York Yankees,5,4,False
 824821,2026-06-28,MLB,2026,Baltimore Orioles,Washington Nationals,4,6,False
+822792,2026-06-29,MLB,2026,Toronto Blue Jays,New York Mets,2,1,False
+823121,2026-06-29,MLB,2026,Seattle Mariners,Los Angeles Angels,6,2,False
+823444,2026-06-29,MLB,2026,Philadelphia Phillies,Pittsburgh Pirates,7,11,False
+823529,2026-06-29,MLB,2026,New York Yankees,Detroit Tigers,3,7,False
+823771,2026-06-29,MLB,2026,Milwaukee Brewers,Cincinnati Reds,5,3,False
+824176,2026-06-29,MLB,2026,Houston Astros,Minnesota Twins,4,5,False
+824339,2026-06-29,MLB,2026,Colorado Rockies,Miami Marlins,7,10,False
+824420,2026-06-29,MLB,2026,Cleveland Guardians,Texas Rangers,3,6,False
+824662,2026-06-29,MLB,2026,Chicago Cubs,San Diego Padres,3,2,False
+824741,2026-06-29,MLB,2026,Boston Red Sox,Washington Nationals,6,3,False
+824822,2026-06-29,MLB,2026,Baltimore Orioles,Chicago White Sox,2,8,False
+824986,2026-06-29,MLB,2026,Athletics,Los Angeles Dodgers,4,9,False
+825065,2026-06-29,MLB,2026,Arizona Diamondbacks,San Francisco Giants,5,4,False
