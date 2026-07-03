@@ -1696,3 +1696,12 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824905,2026-07-01,MLB,2026,Atlanta Braves,St. Louis Cardinals,5,1,False
 824985,2026-07-01,MLB,2026,Athletics,Los Angeles Dodgers,7,1,False
 825064,2026-07-01,MLB,2026,Arizona Diamondbacks,San Francisco Giants,4,6,False
+822884,2026-07-02,MLB,2026,Texas Rangers,Detroit Tigers,10,4,False
+823119,2026-07-02,MLB,2026,Seattle Mariners,Los Angeles Angels,1,0,False
+823442,2026-07-02,MLB,2026,Philadelphia Phillies,Pittsburgh Pirates,1,6,False
+823765,2026-07-02,MLB,2026,Milwaukee Brewers,Cincinnati Reds,2,7,False
+823935,2026-07-02,MLB,2026,Los Angeles Dodgers,San Diego Padres,12,7,False
+824093,2026-07-02,MLB,2026,Kansas City Royals,Tampa Bay Rays,2,5,False
+824335,2026-07-02,MLB,2026,Colorado Rockies,Miami Marlins,14,4,False
+824416,2026-07-02,MLB,2026,Cleveland Guardians,Chicago White Sox,6,5,False
+824906,2026-07-02,MLB,2026,Atlanta Braves,St. Louis Cardinals,5,11,False
