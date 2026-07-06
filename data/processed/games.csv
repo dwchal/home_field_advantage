@@ -1733,3 +1733,18 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824903,2026-07-04,MLB,2026,Atlanta Braves,New York Mets,14,3,False
 824983,2026-07-04,MLB,2026,Athletics,Miami Marlins,2,7,False
 825063,2026-07-04,MLB,2026,Arizona Diamondbacks,Milwaukee Brewers,4,3,False
+822715,2026-07-05,MLB,2026,Washington Nationals,Pittsburgh Pirates,5,11,False
+822879,2026-07-05,MLB,2026,Texas Rangers,Detroit Tigers,3,6,False
+823117,2026-07-05,MLB,2026,Seattle Mariners,Toronto Blue Jays,4,0,False
+823525,2026-07-05,MLB,2026,New York Yankees,Minnesota Twins,1,6,False
+823931,2026-07-05,MLB,2026,Los Angeles Dodgers,San Diego Padres,2,5,False
+824010,2026-07-05,MLB,2026,Los Angeles Angels,Boston Red Sox,5,7,False
+824091,2026-07-05,MLB,2026,Kansas City Royals,Philadelphia Phillies,5,2,False
+824172,2026-07-05,MLB,2026,Houston Astros,Tampa Bay Rays,2,0,False
+824333,2026-07-05,MLB,2026,Colorado Rockies,San Francisco Giants,7,6,False
+824413,2026-07-05,MLB,2026,Cleveland Guardians,Chicago White Sox,6,7,False
+824497,2026-07-05,MLB,2026,Cincinnati Reds,Baltimore Orioles,3,2,False
+824656,2026-07-05,MLB,2026,Chicago Cubs,St. Louis Cardinals,6,4,False
+824902,2026-07-05,MLB,2026,Atlanta Braves,New York Mets,9,10,False
+824980,2026-07-05,MLB,2026,Athletics,Miami Marlins,8,9,False
+825061,2026-07-05,MLB,2026,Arizona Diamondbacks,Milwaukee Brewers,2,3,False
