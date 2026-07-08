@@ -1756,3 +1756,19 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 823930,2026-07-06,MLB,2026,Los Angeles Dodgers,Colorado Rockies,8,7,False
 824089,2026-07-06,MLB,2026,Kansas City Royals,Philadelphia Phillies,15,1,False
 824900,2026-07-06,MLB,2026,Atlanta Braves,New York Mets,6,7,False
+822713,2026-07-07,MLB,2026,Washington Nationals,Houston Astros,3,6,False
+822881,2026-07-07,MLB,2026,Texas Rangers,Los Angeles Angels,8,3,False
+822956,2026-07-07,MLB,2026,Tampa Bay Rays,New York Yankees,6,4,False
+823035,2026-07-07,MLB,2026,St. Louis Cardinals,Milwaukee Brewers,2,10,False
+823062,2026-07-07,MLB,2026,St. Louis Cardinals,Milwaukee Brewers,3,4,False
+823203,2026-07-07,MLB,2026,San Francisco Giants,Toronto Blue Jays,3,9,False
+823280,2026-07-07,MLB,2026,San Diego Padres,Arizona Diamondbacks,4,1,False
+823361,2026-07-07,MLB,2026,Pittsburgh Pirates,Atlanta Braves,12,4,False
+823607,2026-07-07,MLB,2026,New York Mets,Kansas City Royals,12,16,False
+823687,2026-07-07,MLB,2026,Minnesota Twins,Cleveland Guardians,3,1,False
+823847,2026-07-07,MLB,2026,Miami Marlins,Seattle Mariners,6,5,False
+823929,2026-07-07,MLB,2026,Los Angeles Dodgers,Colorado Rockies,3,4,False
+824254,2026-07-07,MLB,2026,Detroit Tigers,Athletics,6,2,False
+824495,2026-07-07,MLB,2026,Cincinnati Reds,Philadelphia Phillies,1,4,False
+824579,2026-07-07,MLB,2026,Chicago White Sox,Boston Red Sox,1,8,False
+824820,2026-07-07,MLB,2026,Baltimore Orioles,Chicago Cubs,2,5,False
