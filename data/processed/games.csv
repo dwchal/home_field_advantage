@@ -1846,3 +1846,17 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824574,2026-07-12,MLB,2026,Chicago White Sox,Athletics,9,1,False
 824814,2026-07-12,MLB,2026,Baltimore Orioles,Kansas City Royals,8,2,False
 823440,2026-07-16,MLB,2026,Philadelphia Phillies,New York Mets,1,4,False
+822789,2026-07-17,MLB,2026,Toronto Blue Jays,Chicago White Sox,4,12,False
+823115,2026-07-17,MLB,2026,Seattle Mariners,San Francisco Giants,0,7,False
+823524,2026-07-17,MLB,2026,New York Yankees,Los Angeles Dodgers,1,2,False
+823766,2026-07-17,MLB,2026,Milwaukee Brewers,Miami Marlins,2,1,False
+824009,2026-07-17,MLB,2026,Los Angeles Angels,Detroit Tigers,1,2,False
+824090,2026-07-17,MLB,2026,Kansas City Royals,San Diego Padres,7,6,False
+824170,2026-07-17,MLB,2026,Houston Astros,Baltimore Orioles,2,3,False
+824332,2026-07-17,MLB,2026,Colorado Rockies,Cincinnati Reds,2,7,False
+824655,2026-07-17,MLB,2026,Chicago Cubs,Minnesota Twins,2,5,False
+824737,2026-07-17,MLB,2026,Boston Red Sox,Tampa Bay Rays,5,3,False
+824766,2026-07-17,MLB,2026,Boston Red Sox,Tampa Bay Rays,10,0,False
+824901,2026-07-17,MLB,2026,Atlanta Braves,Texas Rangers,15,1,False
+824981,2026-07-17,MLB,2026,Athletics,Washington Nationals,4,23,False
+825060,2026-07-17,MLB,2026,Arizona Diamondbacks,St. Louis Cardinals,4,5,False
