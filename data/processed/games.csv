@@ -1860,3 +1860,18 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824901,2026-07-17,MLB,2026,Atlanta Braves,Texas Rangers,15,1,False
 824981,2026-07-17,MLB,2026,Athletics,Washington Nationals,4,23,False
 825060,2026-07-17,MLB,2026,Arizona Diamondbacks,St. Louis Cardinals,4,5,False
+822790,2026-07-18,MLB,2026,Toronto Blue Jays,Chicago White Sox,1,0,False
+823116,2026-07-18,MLB,2026,Seattle Mariners,San Francisco Giants,4,3,False
+823441,2026-07-18,MLB,2026,Philadelphia Phillies,New York Mets,6,1,False
+823763,2026-07-18,MLB,2026,Milwaukee Brewers,Miami Marlins,8,6,False
+824008,2026-07-18,MLB,2026,Los Angeles Angels,Detroit Tigers,0,7,False
+824088,2026-07-18,MLB,2026,Kansas City Royals,San Diego Padres,6,1,False
+824169,2026-07-18,MLB,2026,Houston Astros,Baltimore Orioles,2,4,False
+824331,2026-07-18,MLB,2026,Colorado Rockies,Cincinnati Reds,10,3,False
+824412,2026-07-18,MLB,2026,Cleveland Guardians,Pittsburgh Pirates,5,3,False
+824414,2026-07-18,MLB,2026,Cleveland Guardians,Pittsburgh Pirates,1,7,False
+824657,2026-07-18,MLB,2026,Chicago Cubs,Minnesota Twins,6,2,False
+824738,2026-07-18,MLB,2026,Boston Red Sox,Tampa Bay Rays,7,6,False
+824899,2026-07-18,MLB,2026,Atlanta Braves,Texas Rangers,6,7,False
+824979,2026-07-18,MLB,2026,Athletics,Washington Nationals,15,1,False
+825059,2026-07-18,MLB,2026,Arizona Diamondbacks,St. Louis Cardinals,5,3,False
