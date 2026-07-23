@@ -1919,3 +1919,20 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824652,2026-07-21,MLB,2026,Chicago Cubs,Detroit Tigers,11,2,False
 824895,2026-07-21,MLB,2026,Atlanta Braves,San Diego Padres,3,8,False
 825056,2026-07-21,MLB,2026,Arizona Diamondbacks,Athletics,6,5,False
+822784,2026-07-22,MLB,2026,Toronto Blue Jays,Tampa Bay Rays,2,4,False
+822873,2026-07-22,MLB,2026,Texas Rangers,Chicago White Sox,2,4,False
+823110,2026-07-22,MLB,2026,Seattle Mariners,Cincinnati Reds,3,5,False
+823438,2026-07-22,MLB,2026,Philadelphia Phillies,Los Angeles Dodgers,5,9,False
+823518,2026-07-22,MLB,2026,New York Yankees,Pittsburgh Pirates,3,5,False
+823519,2026-07-22,MLB,2026,New York Yankees,Pittsburgh Pirates,2,0,False
+823761,2026-07-22,MLB,2026,Milwaukee Brewers,New York Mets,4,3,False
+824004,2026-07-22,MLB,2026,Los Angeles Angels,St. Louis Cardinals,0,1,False
+824083,2026-07-22,MLB,2026,Kansas City Royals,San Francisco Giants,5,4,False
+824166,2026-07-22,MLB,2026,Houston Astros,Miami Marlins,5,2,False
+824327,2026-07-22,MLB,2026,Colorado Rockies,Washington Nationals,0,8,False
+824408,2026-07-22,MLB,2026,Cleveland Guardians,Minnesota Twins,6,10,False
+824650,2026-07-22,MLB,2026,Chicago Cubs,Detroit Tigers,1,5,False
+824732,2026-07-22,MLB,2026,Boston Red Sox,Baltimore Orioles,1,5,False
+824735,2026-07-22,MLB,2026,Boston Red Sox,Baltimore Orioles,6,3,False
+824896,2026-07-22,MLB,2026,Atlanta Braves,San Diego Padres,7,6,False
+825055,2026-07-22,MLB,2026,Arizona Diamondbacks,Athletics,15,5,False
