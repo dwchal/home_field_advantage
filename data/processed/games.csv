@@ -1971,3 +1971,18 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824571,2026-07-25,MLB,2026,Chicago White Sox,Houston Astros,1,4,False
 824734,2026-07-25,MLB,2026,Boston Red Sox,Toronto Blue Jays,0,6,False
 824811,2026-07-25,MLB,2026,Baltimore Orioles,Atlanta Braves,3,2,False
+822706,2026-07-26,MLB,2026,Washington Nationals,Arizona Diamondbacks,10,7,False
+822870,2026-07-26,MLB,2026,Texas Rangers,Seattle Mariners,4,6,False
+822950,2026-07-26,MLB,2026,Tampa Bay Rays,Cleveland Guardians,1,0,False
+823028,2026-07-26,MLB,2026,St. Louis Cardinals,Cincinnati Reds,3,5,False
+823194,2026-07-26,MLB,2026,San Francisco Giants,Los Angeles Angels,3,4,False
+823354,2026-07-26,MLB,2026,Pittsburgh Pirates,Chicago Cubs,8,7,False
+823433,2026-07-26,MLB,2026,Philadelphia Phillies,New York Yankees,11,4,False
+823599,2026-07-26,MLB,2026,New York Mets,Los Angeles Dodgers,8,3,False
+823678,2026-07-26,MLB,2026,Minnesota Twins,Athletics,11,8,False
+823755,2026-07-26,MLB,2026,Milwaukee Brewers,Colorado Rockies,11,2,False
+823840,2026-07-26,MLB,2026,Miami Marlins,San Diego Padres,3,5,False
+824246,2026-07-26,MLB,2026,Detroit Tigers,Kansas City Royals,4,5,False
+824572,2026-07-26,MLB,2026,Chicago White Sox,Houston Astros,12,3,False
+824730,2026-07-26,MLB,2026,Boston Red Sox,Toronto Blue Jays,6,1,False
+824810,2026-07-26,MLB,2026,Baltimore Orioles,Atlanta Braves,2,3,False
