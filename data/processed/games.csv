@@ -2068,3 +2068,18 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824808,2026-08-01,MLB,2026,Baltimore Orioles,Philadelphia Phillies,0,5,False
 824890,2026-08-01,MLB,2026,Atlanta Braves,Washington Nationals,8,3,False
 824972,2026-08-01,MLB,2026,Athletics,Detroit Tigers,6,8,False
+822783,2026-08-02,MLB,2026,Toronto Blue Jays,St. Louis Cardinals,1,5,False
+822943,2026-08-02,MLB,2026,Tampa Bay Rays,Chicago White Sox,1,9,False
+823107,2026-08-02,MLB,2026,Seattle Mariners,Minnesota Twins,7,6,False
+823270,2026-08-02,MLB,2026,San Diego Padres,San Francisco Giants,5,4,False
+823592,2026-08-02,MLB,2026,New York Mets,Miami Marlins,0,2,False
+823919,2026-08-02,MLB,2026,Los Angeles Dodgers,Boston Red Sox,4,8,False
+823996,2026-08-02,MLB,2026,Los Angeles Angels,Milwaukee Brewers,3,0,False
+824163,2026-08-02,MLB,2026,Houston Astros,Texas Rangers,7,3,False
+824323,2026-08-02,MLB,2026,Colorado Rockies,Kansas City Royals,8,1,False
+824404,2026-08-02,MLB,2026,Cleveland Guardians,Arizona Diamondbacks,5,0,False
+824483,2026-08-02,MLB,2026,Cincinnati Reds,Pittsburgh Pirates,10,2,False
+824648,2026-08-02,MLB,2026,Chicago Cubs,New York Yankees,1,2,False
+824807,2026-08-02,MLB,2026,Baltimore Orioles,Philadelphia Phillies,0,8,False
+824891,2026-08-02,MLB,2026,Atlanta Braves,Washington Nationals,4,2,False
+824971,2026-08-02,MLB,2026,Athletics,Detroit Tigers,0,11,False
