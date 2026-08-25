@@ -2365,3 +2365,13 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824720,2026-08-23,MLB,2026,Boston Red Sox,San Francisco Giants,5,4,False
 824799,2026-08-23,MLB,2026,Baltimore Orioles,Tampa Bay Rays,1,3,False
 825043,2026-08-23,MLB,2026,Arizona Diamondbacks,Cincinnati Reds,5,3,False
+822695,2026-08-24,MLB,2026,Washington Nationals,Colorado Rockies,13,3,False
+823097,2026-08-24,MLB,2026,Seattle Mariners,Philadelphia Phillies,9,2,False
+823183,2026-08-24,MLB,2026,San Francisco Giants,Cincinnati Reds,5,0,False
+823260,2026-08-24,MLB,2026,San Diego Padres,Pittsburgh Pirates,2,3,False
+823828,2026-08-24,MLB,2026,Miami Marlins,Boston Red Sox,2,4,False
+823992,2026-08-24,MLB,2026,Los Angeles Angels,Cleveland Guardians,2,4,False
+824235,2026-08-24,MLB,2026,Detroit Tigers,Tampa Bay Rays,1,4,False
+824557,2026-08-24,MLB,2026,Chicago White Sox,Texas Rangers,2,11,False
+824964,2026-08-24,MLB,2026,Athletics,Minnesota Twins,6,9,False
+825041,2026-08-24,MLB,2026,Arizona Diamondbacks,Chicago Cubs,0,7,False
