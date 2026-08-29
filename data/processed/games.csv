@@ -2412,3 +2412,18 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 823503,2026-08-27,MLB,2026,New York Yankees,Houston Astros,1,5,False
 823581,2026-08-27,MLB,2026,New York Mets,Milwaukee Brewers,2,8,False
 824879,2026-08-27,MLB,2026,Atlanta Braves,Los Angeles Dodgers,1,0,False
+822691,2026-08-28,MLB,2026,Washington Nationals,Miami Marlins,9,2,False
+822769,2026-08-28,MLB,2026,Toronto Blue Jays,Seattle Mariners,8,1,False
+822935,2026-08-28,MLB,2026,Tampa Bay Rays,San Diego Padres,9,4,False
+823013,2026-08-28,MLB,2026,St. Louis Cardinals,Pittsburgh Pirates,4,1,False
+823178,2026-08-28,MLB,2026,San Francisco Giants,Arizona Diamondbacks,6,10,False
+823504,2026-08-28,MLB,2026,New York Yankees,Boston Red Sox,1,0,False
+823583,2026-08-28,MLB,2026,New York Mets,Houston Astros,1,3,False
+823666,2026-08-28,MLB,2026,Minnesota Twins,Chicago White Sox,4,7,False
+823744,2026-08-28,MLB,2026,Milwaukee Brewers,Texas Rangers,6,1,False
+823985,2026-08-28,MLB,2026,Los Angeles Angels,Philadelphia Phillies,3,5,False
+824231,2026-08-28,MLB,2026,Detroit Tigers,Los Angeles Dodgers,1,2,False
+824396,2026-08-28,MLB,2026,Cleveland Guardians,Kansas City Royals,0,3,False
+824638,2026-08-28,MLB,2026,Chicago Cubs,Cincinnati Reds,8,10,False
+824877,2026-08-28,MLB,2026,Atlanta Braves,Colorado Rockies,6,4,False
+824960,2026-08-28,MLB,2026,Athletics,Baltimore Orioles,3,4,False
