@@ -2427,3 +2427,20 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824638,2026-08-28,MLB,2026,Chicago Cubs,Cincinnati Reds,8,10,False
 824877,2026-08-28,MLB,2026,Atlanta Braves,Colorado Rockies,6,4,False
 824960,2026-08-28,MLB,2026,Athletics,Baltimore Orioles,3,4,False
+822690,2026-08-29,MLB,2026,Washington Nationals,Miami Marlins,5,4,False
+822770,2026-08-29,MLB,2026,Toronto Blue Jays,Seattle Mariners,4,3,False
+822936,2026-08-29,MLB,2026,Tampa Bay Rays,San Diego Padres,7,6,False
+823011,2026-08-29,MLB,2026,St. Louis Cardinals,Pittsburgh Pirates,2,6,False
+823176,2026-08-29,MLB,2026,San Francisco Giants,Arizona Diamondbacks,7,2,False
+823177,2026-08-29,MLB,2026,San Francisco Giants,Arizona Diamondbacks,1,7,False
+823501,2026-08-29,MLB,2026,New York Yankees,Boston Red Sox,9,2,False
+823539,2026-08-29,MLB,2026,New York Yankees,Boston Red Sox,0,6,False
+823582,2026-08-29,MLB,2026,New York Mets,Houston Astros,6,2,False
+823665,2026-08-29,MLB,2026,Minnesota Twins,Chicago White Sox,2,3,False
+823741,2026-08-29,MLB,2026,Milwaukee Brewers,Texas Rangers,5,3,False
+823986,2026-08-29,MLB,2026,Los Angeles Angels,Philadelphia Phillies,2,4,False
+824230,2026-08-29,MLB,2026,Detroit Tigers,Los Angeles Dodgers,2,1,False
+824392,2026-08-29,MLB,2026,Cleveland Guardians,Kansas City Royals,3,8,False
+824637,2026-08-29,MLB,2026,Chicago Cubs,Cincinnati Reds,17,5,False
+824874,2026-08-29,MLB,2026,Atlanta Braves,Colorado Rockies,2,1,False
+824961,2026-08-29,MLB,2026,Athletics,Baltimore Orioles,3,5,False
