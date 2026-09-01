@@ -2458,3 +2458,15 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824636,2026-08-30,MLB,2026,Chicago Cubs,Cincinnati Reds,5,7,False
 824876,2026-08-30,MLB,2026,Atlanta Braves,Colorado Rockies,3,2,False
 824959,2026-08-30,MLB,2026,Athletics,Baltimore Orioles,5,8,False
+822689,2026-08-31,MLB,2026,Washington Nationals,Miami Marlins,6,3,False
+822855,2026-08-31,MLB,2026,Texas Rangers,Athletics,8,1,False
+822932,2026-08-31,MLB,2026,Tampa Bay Rays,New York Mets,2,3,False
+823663,2026-08-31,MLB,2026,Minnesota Twins,Detroit Tigers,11,1,False
+823982,2026-08-31,MLB,2026,Los Angeles Angels,New York Yankees,10,1,False
+824149,2026-08-31,MLB,2026,Houston Astros,Chicago White Sox,6,3,False
+824314,2026-08-31,MLB,2026,Colorado Rockies,Baltimore Orioles,1,2,False
+824473,2026-08-31,MLB,2026,Cincinnati Reds,San Diego Padres,0,5,False
+824635,2026-08-31,MLB,2026,Chicago Cubs,Milwaukee Brewers,17,3,False
+824719,2026-08-31,MLB,2026,Boston Red Sox,Seattle Mariners,9,8,False
+824911,2026-08-31,MLB,2026,Atlanta Braves,San Francisco Giants,3,7,False
+825040,2026-08-31,MLB,2026,Arizona Diamondbacks,Philadelphia Phillies,1,2,False
