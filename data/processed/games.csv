@@ -2509,3 +2509,19 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824388,2026-09-03,MLB,2026,Cleveland Guardians,Toronto Blue Jays,3,6,False
 824632,2026-09-03,MLB,2026,Chicago Cubs,Milwaukee Brewers,2,1,False
 824796,2026-09-03,MLB,2026,Baltimore Orioles,Boston Red Sox,5,6,False
+822852,2026-09-04,MLB,2026,Texas Rangers,Tampa Bay Rays,6,7,False
+823093,2026-09-04,MLB,2026,Seattle Mariners,Athletics,6,7,False
+823256,2026-09-04,MLB,2026,San Diego Padres,New York Yankees,3,2,False
+823338,2026-09-04,MLB,2026,Pittsburgh Pirates,Los Angeles Angels,1,0,False
+823418,2026-09-04,MLB,2026,Philadelphia Phillies,Atlanta Braves,2,5,False
+823579,2026-09-04,MLB,2026,New York Mets,San Francisco Giants,10,6,False
+823824,2026-09-04,MLB,2026,Miami Marlins,Chicago Cubs,1,6,False
+823905,2026-09-04,MLB,2026,Los Angeles Dodgers,Washington Nationals,5,3,False
+824067,2026-09-04,MLB,2026,Kansas City Royals,Toronto Blue Jays,2,9,False
+824146,2026-09-04,MLB,2026,Houston Astros,Arizona Diamondbacks,3,1,False
+824311,2026-09-04,MLB,2026,Colorado Rockies,St. Louis Cardinals,6,7,False
+824387,2026-09-04,MLB,2026,Cleveland Guardians,Detroit Tigers,4,3,False
+824424,2026-09-04,MLB,2026,Cleveland Guardians,Detroit Tigers,7,6,False
+824471,2026-09-04,MLB,2026,Cincinnati Reds,Milwaukee Brewers,7,10,False
+824554,2026-09-04,MLB,2026,Chicago White Sox,Minnesota Twins,4,1,False
+824797,2026-09-04,MLB,2026,Baltimore Orioles,Boston Red Sox,0,1,False
