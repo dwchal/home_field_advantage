@@ -2566,3 +2566,18 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824715,2026-09-07,MLB,2026,Boston Red Sox,Los Angeles Angels,5,2,False
 824793,2026-09-07,MLB,2026,Baltimore Orioles,Cleveland Guardians,6,4,False
 824958,2026-09-07,MLB,2026,Athletics,Toronto Blue Jays,6,5,False
+823092,2026-09-08,MLB,2026,Seattle Mariners,Texas Rangers,5,10,False
+823174,2026-09-08,MLB,2026,San Francisco Giants,St. Louis Cardinals,2,1,False
+823250,2026-09-08,MLB,2026,San Diego Padres,Washington Nationals,5,4,False
+823414,2026-09-08,MLB,2026,Philadelphia Phillies,Houston Astros,5,6,False
+823500,2026-09-08,MLB,2026,New York Yankees,Colorado Rockies,5,3,False
+823738,2026-09-08,MLB,2026,Milwaukee Brewers,Chicago Cubs,4,3,False
+823821,2026-09-08,MLB,2026,Miami Marlins,New York Mets,5,7,False
+823901,2026-09-08,MLB,2026,Los Angeles Dodgers,Cincinnati Reds,3,2,False
+824063,2026-09-08,MLB,2026,Kansas City Royals,Arizona Diamondbacks,3,5,False
+824228,2026-09-08,MLB,2026,Detroit Tigers,Minnesota Twins,2,3,False
+824551,2026-09-08,MLB,2026,Chicago White Sox,Pittsburgh Pirates,3,9,False
+824714,2026-09-08,MLB,2026,Boston Red Sox,Los Angeles Angels,1,6,False
+824792,2026-09-08,MLB,2026,Baltimore Orioles,Cleveland Guardians,5,9,False
+824875,2026-09-08,MLB,2026,Atlanta Braves,Tampa Bay Rays,1,7,False
+824957,2026-09-08,MLB,2026,Athletics,Toronto Blue Jays,2,4,False
