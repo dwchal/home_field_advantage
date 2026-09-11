@@ -2596,3 +2596,8 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824791,2026-09-09,MLB,2026,Baltimore Orioles,Cleveland Guardians,9,5,False
 824871,2026-09-09,MLB,2026,Atlanta Braves,Tampa Bay Rays,2,7,False
 824956,2026-09-09,MLB,2026,Athletics,Toronto Blue Jays,2,0,False
+823088,2026-09-10,MLB,2026,Seattle Mariners,Texas Rangers,4,3,False
+823413,2026-09-10,MLB,2026,Philadelphia Phillies,Houston Astros,1,2,False
+823499,2026-09-10,MLB,2026,New York Yankees,Colorado Rockies,10,3,False
+824550,2026-09-10,MLB,2026,Chicago White Sox,Pittsburgh Pirates,0,2,False
+824872,2026-09-10,MLB,2026,Atlanta Braves,Tampa Bay Rays,3,1,False
