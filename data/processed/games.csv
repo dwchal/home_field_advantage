@@ -2631,3 +2631,18 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824870,2026-09-12,MLB,2026,Atlanta Braves,Philadelphia Phillies,12,2,False
 824955,2026-09-12,MLB,2026,Athletics,Seattle Mariners,1,19,False
 825035,2026-09-12,MLB,2026,Arizona Diamondbacks,Texas Rangers,2,6,False
+822682,2026-09-13,MLB,2026,Washington Nationals,Los Angeles Angels,6,5,False
+822764,2026-09-13,MLB,2026,Toronto Blue Jays,Baltimore Orioles,8,1,False
+822928,2026-09-13,MLB,2026,Tampa Bay Rays,Houston Astros,14,4,False
+823008,2026-09-13,MLB,2026,St. Louis Cardinals,Chicago White Sox,3,1,False
+823171,2026-09-13,MLB,2026,San Francisco Giants,San Diego Padres,4,6,False
+823495,2026-09-13,MLB,2026,New York Yankees,New York Mets,2,0,False
+823658,2026-09-13,MLB,2026,Minnesota Twins,Cleveland Guardians,2,9,False
+823734,2026-09-13,MLB,2026,Milwaukee Brewers,Cincinnati Reds,3,4,False
+823815,2026-09-13,MLB,2026,Miami Marlins,Los Angeles Dodgers,6,4,False
+824225,2026-09-13,MLB,2026,Detroit Tigers,Colorado Rockies,8,1,False
+824628,2026-09-13,MLB,2026,Chicago Cubs,Pittsburgh Pirates,3,4,False
+824708,2026-09-13,MLB,2026,Boston Red Sox,Kansas City Royals,4,1,False
+824869,2026-09-13,MLB,2026,Atlanta Braves,Philadelphia Phillies,4,9,False
+824952,2026-09-13,MLB,2026,Athletics,Seattle Mariners,8,7,False
+825033,2026-09-13,MLB,2026,Arizona Diamondbacks,Texas Rangers,6,7,False
