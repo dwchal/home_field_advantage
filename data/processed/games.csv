@@ -2732,3 +2732,25 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026010005,2026-09-19,NHL,20262027,Seattle Kraken,Vancouver Canucks,4,2,False
 2026010006,2026-09-19,NHL,20262027,Toronto Maple Leafs,Montréal Canadiens,1,4,False
 2026010007,2026-09-19,NHL,20262027,Montréal Canadiens,Toronto Maple Leafs,4,3,False
+822844,2026-09-20,MLB,2026,Texas Rangers,Toronto Blue Jays,2,7,False
+822922,2026-09-20,MLB,2026,Tampa Bay Rays,Boston Red Sox,5,1,False
+823001,2026-09-20,MLB,2026,St. Louis Cardinals,Washington Nationals,5,3,False
+823247,2026-09-20,MLB,2026,San Diego Padres,Miami Marlins,7,3,False
+823329,2026-09-20,MLB,2026,Pittsburgh Pirates,Kansas City Royals,4,3,False
+823570,2026-09-20,MLB,2026,New York Mets,Philadelphia Phillies,2,7,False
+823896,2026-09-20,MLB,2026,Los Angeles Dodgers,San Francisco Giants,3,1,False
+823975,2026-09-20,MLB,2026,Los Angeles Angels,Minnesota Twins,0,8,False
+824139,2026-09-20,MLB,2026,Houston Astros,Atlanta Braves,2,4,False
+824300,2026-09-20,MLB,2026,Colorado Rockies,Seattle Mariners,1,2,False
+824381,2026-09-20,MLB,2026,Cleveland Guardians,Athletics,1,0,False
+824462,2026-09-20,MLB,2026,Cincinnati Reds,Chicago Cubs,1,9,False
+824546,2026-09-20,MLB,2026,Chicago White Sox,Detroit Tigers,8,1,False
+824789,2026-09-20,MLB,2026,Baltimore Orioles,Milwaukee Brewers,0,3,False
+825028,2026-09-20,MLB,2026,Arizona Diamondbacks,New York Yankees,8,4,False
+2026010008,2026-09-20,NHL,20262027,New Jersey Devils,New York Islanders,2,1,False
+2026010009,2026-09-20,NHL,20262027,Anaheim Ducks,San Jose Sharks,6,2,False
+2026010010,2026-09-20,NHL,20262027,Florida Panthers,Carolina Hurricanes,6,3,False
+2026010011,2026-09-20,NHL,20262027,Tampa Bay Lightning,Nashville Predators,2,1,False
+2026010012,2026-09-20,NHL,20262027,Colorado Avalanche,Utah Mammoth,4,1,False
+2026010013,2026-09-20,NHL,20262027,Boston Bruins,Washington Capitals,3,2,False
+2026010014,2026-09-20,NHL,20262027,Calgary Flames,Seattle Kraken,2,4,False
