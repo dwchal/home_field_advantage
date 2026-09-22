@@ -2754,3 +2754,14 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026010012,2026-09-20,NHL,20262027,Colorado Avalanche,Utah Mammoth,4,1,False
 2026010013,2026-09-20,NHL,20262027,Boston Bruins,Washington Capitals,3,2,False
 2026010014,2026-09-20,NHL,20262027,Calgary Flames,Seattle Kraken,2,4,False
+823169,2026-09-21,MLB,2026,San Francisco Giants,Minnesota Twins,5,2,False
+824221,2026-09-21,MLB,2026,Detroit Tigers,Washington Nationals,9,2,False
+824787,2026-09-21,MLB,2026,Baltimore Orioles,Toronto Blue Jays,4,3,False
+2026010015,2026-09-21,NHL,20262027,Winnipeg Jets,Colorado Avalanche,3,1,False
+2026010016,2026-09-21,NHL,20262027,Pittsburgh Penguins,Buffalo Sabres,4,1,False
+2026010017,2026-09-21,NHL,20262027,Columbus Blue Jackets,Detroit Red Wings,1,0,False
+2026010018,2026-09-21,NHL,20262027,Chicago Blackhawks,Minnesota Wild,4,3,False
+2026010019,2026-09-21,NHL,20262027,New Jersey Devils,New York Rangers,3,2,False
+2026010020,2026-09-21,NHL,20262027,Washington Capitals,Philadelphia Flyers,5,2,True
+2026010021,2026-09-21,NHL,20262027,Dallas Stars,St. Louis Blues,2,1,False
+2026010022,2026-09-21,NHL,20262027,Montréal Canadiens,Ottawa Senators,3,2,True
