@@ -2895,3 +2895,8 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824542,2026-09-27,MLB,2026,Chicago White Sox,Colorado Rockies,4,2,False
 824705,2026-09-27,MLB,2026,Boston Red Sox,Chicago Cubs,2,6,False
 824948,2026-09-27,MLB,2026,Athletics,Houston Astros,0,9,False
+2026020001,2026-09-29,NHL,20262027,Carolina Hurricanes,Florida Panthers,0,1,False
+2026020002,2026-09-29,NHL,20262027,Toronto Maple Leafs,Montréal Canadiens,2,3,False
+2026020003,2026-09-29,NHL,20262027,Boston Bruins,New York Rangers,3,0,False
+2026020004,2026-09-29,NHL,20262027,Edmonton Oilers,Vancouver Canucks,5,6,False
+2026020005,2026-09-29,NHL,20262027,Vegas Golden Knights,Chicago Blackhawks,5,2,False
