@@ -2978,3 +2978,6 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020081,2026-10-10,NHL,20262027,New York Islanders,Tampa Bay Lightning,3,5,False
 2026020082,2026-10-10,NHL,20262027,Calgary Flames,Anaheim Ducks,2,4,False
 2026020083,2026-10-10,NHL,20262027,Vegas Golden Knights,Los Angeles Kings,2,1,False
+2026020084,2026-10-11,NHL,20262027,Washington Capitals,Seattle Kraken,3,5,False
+2026020085,2026-10-11,NHL,20262027,New York Rangers,Vancouver Canucks,6,2,False
+2026020086,2026-10-11,NHL,20262027,Philadelphia Flyers,Carolina Hurricanes,1,4,False
