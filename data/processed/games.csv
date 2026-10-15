@@ -3000,3 +3000,5 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020103,2026-10-13,NHL,20262027,Anaheim Ducks,Calgary Flames,2,4,False
 2026020104,2026-10-13,NHL,20262027,Los Angeles Kings,Edmonton Oilers,1,4,False
 2026020105,2026-10-13,NHL,20262027,San Jose Sharks,Boston Bruins,3,6,False
+2026020106,2026-10-14,NHL,20262027,Washington Capitals,Montréal Canadiens,5,4,False
+2026020107,2026-10-14,NHL,20262027,Colorado Avalanche,Dallas Stars,2,3,False
