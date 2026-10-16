@@ -3002,3 +3002,14 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020105,2026-10-13,NHL,20262027,San Jose Sharks,Boston Bruins,3,6,False
 2026020106,2026-10-14,NHL,20262027,Washington Capitals,Montréal Canadiens,5,4,False
 2026020107,2026-10-14,NHL,20262027,Colorado Avalanche,Dallas Stars,2,3,False
+2026020108,2026-10-15,NHL,20262027,Toronto Maple Leafs,Buffalo Sabres,4,5,False
+2026020109,2026-10-15,NHL,20262027,Ottawa Senators,New York Islanders,2,1,False
+2026020110,2026-10-15,NHL,20262027,Detroit Red Wings,Philadelphia Flyers,2,1,False
+2026020111,2026-10-15,NHL,20262027,Tampa Bay Lightning,Seattle Kraken,4,3,False
+2026020112,2026-10-15,NHL,20262027,Florida Panthers,Vancouver Canucks,3,2,False
+2026020113,2026-10-15,NHL,20262027,New Jersey Devils,New York Rangers,7,1,False
+2026020114,2026-10-15,NHL,20262027,Chicago Blackhawks,Winnipeg Jets,4,3,False
+2026020115,2026-10-15,NHL,20262027,Nashville Predators,San Jose Sharks,2,3,False
+2026020116,2026-10-15,NHL,20262027,Minnesota Wild,St. Louis Blues,5,4,False
+2026020117,2026-10-15,NHL,20262027,Edmonton Oilers,Utah Mammoth,2,4,False
+2026020118,2026-10-15,NHL,20262027,Vegas Golden Knights,Calgary Flames,6,2,False
