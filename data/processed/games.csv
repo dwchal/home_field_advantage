@@ -3013,3 +3013,5 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020116,2026-10-15,NHL,20262027,Minnesota Wild,St. Louis Blues,5,4,False
 2026020117,2026-10-15,NHL,20262027,Edmonton Oilers,Utah Mammoth,2,4,False
 2026020118,2026-10-15,NHL,20262027,Vegas Golden Knights,Calgary Flames,6,2,False
+2026020119,2026-10-16,NHL,20262027,Colorado Avalanche,Pittsburgh Penguins,5,2,False
+2026020120,2026-10-16,NHL,20262027,Anaheim Ducks,Boston Bruins,2,4,False
