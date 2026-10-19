@@ -3029,3 +3029,5 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020132,2026-10-17,NHL,20262027,Los Angeles Kings,Boston Bruins,1,4,False
 2026020133,2026-10-17,NHL,20262027,Utah Mammoth,Edmonton Oilers,2,6,False
 2026020134,2026-10-17,NHL,20262027,Vegas Golden Knights,Pittsburgh Penguins,6,2,False
+2026020135,2026-10-18,NHL,20262027,Minnesota Wild,Columbus Blue Jackets,2,1,False
+2026020136,2026-10-18,NHL,20262027,Calgary Flames,Carolina Hurricanes,3,2,False
