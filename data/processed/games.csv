@@ -3060,3 +3060,5 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020163,2026-10-22,NHL,20262027,Edmonton Oilers,Carolina Hurricanes,6,5,False
 2026020164,2026-10-22,NHL,20262027,Seattle Kraken,Utah Mammoth,5,3,False
 2026020165,2026-10-22,NHL,20262027,Vancouver Canucks,Detroit Red Wings,2,5,False
+2026020166,2026-10-23,NHL,20262027,Chicago Blackhawks,Montréal Canadiens,1,4,False
+2026020167,2026-10-23,NHL,20262027,Colorado Avalanche,Tampa Bay Lightning,6,3,False
