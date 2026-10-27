@@ -3079,3 +3079,6 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020182,2026-10-25,NHL,20262027,Winnipeg Jets,Montréal Canadiens,1,2,True
 2026020183,2026-10-25,NHL,20262027,Nashville Predators,Colorado Avalanche,6,2,False
 2026020184,2026-10-25,NHL,20262027,Vancouver Canucks,Minnesota Wild,2,4,False
+2026020185,2026-10-26,NHL,20262027,New York Rangers,Los Angeles Kings,3,6,False
+2026020186,2026-10-26,NHL,20262027,Calgary Flames,Toronto Maple Leafs,5,2,False
+2026020187,2026-10-26,NHL,20262027,Edmonton Oilers,Detroit Red Wings,3,4,False
