@@ -3097,3 +3097,14 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020200,2026-10-28,NHL,20262027,Edmonton Oilers,Calgary Flames,4,0,False
 2026020201,2026-10-28,NHL,20262027,Colorado Avalanche,New Jersey Devils,5,2,False
 2026020202,2026-10-28,NHL,20262027,Seattle Kraken,Toronto Maple Leafs,5,4,False
+2026020203,2026-10-29,NHL,20262027,Detroit Red Wings,Chicago Blackhawks,4,1,False
+2026020204,2026-10-29,NHL,20262027,Tampa Bay Lightning,Winnipeg Jets,6,4,False
+2026020205,2026-10-29,NHL,20262027,Pittsburgh Penguins,Utah Mammoth,3,4,False
+2026020206,2026-10-29,NHL,20262027,Carolina Hurricanes,Columbus Blue Jackets,3,2,False
+2026020207,2026-10-29,NHL,20262027,St. Louis Blues,Boston Bruins,4,1,False
+2026020208,2026-10-29,NHL,20262027,Nashville Predators,Washington Capitals,3,4,False
+2026020209,2026-10-29,NHL,20262027,Dallas Stars,Montréal Canadiens,2,5,False
+2026020210,2026-10-29,NHL,20262027,Minnesota Wild,New York Islanders,3,4,False
+2026020211,2026-10-29,NHL,20262027,Anaheim Ducks,Buffalo Sabres,6,7,False
+2026020212,2026-10-29,NHL,20262027,Los Angeles Kings,Ottawa Senators,6,5,False
+2026020213,2026-10-29,NHL,20262027,San Jose Sharks,Vancouver Canucks,3,2,False
