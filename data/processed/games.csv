@@ -3193,3 +3193,14 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020296,2026-11-11,NHL,20262027,Vegas Golden Knights,Utah Mammoth,5,3,False
 2026020297,2026-11-11,NHL,20262027,Anaheim Ducks,Nashville Predators,2,4,False
 2026020298,2026-11-11,NHL,20262027,San Jose Sharks,Pittsburgh Penguins,2,3,False
+2026020299,2026-11-12,NHL,20262027,Boston Bruins,Montréal Canadiens,2,5,False
+2026020300,2026-11-12,NHL,20262027,Toronto Maple Leafs,Minnesota Wild,2,5,False
+2026020301,2026-11-12,NHL,20262027,Ottawa Senators,Colorado Avalanche,4,3,False
+2026020302,2026-11-12,NHL,20262027,Florida Panthers,Detroit Red Wings,5,4,False
+2026020303,2026-11-12,NHL,20262027,New Jersey Devils,Washington Capitals,5,2,False
+2026020304,2026-11-12,NHL,20262027,Columbus Blue Jackets,Tampa Bay Lightning,1,3,False
+2026020305,2026-11-12,NHL,20262027,Chicago Blackhawks,Buffalo Sabres,3,2,False
+2026020306,2026-11-12,NHL,20262027,Dallas Stars,Winnipeg Jets,3,8,False
+2026020307,2026-11-12,NHL,20262027,Utah Mammoth,St. Louis Blues,0,1,False
+2026020308,2026-11-12,NHL,20262027,Los Angeles Kings,New York Islanders,2,5,False
+2026020309,2026-11-12,NHL,20262027,Seattle Kraken,Carolina Hurricanes,1,4,True
