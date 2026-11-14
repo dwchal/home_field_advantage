@@ -3204,3 +3204,5 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020307,2026-11-12,NHL,20262027,Utah Mammoth,St. Louis Blues,0,1,False
 2026020308,2026-11-12,NHL,20262027,Los Angeles Kings,New York Islanders,2,5,False
 2026020309,2026-11-12,NHL,20262027,Seattle Kraken,Carolina Hurricanes,1,4,True
+2026020310,2026-11-13,NHL,20262027,Vancouver Canucks,New York Rangers,1,5,False
+2026020311,2026-11-13,NHL,20262027,Vegas Golden Knights,Nashville Predators,2,3,False
