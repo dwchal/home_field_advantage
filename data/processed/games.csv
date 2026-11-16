@@ -3220,3 +3220,8 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020323,2026-11-14,NHL,20262027,Utah Mammoth,San Jose Sharks,5,6,False
 2026020324,2026-11-14,NHL,20262027,Anaheim Ducks,New York Islanders,2,6,False
 2026020325,2026-11-14,NHL,20262027,Los Angeles Kings,Calgary Flames,2,3,False
+2026020326,2026-11-15,NHL,20262027,Philadelphia Flyers,Edmonton Oilers,2,5,False
+2026020327,2026-11-15,NHL,20262027,Dallas Stars,Florida Panthers,2,1,False
+2026020328,2026-11-15,NHL,20262027,Anaheim Ducks,Calgary Flames,6,1,False
+2026020329,2026-11-15,NHL,20262027,Vegas Golden Knights,Vancouver Canucks,3,6,False
+2026020330,2026-11-15,NHL,20262027,San Jose Sharks,Nashville Predators,4,2,False
