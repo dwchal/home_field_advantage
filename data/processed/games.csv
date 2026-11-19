@@ -3238,3 +3238,6 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020341,2026-11-17,NHL,20262027,Winnipeg Jets,Ottawa Senators,1,2,False
 2026020342,2026-11-17,NHL,20262027,Vegas Golden Knights,Dallas Stars,3,4,False
 2026020343,2026-11-17,NHL,20262027,San Jose Sharks,Calgary Flames,2,5,False
+2026020344,2026-11-18,NHL,20262027,Detroit Red Wings,Boston Bruins,1,4,False
+2026020345,2026-11-18,NHL,20262027,New Jersey Devils,Montréal Canadiens,2,3,False
+2026020346,2026-11-18,NHL,20262027,Utah Mammoth,Colorado Avalanche,4,1,False
