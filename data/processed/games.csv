@@ -3280,3 +3280,17 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020383,2026-11-23,NHL,20262027,Seattle Kraken,Anaheim Ducks,3,2,False
 2026020384,2026-11-23,NHL,20262027,San Jose Sharks,Minnesota Wild,2,5,False
 2026020385,2026-11-24,NHL,20262027,Edmonton Oilers,Vegas Golden Knights,3,5,False
+2026020386,2026-11-25,NHL,20262027,Boston Bruins,Winnipeg Jets,2,4,False
+2026020387,2026-11-25,NHL,20262027,Buffalo Sabres,New York Rangers,5,1,False
+2026020388,2026-11-25,NHL,20262027,Tampa Bay Lightning,Carolina Hurricanes,1,3,False
+2026020389,2026-11-25,NHL,20262027,Florida Panthers,Ottawa Senators,5,3,False
+2026020390,2026-11-25,NHL,20262027,New York Islanders,St. Louis Blues,3,2,False
+2026020391,2026-11-25,NHL,20262027,Pittsburgh Penguins,Calgary Flames,3,6,False
+2026020392,2026-11-25,NHL,20262027,Washington Capitals,Philadelphia Flyers,7,3,False
+2026020393,2026-11-25,NHL,20262027,Columbus Blue Jackets,New Jersey Devils,2,3,False
+2026020394,2026-11-25,NHL,20262027,Detroit Red Wings,Vancouver Canucks,5,1,False
+2026020395,2026-11-25,NHL,20262027,Dallas Stars,Nashville Predators,1,3,False
+2026020396,2026-11-25,NHL,20262027,Minnesota Wild,Utah Mammoth,3,4,False
+2026020397,2026-11-25,NHL,20262027,Colorado Avalanche,Montréal Canadiens,6,0,False
+2026020398,2026-11-25,NHL,20262027,Anaheim Ducks,San Jose Sharks,7,0,False
+2026020399,2026-11-25,NHL,20262027,Seattle Kraken,Chicago Blackhawks,1,3,False
