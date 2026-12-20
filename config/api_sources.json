@@ -5,7 +5,7 @@
       "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
       "format": "json",
       "token_env": null,
-      "query": {"dates": "20250904-20260210", "limit": "1000"},
+      "query": {"dates": "{season}"},
       "adapter": "nfl_espn",
       "paginated": false
     },
@@ -14,7 +14,7 @@
       "url": "https://api.balldontlie.io/v1/games",
       "format": "json",
       "token_env": "BALLDONTLIE_API_KEY",
-      "query": {"seasons[]": "2025", "per_page": "100"},
+      "query": {"seasons[]": "{season}", "per_page": "100"},
       "adapter": "nba_balldontlie",
       "paginated": true
     },
@@ -23,7 +23,7 @@
       "url": "https://statsapi.mlb.com/api/v1/schedule",
       "format": "json",
       "token_env": null,
-      "query": {"sportId": "1", "season": "2026", "gameType": "R", "hydrate": "linescore"},
+      "query": {"sportId": "1", "season": "{season}", "gameType": "R", "hydrate": "linescore"},
       "adapter": "mlb_statsapi",
       "paginated": false
     },

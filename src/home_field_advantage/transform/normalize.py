@@ -46,6 +46,14 @@ def normalize_games(raw_files: list[Path]) -> list[GameRecord]:
     return games
 
 
+def latest_season_games(games: list[GameRecord]) -> list[GameRecord]:
+    """Keep only each league's most recent season, so the report is truly season-to-date."""
+    latest: dict[str, str] = {}
+    for game in games:
+        latest[game.league] = max(latest.get(game.league, ""), game.season)
+    return [g for g in games if g.season == latest[g.league]]
+
+
 def write_processed_games(games: list[GameRecord], output_file: Path) -> None:
     output_file.parent.mkdir(parents=True, exist_ok=True)
     with output_file.open("w", newline="", encoding="utf-8") as handle:

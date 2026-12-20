@@ -96,17 +96,28 @@ def _spotlight_trend_chart(games: list[GameRecord], teams: list[str]) -> str | N
     )
 
 
-def _render_league_table(league_metrics: dict[str, MetricSummary]) -> list[str]:
+def _season_label(season: str) -> str:
+    """2026 -> 2026; the NHL's 20262027 -> 2026-27."""
+    return f"{season[:4]}-{season[6:]}" if len(season) == 8 else season
+
+
+def _render_league_table(
+    league_metrics: dict[str, MetricSummary], games: list[GameRecord]
+) -> list[str]:
+    season = {g.league: _season_label(g.season) for g in games}
+    through: dict[str, str] = {}
+    for g in games:
+        through[g.league] = max(through.get(g.league, ""), g.date)
     lines = [
         "## League Summary",
         "",
-        "| League | Games | Home Win % | Avg Home Margin |",
-        "|---|---:|---:|---:|",
+        "| League | Season | Through | Games | Home Win % | Avg Home Margin |",
+        "|---|---|---|---:|---:|---:|",
     ]
     for league in sorted(league_metrics):
         m = league_metrics[league]
         lines.append(
-            f"| {league} | {m.games} | {_fmt_pct(m.home_win_pct)} | {m.avg_home_margin:+.2f} |"
+            f"| {league} | {season.get(league, '—')} | {through.get(league, '—')} | {m.games} | {_fmt_pct(m.home_win_pct)} | {m.avg_home_margin:+.2f} |"
         )
     return lines
 
@@ -175,7 +186,7 @@ def build_report(
     charts: dict[str, str] = {}
     chart_dir_rel = f"charts/{run_date.isoformat()}"
 
-    lines.extend(_render_league_table(league_metrics))
+    lines.extend(_render_league_table(league_metrics, games))
     lines.append("")
 
     league_chart = _league_trend_chart(games)

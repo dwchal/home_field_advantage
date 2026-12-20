@@ -36,12 +36,14 @@ if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 
 from home_field_advantage.ingest.api_ingest import (  # noqa: E402
+    APISource,
     _adapt_mlb_statsapi,
     _adapt_nba_balldontlie,
     _adapt_nfl_espn,
     _adapt_nhl_api_web,
+    _fetch_nfl_weeks,
+    _fetch_paginated,
     _fetch_url,
-    _nba_has_next_page,
     merge_records_into_csv,
 )
 
@@ -105,41 +107,35 @@ def backfill_nhl(start: int, end: int, sleep: float) -> list[dict]:
 def backfill_nba(start: int, end: int, token_env: str, sleep: float) -> list[dict]:
     records: list[dict] = []
     for season in range(start, end + 1):
-        page = 1
-        season_count = 0
-        while True:
-            url = (
-                "https://api.balldontlie.io/v1/games"
-                f"?seasons[]={season}&per_page=100&page={page}"
-            )
-            try:
-                raw = _fetch_url(url, token_env)
-            except Exception as exc:
-                _log(f"  NBA {season} page {page}: ERROR {exc}")
-                break
-            page_records = _adapt_nba_balldontlie(raw)
-            records.extend(page_records)
-            season_count += len(page_records)
-            if not _nba_has_next_page(raw):
-                break
-            page += 1
-            time.sleep(sleep)
-        _log(f"  NBA {season}: {season_count} games")
+        source = APISource(
+            league="nba",
+            url="https://api.balldontlie.io/v1/games",
+            token_env=token_env,
+            query={"seasons[]": str(season), "per_page": "100"},
+        )
+        try:
+            season_records = _fetch_paginated(source, _adapt_nba_balldontlie)
+        except Exception as exc:
+            _log(f"  NBA {season}: ERROR {exc}")
+            continue
+        records.extend(season_records)
+        _log(f"  NBA {season}: {len(season_records)} games")
         time.sleep(sleep)
     return records
 
 
 def backfill_nfl(start: int, end: int, sleep: float) -> list[dict]:
-    """Pull each NFL season via the ESPN ``dates=YYYY0801-YYYY+10301`` window."""
+    """Pull each NFL season week by week from the ESPN scoreboard."""
     records: list[dict] = []
     seen: set[str] = set()
     for season in range(start, end + 1):
-        url = (
-            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard"
-            f"?dates={season}0801-{season + 1}0301&limit=1000"
+        source = APISource(
+            league="nfl",
+            url="https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
+            query={"dates": str(season)},
         )
         try:
-            season_records = _adapt_nfl_espn(_fetch_url(url, None))
+            season_records = _fetch_nfl_weeks(source, _adapt_nfl_espn)
         except Exception as exc:
             _log(f"  NFL {season}: ERROR {exc}")
             continue

@@ -15,7 +15,11 @@ from home_field_advantage.analyze.metrics import compute_league_metrics, compute
 from home_field_advantage.ingest.api_ingest import APISource, sync_api_sources
 from home_field_advantage.ingest.csv_ingest import discover_raw_files
 from home_field_advantage.report.markdown_report import build_report, write_report
-from home_field_advantage.transform.normalize import normalize_games, write_processed_games
+from home_field_advantage.transform.normalize import (
+    latest_season_games,
+    normalize_games,
+    write_processed_games,
+)
 
 
 DEFAULT_LEAGUES = ["nfl", "nba", "mlb", "nhl"]
@@ -58,11 +62,12 @@ def run() -> None:
     games = normalize_games(raw_files)
     write_processed_games(games, processed_games_file)
 
-    league_metrics = compute_league_metrics(games)
-    team_metrics = compute_team_metrics(games)
+    season_games = latest_season_games(games)
+    league_metrics = compute_league_metrics(season_games)
+    team_metrics = compute_team_metrics(season_games)
 
     today = date.today()
-    report = build_report(league_metrics, team_metrics, games, today)
+    report = build_report(league_metrics, team_metrics, season_games, today)
     report_path = write_report(report, reports_dir, today)
 
     print(f"API sources fetched: {len(fetched_files)}")

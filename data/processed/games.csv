@@ -2596,11 +2596,13 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824791,2026-09-09,MLB,2026,Baltimore Orioles,Cleveland Guardians,9,5,False
 824871,2026-09-09,MLB,2026,Atlanta Braves,Tampa Bay Rays,2,7,False
 824956,2026-09-09,MLB,2026,Athletics,Toronto Blue Jays,2,0,False
+401872656,2026-09-09,NFL,2026,Seattle Seahawks,New England Patriots,13,10,False
 823088,2026-09-10,MLB,2026,Seattle Mariners,Texas Rangers,4,3,False
 823413,2026-09-10,MLB,2026,Philadelphia Phillies,Houston Astros,1,2,False
 823499,2026-09-10,MLB,2026,New York Yankees,Colorado Rockies,10,3,False
 824550,2026-09-10,MLB,2026,Chicago White Sox,Pittsburgh Pirates,0,2,False
 824872,2026-09-10,MLB,2026,Atlanta Braves,Tampa Bay Rays,3,1,False
+401872657,2026-09-10,NFL,2026,Los Angeles Rams,San Francisco 49ers,7,27,True
 822684,2026-09-11,MLB,2026,Washington Nationals,Los Angeles Angels,4,3,False
 822767,2026-09-11,MLB,2026,Toronto Blue Jays,Baltimore Orioles,4,7,False
 822930,2026-09-11,MLB,2026,Tampa Bay Rays,Houston Astros,3,1,False
@@ -2646,6 +2648,19 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824869,2026-09-13,MLB,2026,Atlanta Braves,Philadelphia Phillies,4,9,False
 824952,2026-09-13,MLB,2026,Athletics,Seattle Mariners,8,7,False
 825033,2026-09-13,MLB,2026,Arizona Diamondbacks,Texas Rangers,6,7,False
+401872658,2026-09-13,NFL,2026,Pittsburgh Steelers,Atlanta Falcons,20,13,False
+401872659,2026-09-13,NFL,2026,Indianapolis Colts,Baltimore Ravens,23,41,False
+401872660,2026-09-13,NFL,2026,Houston Texans,Buffalo Bills,31,36,False
+401872661,2026-09-13,NFL,2026,Carolina Panthers,Chicago Bears,37,59,False
+401872922,2026-09-13,NFL,2026,Jacksonville Jaguars,Cleveland Browns,34,10,False
+401872923,2026-09-13,NFL,2026,Detroit Lions,New Orleans Saints,31,30,False
+401872924,2026-09-13,NFL,2026,Tennessee Titans,New York Jets,10,23,False
+401872925,2026-09-13,NFL,2026,Cincinnati Bengals,Tampa Bay Buccaneers,33,27,False
+401872926,2026-09-13,NFL,2026,Los Angeles Chargers,Arizona Cardinals,14,26,False
+401872927,2026-09-13,NFL,2026,Minnesota Vikings,Green Bay Packers,39,22,False
+401872928,2026-09-13,NFL,2026,Las Vegas Raiders,Miami Dolphins,27,13,False
+401872929,2026-09-13,NFL,2026,Philadelphia Eagles,Washington Commanders,24,22,False
+401872930,2026-09-13,NFL,2026,New York Giants,Dallas Cowboys,28,20,False
 822765,2026-09-14,MLB,2026,Toronto Blue Jays,Detroit Tigers,5,6,False
 823006,2026-09-14,MLB,2026,St. Louis Cardinals,San Francisco Giants,2,1,False
 823575,2026-09-14,MLB,2026,New York Mets,Baltimore Orioles,1,2,False
@@ -2656,6 +2671,7 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824465,2026-09-14,MLB,2026,Cincinnati Reds,Los Angeles Dodgers,1,4,False
 824629,2026-09-14,MLB,2026,Chicago Cubs,Atlanta Braves,7,3,False
 825034,2026-09-14,MLB,2026,Arizona Diamondbacks,Miami Marlins,8,7,False
+401872931,2026-09-14,NFL,2026,Kansas City Chiefs,Denver Broncos,31,10,False
 822683,2026-09-15,MLB,2026,Washington Nationals,Philadelphia Phillies,6,3,False
 822762,2026-09-15,MLB,2026,Toronto Blue Jays,Detroit Tigers,1,10,False
 822849,2026-09-15,MLB,2026,Texas Rangers,Boston Red Sox,4,2,False
@@ -2695,6 +2711,7 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824305,2026-09-17,MLB,2026,Colorado Rockies,San Diego Padres,2,9,False
 824464,2026-09-17,MLB,2026,Cincinnati Reds,Los Angeles Dodgers,2,8,False
 824548,2026-09-17,MLB,2026,Chicago White Sox,Detroit Tigers,3,1,False
+401872932,2026-09-17,NFL,2026,Buffalo Bills,Detroit Lions,41,31,False
 822847,2026-09-18,MLB,2026,Texas Rangers,Toronto Blue Jays,7,1,False
 822923,2026-09-18,MLB,2026,Tampa Bay Rays,Boston Red Sox,2,4,False
 823005,2026-09-18,MLB,2026,St. Louis Cardinals,Washington Nationals,1,9,False
@@ -2725,13 +2742,6 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824545,2026-09-19,MLB,2026,Chicago White Sox,Detroit Tigers,3,1,False
 824788,2026-09-19,MLB,2026,Baltimore Orioles,Milwaukee Brewers,0,1,False
 825029,2026-09-19,MLB,2026,Arizona Diamondbacks,New York Yankees,5,3,False
-2026010001,2026-09-19,NHL,20262027,St. Louis Blues,Dallas Stars,1,2,False
-2026010002,2026-09-19,NHL,20262027,Los Angeles Kings,Vegas Golden Knights,2,4,True
-2026010003,2026-09-19,NHL,20262027,Edmonton Oilers,Winnipeg Jets,5,2,False
-2026010004,2026-09-19,NHL,20262027,Minnesota Wild,Chicago Blackhawks,3,2,False
-2026010005,2026-09-19,NHL,20262027,Seattle Kraken,Vancouver Canucks,4,2,False
-2026010006,2026-09-19,NHL,20262027,Toronto Maple Leafs,Montréal Canadiens,1,4,False
-2026010007,2026-09-19,NHL,20262027,Montréal Canadiens,Toronto Maple Leafs,4,3,False
 822844,2026-09-20,MLB,2026,Texas Rangers,Toronto Blue Jays,2,7,False
 822922,2026-09-20,MLB,2026,Tampa Bay Rays,Boston Red Sox,5,1,False
 823001,2026-09-20,MLB,2026,St. Louis Cardinals,Washington Nationals,5,3,False
@@ -2747,24 +2757,24 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824546,2026-09-20,MLB,2026,Chicago White Sox,Detroit Tigers,8,1,False
 824789,2026-09-20,MLB,2026,Baltimore Orioles,Milwaukee Brewers,0,3,False
 825028,2026-09-20,MLB,2026,Arizona Diamondbacks,New York Yankees,8,4,False
-2026010008,2026-09-20,NHL,20262027,New Jersey Devils,New York Islanders,2,1,False
-2026010009,2026-09-20,NHL,20262027,Anaheim Ducks,San Jose Sharks,6,2,False
-2026010010,2026-09-20,NHL,20262027,Florida Panthers,Carolina Hurricanes,6,3,False
-2026010011,2026-09-20,NHL,20262027,Tampa Bay Lightning,Nashville Predators,2,1,False
-2026010012,2026-09-20,NHL,20262027,Colorado Avalanche,Utah Mammoth,4,1,False
-2026010013,2026-09-20,NHL,20262027,Boston Bruins,Washington Capitals,3,2,False
-2026010014,2026-09-20,NHL,20262027,Calgary Flames,Seattle Kraken,2,4,False
+401872933,2026-09-20,NFL,2026,Atlanta Falcons,Carolina Panthers,3,34,False
+401872934,2026-09-20,NFL,2026,Houston Texans,Cincinnati Bengals,6,20,False
+401872935,2026-09-20,NFL,2026,Tampa Bay Buccaneers,Cleveland Browns,19,23,False
+401872936,2026-09-20,NFL,2026,New York Jets,Green Bay Packers,17,20,False
+401872937,2026-09-20,NFL,2026,Chicago Bears,Minnesota Vikings,3,9,False
+401872938,2026-09-20,NFL,2026,Baltimore Ravens,New Orleans Saints,17,24,False
+401872939,2026-09-20,NFL,2026,Tennessee Titans,Philadelphia Eagles,20,24,False
+401872940,2026-09-20,NFL,2026,Denver Broncos,Jacksonville Jaguars,20,13,False
+401872941,2026-09-20,NFL,2026,Los Angeles Chargers,Las Vegas Raiders,14,26,False
+401872942,2026-09-20,NFL,2026,San Francisco 49ers,Miami Dolphins,35,13,False
+401872943,2026-09-20,NFL,2026,Arizona Cardinals,Seattle Seahawks,7,31,False
+401872944,2026-09-20,NFL,2026,Dallas Cowboys,Washington Commanders,37,20,False
+401872945,2026-09-20,NFL,2026,Kansas City Chiefs,Indianapolis Colts,33,30,False
+401872946,2026-09-20,NFL,2026,New England Patriots,Pittsburgh Steelers,20,3,False
 823169,2026-09-21,MLB,2026,San Francisco Giants,Minnesota Twins,5,2,False
 824221,2026-09-21,MLB,2026,Detroit Tigers,Washington Nationals,9,2,False
 824787,2026-09-21,MLB,2026,Baltimore Orioles,Toronto Blue Jays,4,3,False
-2026010015,2026-09-21,NHL,20262027,Winnipeg Jets,Colorado Avalanche,3,1,False
-2026010016,2026-09-21,NHL,20262027,Pittsburgh Penguins,Buffalo Sabres,4,1,False
-2026010017,2026-09-21,NHL,20262027,Columbus Blue Jackets,Detroit Red Wings,1,0,False
-2026010018,2026-09-21,NHL,20262027,Chicago Blackhawks,Minnesota Wild,4,3,False
-2026010019,2026-09-21,NHL,20262027,New Jersey Devils,New York Rangers,3,2,False
-2026010020,2026-09-21,NHL,20262027,Washington Capitals,Philadelphia Flyers,5,2,True
-2026010021,2026-09-21,NHL,20262027,Dallas Stars,St. Louis Blues,2,1,False
-2026010022,2026-09-21,NHL,20262027,Montréal Canadiens,Ottawa Senators,3,2,True
+401872947,2026-09-21,NFL,2026,Los Angeles Rams,New York Giants,28,6,False
 822840,2026-09-22,MLB,2026,Texas Rangers,New York Mets,3,6,False
 823089,2026-09-22,MLB,2026,Seattle Mariners,Houston Astros,0,7,False
 823166,2026-09-22,MLB,2026,San Francisco Giants,Minnesota Twins,2,3,False
@@ -2780,16 +2790,6 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824709,2026-09-22,MLB,2026,Boston Red Sox,Cleveland Guardians,2,3,False
 824867,2026-09-22,MLB,2026,Atlanta Braves,Cincinnati Reds,0,4,False
 824953,2026-09-22,MLB,2026,Athletics,Los Angeles Angels,9,7,False
-2026010023,2026-09-22,NHL,20262027,Winnipeg Jets,Edmonton Oilers,1,2,False
-2026010024,2026-09-22,NHL,20262027,Buffalo Sabres,Columbus Blue Jackets,5,1,False
-2026010025,2026-09-22,NHL,20262027,Pittsburgh Penguins,Detroit Red Wings,4,7,False
-2026010026,2026-09-22,NHL,20262027,Carolina Hurricanes,Florida Panthers,3,2,False
-2026010027,2026-09-22,NHL,20262027,New York Rangers,New York Islanders,3,4,False
-2026010028,2026-09-22,NHL,20262027,Boston Bruins,Philadelphia Flyers,5,1,False
-2026010029,2026-09-22,NHL,20262027,Nashville Predators,Tampa Bay Lightning,3,2,False
-2026010030,2026-09-22,NHL,20262027,Los Angeles Kings,Utah Mammoth,3,6,False
-2026010031,2026-09-22,NHL,20262027,Calgary Flames,Vancouver Canucks,3,1,False
-2026010032,2026-09-22,NHL,20262027,San Jose Sharks,Vegas Golden Knights,1,2,False
 822841,2026-09-23,MLB,2026,Texas Rangers,New York Mets,2,7,False
 823086,2026-09-23,MLB,2026,Seattle Mariners,Houston Astros,6,5,False
 823168,2026-09-23,MLB,2026,San Francisco Giants,Minnesota Twins,2,4,False
@@ -2806,10 +2806,6 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824785,2026-09-23,MLB,2026,Baltimore Orioles,Toronto Blue Jays,4,2,False
 824868,2026-09-23,MLB,2026,Atlanta Braves,Cincinnati Reds,3,2,False
 824951,2026-09-23,MLB,2026,Athletics,Los Angeles Angels,7,3,False
-2026010033,2026-09-23,NHL,20262027,Anaheim Ducks,Los Angeles Kings,1,2,False
-2026010034,2026-09-23,NHL,20262027,Dallas Stars,Minnesota Wild,2,0,False
-2026010035,2026-09-23,NHL,20262027,Toronto Maple Leafs,Ottawa Senators,6,1,False
-2026010036,2026-09-23,NHL,20262027,Ottawa Senators,Toronto Maple Leafs,2,4,False
 822842,2026-09-24,MLB,2026,Texas Rangers,New York Mets,3,1,False
 823087,2026-09-24,MLB,2026,Seattle Mariners,Los Angeles Angels,4,6,False
 823326,2026-09-24,MLB,2026,Pittsburgh Pirates,St. Louis Cardinals,2,1,False
@@ -2822,17 +2818,7 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824707,2026-09-24,MLB,2026,Boston Red Sox,Cleveland Guardians,0,1,False
 824866,2026-09-24,MLB,2026,Atlanta Braves,Cincinnati Reds,6,7,False
 824950,2026-09-24,MLB,2026,Athletics,Houston Astros,5,7,False
-2026010037,2026-09-24,NHL,20262027,Vancouver Canucks,Edmonton Oilers,1,2,False
-2026010038,2026-09-24,NHL,20262027,Seattle Kraken,Calgary Flames,4,3,False
-2026010039,2026-09-24,NHL,20262027,San Jose Sharks,Anaheim Ducks,10,0,False
-2026010040,2026-09-24,NHL,20262027,Philadelphia Flyers,Boston Bruins,2,0,False
-2026010041,2026-09-24,NHL,20262027,Detroit Red Wings,Buffalo Sabres,3,2,False
-2026010042,2026-09-24,NHL,20262027,St. Louis Blues,Chicago Blackhawks,1,0,False
-2026010043,2026-09-24,NHL,20262027,Tampa Bay Lightning,Florida Panthers,3,5,False
-2026010044,2026-09-24,NHL,20262027,Carolina Hurricanes,Nashville Predators,6,5,True
-2026010045,2026-09-24,NHL,20262027,New York Rangers,New Jersey Devils,4,3,False
-2026010046,2026-09-24,NHL,20262027,Columbus Blue Jackets,Pittsburgh Penguins,4,0,False
-2026010047,2026-09-24,NHL,20262027,Vegas Golden Knights,Utah Mammoth,5,4,False
+401872948,2026-09-24,NFL,2026,Green Bay Packers,Atlanta Falcons,14,35,False
 822681,2026-09-25,MLB,2026,Washington Nationals,New York Mets,7,6,False
 822760,2026-09-25,MLB,2026,Toronto Blue Jays,Cincinnati Reds,6,5,False
 823085,2026-09-25,MLB,2026,Seattle Mariners,Los Angeles Angels,5,7,False
@@ -2850,10 +2836,6 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824703,2026-09-25,MLB,2026,Boston Red Sox,Chicago Cubs,4,3,False
 824706,2026-09-25,MLB,2026,Boston Red Sox,Chicago Cubs,2,0,False
 824947,2026-09-25,MLB,2026,Athletics,Houston Astros,6,5,False
-2026010048,2026-09-25,NHL,20262027,Colorado Avalanche,Winnipeg Jets,5,2,False
-2026010049,2026-09-25,NHL,20262027,Washington Capitals,Boston Bruins,3,2,False
-2026010050,2026-09-25,NHL,20262027,Minnesota Wild,Dallas Stars,1,2,False
-2026010051,2026-09-25,NHL,20262027,New York Islanders,New York Rangers,1,6,False
 822678,2026-09-26,MLB,2026,Washington Nationals,New York Mets,1,7,False
 822759,2026-09-26,MLB,2026,Toronto Blue Jays,Cincinnati Reds,1,5,False
 823083,2026-09-26,MLB,2026,Seattle Mariners,Los Angeles Angels,8,4,False
@@ -2867,20 +2849,6 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824219,2026-09-26,MLB,2026,Detroit Tigers,Pittsburgh Pirates,4,3,False
 824543,2026-09-26,MLB,2026,Chicago White Sox,Colorado Rockies,6,9,False
 824949,2026-09-26,MLB,2026,Athletics,Houston Astros,2,13,False
-2026010052,2026-09-26,NHL,20262027,Los Angeles Kings,Anaheim Ducks,6,2,False
-2026010053,2026-09-26,NHL,20262027,Nashville Predators,Carolina Hurricanes,0,6,False
-2026010054,2026-09-26,NHL,20262027,Utah Mammoth,Colorado Avalanche,2,0,False
-2026010055,2026-09-26,NHL,20262027,Buffalo Sabres,Pittsburgh Penguins,1,3,False
-2026010056,2026-09-26,NHL,20262027,Vancouver Canucks,Seattle Kraken,4,3,False
-2026010057,2026-09-26,NHL,20262027,Philadelphia Flyers,Washington Capitals,1,5,False
-2026010058,2026-09-26,NHL,20262027,Chicago Blackhawks,St. Louis Blues,3,2,False
-2026010059,2026-09-26,NHL,20262027,Florida Panthers,Tampa Bay Lightning,2,3,False
-2026010060,2026-09-26,NHL,20262027,Edmonton Oilers,Calgary Flames,4,1,False
-2026010061,2026-09-26,NHL,20262027,Detroit Red Wings,Columbus Blue Jackets,2,4,False
-2026010062,2026-09-26,NHL,20262027,New York Islanders,New Jersey Devils,1,4,False
-2026010063,2026-09-26,NHL,20262027,Vegas Golden Knights,San Jose Sharks,2,4,False
-2026010064,2026-09-26,NHL,20262027,Ottawa Senators,Montréal Canadiens,4,3,False
-2026010065,2026-09-26,NHL,20262027,Montréal Canadiens,Ottawa Senators,4,2,False
 822679,2026-09-27,MLB,2026,Washington Nationals,New York Mets,6,4,False
 822761,2026-09-27,MLB,2026,Toronto Blue Jays,Cincinnati Reds,5,1,False
 823084,2026-09-27,MLB,2026,Seattle Mariners,Los Angeles Angels,7,3,False
@@ -2895,6 +2863,21 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 824542,2026-09-27,MLB,2026,Chicago White Sox,Colorado Rockies,4,2,False
 824705,2026-09-27,MLB,2026,Boston Red Sox,Chicago Cubs,2,6,False
 824948,2026-09-27,MLB,2026,Athletics,Houston Astros,0,9,False
+401872949,2026-09-27,NFL,2026,Cleveland Browns,Carolina Panthers,21,18,False
+401872950,2026-09-27,NFL,2026,Pittsburgh Steelers,Cincinnati Bengals,30,27,False
+401872951,2026-09-27,NFL,2026,Indianapolis Colts,Houston Texans,19,17,False
+401872952,2026-09-27,NFL,2026,Miami Dolphins,Kansas City Chiefs,10,24,False
+401872953,2026-09-27,NFL,2026,Buffalo Bills,Los Angeles Chargers,24,16,False
+401872954,2026-09-27,NFL,2026,Detroit Lions,New York Jets,31,24,False
+401872955,2026-09-27,NFL,2026,Washington Commanders,Seattle Seahawks,33,31,False
+401872956,2026-09-27,NFL,2026,New York Giants,Tennessee Titans,12,7,False
+401872957,2026-09-27,NFL,2026,Jacksonville Jaguars,New England Patriots,35,6,False
+401872958,2026-09-27,NFL,2026,San Francisco 49ers,Arizona Cardinals,36,30,False
+401872959,2026-09-27,NFL,2026,Tampa Bay Buccaneers,Minnesota Vikings,16,23,False
+401872960,2026-09-27,NFL,2026,Dallas Cowboys,Baltimore Ravens,31,34,True
+401872961,2026-09-27,NFL,2026,New Orleans Saints,Las Vegas Raiders,27,35,False
+401872962,2026-09-27,NFL,2026,Denver Broncos,Los Angeles Rams,30,26,False
+401872963,2026-09-28,NFL,2026,Chicago Bears,Philadelphia Eagles,27,7,False
 2026020001,2026-09-29,NHL,20262027,Carolina Hurricanes,Florida Panthers,0,1,False
 2026020002,2026-09-29,NHL,20262027,Toronto Maple Leafs,Montréal Canadiens,2,3,False
 2026020003,2026-09-29,NHL,20262027,Boston Bruins,New York Rangers,3,0,False
@@ -2903,6 +2886,7 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020006,2026-09-30,NHL,20262027,Philadelphia Flyers,Pittsburgh Penguins,0,7,False
 2026020007,2026-09-30,NHL,20262027,Colorado Avalanche,Los Angeles Kings,8,4,False
 2026020008,2026-09-30,NHL,20262027,Toronto Maple Leafs,New York Islanders,2,1,False
+401872964,2026-10-01,NFL,2026,Cleveland Browns,Pittsburgh Steelers,27,24,False
 2026020009,2026-10-01,NHL,20262027,New Jersey Devils,Philadelphia Flyers,3,2,False
 2026020010,2026-10-01,NHL,20262027,New York Rangers,Tampa Bay Lightning,5,1,False
 2026020011,2026-10-01,NHL,20262027,Columbus Blue Jackets,Buffalo Sabres,6,3,False
@@ -2929,11 +2913,26 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020032,2026-10-03,NHL,20262027,Colorado Avalanche,St. Louis Blues,6,1,False
 2026020033,2026-10-03,NHL,20262027,Vancouver Canucks,Calgary Flames,4,1,False
 2026020034,2026-10-03,NHL,20262027,San Jose Sharks,Los Angeles Kings,5,4,False
+401872965,2026-10-04,NFL,2026,Washington Commanders,Indianapolis Colts,13,30,True
+401872966,2026-10-04,NFL,2026,New York Giants,Arizona Cardinals,36,24,False
+401872967,2026-10-04,NFL,2026,Houston Texans,Dallas Cowboys,30,34,False
+401872968,2026-10-04,NFL,2026,Tampa Bay Buccaneers,Green Bay Packers,14,17,False
+401872969,2026-10-04,NFL,2026,Cincinnati Bengals,Jacksonville Jaguars,17,22,False
+401872970,2026-10-04,NFL,2026,Philadelphia Eagles,Los Angeles Rams,20,24,False
+401872971,2026-10-04,NFL,2026,Buffalo Bills,New England Patriots,26,29,False
+401872972,2026-10-04,NFL,2026,Chicago Bears,New York Jets,23,12,False
+401872973,2026-10-04,NFL,2026,Baltimore Ravens,Tennessee Titans,24,18,False
+401872974,2026-10-04,NFL,2026,Minnesota Vikings,Miami Dolphins,15,10,False
+401872975,2026-10-04,NFL,2026,San Francisco 49ers,Denver Broncos,24,14,False
+401872976,2026-10-04,NFL,2026,Las Vegas Raiders,Kansas City Chiefs,27,30,False
+401872977,2026-10-04,NFL,2026,Seattle Seahawks,Los Angeles Chargers,30,23,False
+401872978,2026-10-04,NFL,2026,Carolina Panthers,Detroit Lions,32,26,False
 2026020035,2026-10-04,NHL,20262027,Detroit Red Wings,Winnipeg Jets,2,3,False
 2026020036,2026-10-04,NHL,20262027,New York Rangers,Utah Mammoth,4,2,False
 2026020037,2026-10-04,NHL,20262027,Anaheim Ducks,Florida Panthers,3,2,False
 2026020038,2026-10-04,NHL,20262027,Seattle Kraken,Calgary Flames,6,1,False
 2026020039,2026-10-04,NHL,20262027,Vancouver Canucks,Vegas Golden Knights,2,3,False
+401872979,2026-10-05,NFL,2026,New Orleans Saints,Atlanta Falcons,24,45,False
 2026020040,2026-10-05,NHL,20262027,Tampa Bay Lightning,Philadelphia Flyers,4,1,False
 2026020041,2026-10-05,NHL,20262027,Boston Bruins,Ottawa Senators,1,4,False
 2026020042,2026-10-05,NHL,20262027,Pittsburgh Penguins,Winnipeg Jets,2,3,False
@@ -2950,6 +2949,7 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020053,2026-10-07,NHL,20262027,Washington Capitals,Pittsburgh Penguins,5,3,False
 2026020054,2026-10-07,NHL,20262027,Winnipeg Jets,Colorado Avalanche,3,2,False
 2026020055,2026-10-07,NHL,20262027,Anaheim Ducks,Edmonton Oilers,2,5,False
+401872980,2026-10-08,NFL,2026,Dallas Cowboys,Tampa Bay Buccaneers,16,24,False
 2026020056,2026-10-08,NHL,20262027,Boston Bruins,Utah Mammoth,6,1,False
 2026020057,2026-10-08,NHL,20262027,Buffalo Sabres,Dallas Stars,0,4,False
 2026020058,2026-10-08,NHL,20262027,Montréal Canadiens,Nashville Predators,2,5,False
@@ -2978,9 +2978,23 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020081,2026-10-10,NHL,20262027,New York Islanders,Tampa Bay Lightning,3,5,False
 2026020082,2026-10-10,NHL,20262027,Calgary Flames,Anaheim Ducks,2,4,False
 2026020083,2026-10-10,NHL,20262027,Vegas Golden Knights,Los Angeles Kings,2,1,False
+401872981,2026-10-11,NFL,2026,Jacksonville Jaguars,Philadelphia Eagles,19,17,True
+401872982,2026-10-11,NFL,2026,Miami Dolphins,Cincinnati Bengals,24,31,False
+401872983,2026-10-11,NFL,2026,New York Jets,Cleveland Browns,17,12,False
+401872984,2026-10-11,NFL,2026,Tennessee Titans,Houston Texans,3,26,False
+401872985,2026-10-11,NFL,2026,Pittsburgh Steelers,Indianapolis Colts,34,22,False
+401872986,2026-10-11,NFL,2026,New England Patriots,Las Vegas Raiders,45,17,False
+401872987,2026-10-11,NFL,2026,New Orleans Saints,Minnesota Vikings,13,23,False
+401872988,2026-10-11,NFL,2026,Washington Commanders,New York Giants,27,27,False
+401872989,2026-10-11,NFL,2026,Los Angeles Chargers,Denver Broncos,17,23,False
+401872990,2026-10-11,NFL,2026,Green Bay Packers,Chicago Bears,31,7,False
+401872991,2026-10-11,NFL,2026,Arizona Cardinals,Detroit Lions,21,45,False
+401872992,2026-10-11,NFL,2026,Seattle Seahawks,San Francisco 49ers,29,32,False
+401872993,2026-10-11,NFL,2026,Atlanta Falcons,Baltimore Ravens,23,30,False
 2026020084,2026-10-11,NHL,20262027,Washington Capitals,Seattle Kraken,3,5,False
 2026020085,2026-10-11,NHL,20262027,New York Rangers,Vancouver Canucks,6,2,False
 2026020086,2026-10-11,NHL,20262027,Philadelphia Flyers,Carolina Hurricanes,1,4,False
+401872994,2026-10-12,NFL,2026,Los Angeles Rams,Buffalo Bills,34,37,False
 2026020087,2026-10-12,NHL,20262027,Buffalo Sabres,Florida Panthers,5,3,False
 2026020088,2026-10-12,NHL,20262027,New Jersey Devils,Ottawa Senators,1,4,False
 2026020089,2026-10-12,NHL,20262027,Minnesota Wild,Vegas Golden Knights,4,2,False
@@ -3002,6 +3016,7 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020105,2026-10-13,NHL,20262027,San Jose Sharks,Boston Bruins,3,6,False
 2026020106,2026-10-14,NHL,20262027,Washington Capitals,Montréal Canadiens,5,4,False
 2026020107,2026-10-14,NHL,20262027,Colorado Avalanche,Dallas Stars,2,3,False
+401872995,2026-10-15,NFL,2026,Denver Broncos,Seattle Seahawks,17,14,False
 2026020108,2026-10-15,NHL,20262027,Toronto Maple Leafs,Buffalo Sabres,4,5,False
 2026020109,2026-10-15,NHL,20262027,Ottawa Senators,New York Islanders,2,1,False
 2026020110,2026-10-15,NHL,20262027,Detroit Red Wings,Philadelphia Flyers,2,1,False
@@ -3029,12 +3044,28 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020132,2026-10-17,NHL,20262027,Los Angeles Kings,Boston Bruins,1,4,False
 2026020133,2026-10-17,NHL,20262027,Utah Mammoth,Edmonton Oilers,2,6,False
 2026020134,2026-10-17,NHL,20262027,Vegas Golden Knights,Pittsburgh Penguins,6,2,False
+401872996,2026-10-18,NFL,2026,Jacksonville Jaguars,Houston Texans,31,34,True
+401872997,2026-10-18,NFL,2026,Cleveland Browns,Baltimore Ravens,13,10,False
+401872998,2026-10-18,NFL,2026,Philadelphia Eagles,Carolina Panthers,14,25,False
+401872999,2026-10-18,NFL,2026,Atlanta Falcons,Chicago Bears,23,31,False
+401873000,2026-10-18,NFL,2026,New York Giants,New Orleans Saints,27,34,False
+401873001,2026-10-18,NFL,2026,New England Patriots,New York Jets,26,19,False
+401873002,2026-10-18,NFL,2026,Tampa Bay Buccaneers,Pittsburgh Steelers,19,26,False
+401873003,2026-10-18,NFL,2026,Indianapolis Colts,Tennessee Titans,20,26,False
+401873004,2026-10-18,NFL,2026,Los Angeles Rams,Arizona Cardinals,16,18,False
+401873005,2026-10-18,NFL,2026,Las Vegas Raiders,Buffalo Bills,30,33,False
+401873006,2026-10-18,NFL,2026,Kansas City Chiefs,Los Angeles Chargers,22,6,False
+401873007,2026-10-18,NFL,2026,Green Bay Packers,Dallas Cowboys,23,13,False
 2026020135,2026-10-18,NHL,20262027,Minnesota Wild,Columbus Blue Jackets,2,1,False
 2026020136,2026-10-18,NHL,20262027,Calgary Flames,Carolina Hurricanes,3,2,False
+401873008,2026-10-19,NFL,2026,San Francisco 49ers,Washington Commanders,23,17,False
 2026020137,2026-10-19,NHL,20262027,New York Rangers,Anaheim Ducks,5,2,False
 2026020138,2026-10-19,NHL,20262027,Philadelphia Flyers,Colorado Avalanche,3,2,False
 2026020139,2026-10-19,NHL,20262027,Toronto Maple Leafs,San Jose Sharks,3,1,False
 2026020140,2026-10-19,NHL,20262027,Utah Mammoth,Pittsburgh Penguins,5,4,False
+21717855,2026-10-20,NBA,2026,Detroit Pistons,Boston Celtics,121,113,False
+21717856,2026-10-20,NBA,2026,New York Knicks,Philadelphia 76ers,100,106,False
+21717857,2026-10-20,NBA,2026,San Antonio Spurs,Oklahoma City Thunder,104,116,False
 2026020141,2026-10-20,NHL,20262027,Montréal Canadiens,San Jose Sharks,3,4,False
 2026020142,2026-10-20,NHL,20262027,New Jersey Devils,Colorado Avalanche,4,3,False
 2026020143,2026-10-20,NHL,20262027,New York Islanders,Anaheim Ducks,3,2,False
@@ -3046,8 +3077,22 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020149,2026-10-20,NHL,20262027,Seattle Kraken,Detroit Red Wings,4,3,False
 2026020150,2026-10-20,NHL,20262027,Vancouver Canucks,Carolina Hurricanes,3,6,False
 2026020151,2026-10-20,NHL,20262027,Vegas Golden Knights,Tampa Bay Lightning,2,6,False
+21717858,2026-10-21,NBA,2026,Miami Heat,Minnesota Timberwolves,106,131,False
+21717859,2026-10-21,NBA,2026,Los Angeles Lakers,Golden State Warriors,127,105,False
+21717922,2026-10-21,NBA,2026,Orlando Magic,Atlanta Hawks,125,132,False
+21717923,2026-10-21,NBA,2026,Washington Wizards,Milwaukee Bucks,128,116,False
+21717924,2026-10-21,NBA,2026,Brooklyn Nets,Charlotte Hornets,103,110,False
+21717926,2026-10-21,NBA,2026,Toronto Raptors,Chicago Bulls,135,92,False
+21717927,2026-10-21,NBA,2026,Memphis Grizzlies,Utah Jazz,123,103,False
+21717928,2026-10-21,NBA,2026,New Orleans Pelicans,Indiana Pacers,120,123,False
+21717929,2026-10-21,NBA,2026,Houston Rockets,Dallas Mavericks,128,110,False
+21717930,2026-10-21,NBA,2026,Portland Trail Blazers,Phoenix Suns,124,83,False
+21717931,2026-10-21,NBA,2026,LA Clippers,Sacramento Kings,121,96,False
 2026020152,2026-10-21,NHL,20262027,Buffalo Sabres,Philadelphia Flyers,1,3,False
 2026020153,2026-10-21,NHL,20262027,Ottawa Senators,Florida Panthers,5,1,False
+21717860,2026-10-22,NBA,2026,Philadelphia 76ers,Cleveland Cavaliers,114,106,False
+21717861,2026-10-22,NBA,2026,Oklahoma City Thunder,Denver Nuggets,96,84,False
+401873010,2026-10-22,NFL,2026,Chicago Bears,New England Patriots,30,24,False
 2026020154,2026-10-22,NHL,20262027,Boston Bruins,Nashville Predators,6,0,False
 2026020155,2026-10-22,NHL,20262027,Toronto Maple Leafs,New York Rangers,5,4,False
 2026020156,2026-10-22,NHL,20262027,Ottawa Senators,San Jose Sharks,2,6,False
@@ -3060,8 +3105,28 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020163,2026-10-22,NHL,20262027,Edmonton Oilers,Carolina Hurricanes,6,5,False
 2026020164,2026-10-22,NHL,20262027,Seattle Kraken,Utah Mammoth,5,3,False
 2026020165,2026-10-22,NHL,20262027,Vancouver Canucks,Detroit Red Wings,2,5,False
+21717862,2026-10-23,NBA,2026,Boston Celtics,New York Knicks,107,103,False
+21717863,2026-10-23,NBA,2026,San Antonio Spurs,Houston Rockets,110,114,False
+21717936,2026-10-23,NBA,2026,Charlotte Hornets,Atlanta Hawks,81,128,False
+21717937,2026-10-23,NBA,2026,Indiana Pacers,Dallas Mavericks,105,121,False
+21717938,2026-10-23,NBA,2026,Orlando Magic,Minnesota Timberwolves,93,115,False
+21717939,2026-10-23,NBA,2026,Washington Wizards,Toronto Raptors,102,112,False
+21717940,2026-10-23,NBA,2026,Miami Heat,Detroit Pistons,111,128,False
+21717941,2026-10-23,NBA,2026,Milwaukee Bucks,Chicago Bulls,125,132,False
+21717942,2026-10-23,NBA,2026,Utah Jazz,New Orleans Pelicans,120,119,False
+21717943,2026-10-23,NBA,2026,Golden State Warriors,Memphis Grizzlies,108,111,False
+21717944,2026-10-23,NBA,2026,Los Angeles Lakers,LA Clippers,125,117,False
+21717945,2026-10-23,NBA,2026,Sacramento Kings,Portland Trail Blazers,120,128,False
 2026020166,2026-10-23,NHL,20262027,Chicago Blackhawks,Montréal Canadiens,1,4,False
 2026020167,2026-10-23,NHL,20262027,Colorado Avalanche,Tampa Bay Lightning,6,3,False
+21717946,2026-10-24,NBA,2026,Charlotte Hornets,Miami Heat,115,110,False
+21717947,2026-10-24,NBA,2026,Cleveland Cavaliers,Brooklyn Nets,125,121,False
+21717948,2026-10-24,NBA,2026,Philadelphia 76ers,Milwaukee Bucks,127,116,False
+21717949,2026-10-24,NBA,2026,Atlanta Hawks,Houston Rockets,114,121,False
+21717950,2026-10-24,NBA,2026,Chicago Bulls,Washington Wizards,120,124,False
+21717951,2026-10-24,NBA,2026,Dallas Mavericks,San Antonio Spurs,106,122,False
+21717953,2026-10-24,NBA,2026,Denver Nuggets,New Orleans Pelicans,141,135,False
+21717954,2026-10-24,NBA,2026,Phoenix Suns,Golden State Warriors,131,122,False
 2026020168,2026-10-24,NHL,20262027,Philadelphia Flyers,Anaheim Ducks,4,5,False
 2026020169,2026-10-24,NHL,20262027,New Jersey Devils,Los Angeles Kings,3,1,False
 2026020170,2026-10-24,NHL,20262027,Boston Bruins,San Jose Sharks,6,4,False
@@ -3074,14 +3139,47 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020177,2026-10-24,NHL,20262027,Utah Mammoth,Tampa Bay Lightning,5,4,False
 2026020178,2026-10-24,NHL,20262027,Calgary Flames,Detroit Red Wings,4,1,False
 2026020179,2026-10-24,NHL,20262027,Seattle Kraken,Minnesota Wild,1,5,False
+21717955,2026-10-25,NBA,2026,Utah Jazz,Los Angeles Lakers,123,132,False
+21717956,2026-10-25,NBA,2026,Brooklyn Nets,Indiana Pacers,109,136,False
+21717957,2026-10-25,NBA,2026,New York Knicks,Orlando Magic,102,111,False
+21717958,2026-10-25,NBA,2026,Minnesota Timberwolves,Toronto Raptors,117,94,False
+21717959,2026-10-25,NBA,2026,Oklahoma City Thunder,LA Clippers,108,101,False
+21717960,2026-10-25,NBA,2026,Philadelphia 76ers,Detroit Pistons,93,106,False
+21717961,2026-10-25,NBA,2026,Sacramento Kings,Memphis Grizzlies,112,123,False
+401873011,2026-10-25,NFL,2026,New Orleans Saints,Pittsburgh Steelers,10,16,True
+401873012,2026-10-25,NFL,2026,Baltimore Ravens,Cincinnati Bengals,13,35,False
+401873013,2026-10-25,NFL,2026,Tennessee Titans,Cleveland Browns,24,27,False
+401873014,2026-10-25,NFL,2026,Minnesota Vikings,Indianapolis Colts,16,10,False
+401873015,2026-10-25,NFL,2026,New York Jets,Miami Dolphins,25,28,False
+401873016,2026-10-25,NFL,2026,Houston Texans,New York Giants,21,27,False
+401873017,2026-10-25,NFL,2026,Atlanta Falcons,San Francisco 49ers,29,20,False
+401873018,2026-10-25,NFL,2026,Carolina Panthers,Tampa Bay Buccaneers,13,43,False
+401873019,2026-10-25,NFL,2026,Arizona Cardinals,Denver Broncos,16,30,False
+401873020,2026-10-25,NFL,2026,Detroit Lions,Green Bay Packers,20,17,False
+401873021,2026-10-25,NFL,2026,Las Vegas Raiders,Los Angeles Rams,21,35,False
+401873022,2026-10-25,NFL,2026,Seattle Seahawks,Kansas City Chiefs,20,3,False
 2026020180,2026-10-25,NHL,20262027,Chicago Blackhawks,Florida Panthers,2,3,False
 2026020181,2026-10-25,NHL,20262027,Dallas Stars,New York Islanders,6,3,False
 2026020182,2026-10-25,NHL,20262027,Winnipeg Jets,Montréal Canadiens,1,2,True
 2026020183,2026-10-25,NHL,20262027,Nashville Predators,Colorado Avalanche,6,2,False
 2026020184,2026-10-25,NHL,20262027,Vancouver Canucks,Minnesota Wild,2,4,False
+21717962,2026-10-26,NBA,2026,Charlotte Hornets,Washington Wizards,110,103,False
+21717963,2026-10-26,NBA,2026,Cleveland Cavaliers,Minnesota Timberwolves,127,125,False
+21717964,2026-10-26,NBA,2026,Boston Celtics,Chicago Bulls,134,99,False
+21717965,2026-10-26,NBA,2026,Miami Heat,Dallas Mavericks,109,113,False
+21717966,2026-10-26,NBA,2026,Milwaukee Bucks,Indiana Pacers,110,102,False
+21717967,2026-10-26,NBA,2026,Oklahoma City Thunder,Phoenix Suns,125,114,False
+21717968,2026-10-26,NBA,2026,Houston Rockets,Atlanta Hawks,120,110,False
+21717969,2026-10-26,NBA,2026,Utah Jazz,Memphis Grizzlies,105,110,False
+21717970,2026-10-26,NBA,2026,Denver Nuggets,Golden State Warriors,114,134,False
+401873009,2026-10-26,NFL,2026,Philadelphia Eagles,Dallas Cowboys,21,38,False
 2026020185,2026-10-26,NHL,20262027,New York Rangers,Los Angeles Kings,3,6,False
 2026020186,2026-10-26,NHL,20262027,Calgary Flames,Toronto Maple Leafs,5,2,False
 2026020187,2026-10-26,NHL,20262027,Edmonton Oilers,Detroit Red Wings,3,4,False
+21717971,2026-10-27,NBA,2026,Boston Celtics,Brooklyn Nets,125,124,False
+21717972,2026-10-27,NBA,2026,New York Knicks,Detroit Pistons,111,97,False
+21717973,2026-10-27,NBA,2026,San Antonio Spurs,Sacramento Kings,130,103,False
+21717974,2026-10-27,NBA,2026,Los Angeles Lakers,Portland Trail Blazers,129,136,False
 2026020188,2026-10-27,NHL,20262027,Philadelphia Flyers,Columbus Blue Jackets,3,4,False
 2026020189,2026-10-27,NHL,20262027,Carolina Hurricanes,Boston Bruins,2,1,False
 2026020190,2026-10-27,NHL,20262027,Chicago Blackhawks,Los Angeles Kings,2,1,False
@@ -3093,10 +3191,26 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020196,2026-10-27,NHL,20262027,Vegas Golden Knights,Ottawa Senators,4,1,False
 2026020197,2026-10-27,NHL,20262027,Anaheim Ducks,Vancouver Canucks,5,6,False
 2026020198,2026-10-27,NHL,20262027,San Jose Sharks,Buffalo Sabres,0,2,False
+21717975,2026-10-28,NBA,2026,Atlanta Hawks,Miami Heat,117,129,False
+21717976,2026-10-28,NBA,2026,Cleveland Cavaliers,Washington Wizards,121,111,False
+21717977,2026-10-28,NBA,2026,Detroit Pistons,Charlotte Hornets,97,89,False
+21717978,2026-10-28,NBA,2026,Indiana Pacers,Philadelphia 76ers,109,114,False
+21717979,2026-10-28,NBA,2026,Toronto Raptors,Orlando Magic,129,99,False
+21717980,2026-10-28,NBA,2026,Chicago Bulls,New York Knicks,127,133,False
+21717981,2026-10-28,NBA,2026,Milwaukee Bucks,Houston Rockets,100,132,False
+21717982,2026-10-28,NBA,2026,Minnesota Timberwolves,Golden State Warriors,114,119,False
+21717983,2026-10-28,NBA,2026,New Orleans Pelicans,Denver Nuggets,91,104,False
+21717984,2026-10-28,NBA,2026,Utah Jazz,San Antonio Spurs,111,117,False
+21717985,2026-10-28,NBA,2026,Dallas Mavericks,Oklahoma City Thunder,120,96,False
+21717986,2026-10-28,NBA,2026,LA Clippers,Los Angeles Lakers,87,103,False
 2026020199,2026-10-28,NHL,20262027,Washington Capitals,Philadelphia Flyers,5,2,False
 2026020200,2026-10-28,NHL,20262027,Edmonton Oilers,Calgary Flames,4,0,False
 2026020201,2026-10-28,NHL,20262027,Colorado Avalanche,New Jersey Devils,5,2,False
 2026020202,2026-10-28,NHL,20262027,Seattle Kraken,Toronto Maple Leafs,5,4,False
+21717987,2026-10-29,NBA,2026,Atlanta Hawks,Cleveland Cavaliers,114,111,False
+21717988,2026-10-29,NBA,2026,New Orleans Pelicans,Sacramento Kings,132,120,False
+21717989,2026-10-29,NBA,2026,Portland Trail Blazers,Memphis Grizzlies,103,124,False
+401873023,2026-10-29,NFL,2026,Green Bay Packers,Carolina Panthers,27,19,False
 2026020203,2026-10-29,NHL,20262027,Detroit Red Wings,Chicago Blackhawks,4,1,False
 2026020204,2026-10-29,NHL,20262027,Tampa Bay Lightning,Winnipeg Jets,6,4,False
 2026020205,2026-10-29,NHL,20262027,Pittsburgh Penguins,Utah Mammoth,3,4,False
@@ -3108,9 +3222,26 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020211,2026-10-29,NHL,20262027,Anaheim Ducks,Buffalo Sabres,6,7,False
 2026020212,2026-10-29,NHL,20262027,Los Angeles Kings,Ottawa Senators,6,5,False
 2026020213,2026-10-29,NHL,20262027,San Jose Sharks,Vancouver Canucks,3,2,False
+21717990,2026-10-30,NBA,2026,Washington Wizards,Charlotte Hornets,95,79,False
+21717992,2026-10-30,NBA,2026,Boston Celtics,Chicago Bulls,125,111,False
+21717993,2026-10-30,NBA,2026,Brooklyn Nets,Detroit Pistons,94,110,False
+21717994,2026-10-30,NBA,2026,Philadelphia 76ers,New York Knicks,98,93,False
+21717995,2026-10-30,NBA,2026,Toronto Raptors,Orlando Magic,114,121,False
+21717996,2026-10-30,NBA,2026,Miami Heat,Indiana Pacers,145,125,False
+21717997,2026-10-30,NBA,2026,Dallas Mavericks,Houston Rockets,116,111,False
+21717998,2026-10-30,NBA,2026,Minnesota Timberwolves,LA Clippers,127,101,False
+21717999,2026-10-30,NBA,2026,Golden State Warriors,Los Angeles Lakers,112,95,False
+21718000,2026-10-30,NBA,2026,Phoenix Suns,Denver Nuggets,120,127,False
 2026020214,2026-10-30,NHL,20262027,Vegas Golden Knights,New Jersey Devils,2,5,False
 2026020215,2026-10-30,NHL,20262027,Florida Panthers,Winnipeg Jets,5,2,False
 2026020216,2026-10-30,NHL,20262027,Calgary Flames,Seattle Kraken,6,2,False
+21718001,2026-10-31,NBA,2026,Utah Jazz,Portland Trail Blazers,90,112,False
+21718002,2026-10-31,NBA,2026,Charlotte Hornets,Philadelphia 76ers,104,109,False
+21718003,2026-10-31,NBA,2026,New Orleans Pelicans,Atlanta Hawks,121,99,False
+21718004,2026-10-31,NBA,2026,Memphis Grizzlies,Sacramento Kings,136,105,False
+21718005,2026-10-31,NBA,2026,Milwaukee Bucks,Cleveland Cavaliers,111,136,False
+21718006,2026-10-31,NBA,2026,San Antonio Spurs,Minnesota Timberwolves,121,111,False
+21718007,2026-10-31,NBA,2026,Houston Rockets,Oklahoma City Thunder,119,98,False
 2026020217,2026-10-31,NHL,20262027,Boston Bruins,Chicago Blackhawks,5,4,False
 2026020218,2026-10-31,NHL,20262027,Detroit Red Wings,St. Louis Blues,4,5,False
 2026020219,2026-10-31,NHL,20262027,Nashville Predators,Tampa Bay Lightning,5,4,False
@@ -3121,11 +3252,43 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020224,2026-10-31,NHL,20262027,Vancouver Canucks,Toronto Maple Leafs,2,4,False
 2026020225,2026-10-31,NHL,20262027,Dallas Stars,Columbus Blue Jackets,3,1,False
 2026020226,2026-10-31,NHL,20262027,Colorado Avalanche,Calgary Flames,5,2,False
+21718008,2026-11-01,NBA,2026,Orlando Magic,Boston Celtics,97,108,False
+21718009,2026-11-01,NBA,2026,Indiana Pacers,Brooklyn Nets,90,98,False
+21718010,2026-11-01,NBA,2026,Golden State Warriors,LA Clippers,124,112,False
+21718011,2026-11-01,NBA,2026,Los Angeles Lakers,Toronto Raptors,131,125,False
+401873024,2026-11-01,NFL,2026,Dallas Cowboys,Arizona Cardinals,30,33,False
+401873025,2026-11-01,NFL,2026,Tampa Bay Buccaneers,Atlanta Falcons,16,0,False
+401873026,2026-11-01,NFL,2026,Buffalo Bills,Baltimore Ravens,36,10,False
+401873027,2026-11-01,NFL,2026,Pittsburgh Steelers,Cleveland Browns,27,6,False
+401873028,2026-11-01,NFL,2026,Jacksonville Jaguars,Indianapolis Colts,42,7,False
+401873029,2026-11-01,NFL,2026,New York Jets,Las Vegas Raiders,33,38,False
+401873030,2026-11-01,NFL,2026,Detroit Lions,Minnesota Vikings,19,15,False
+401873031,2026-11-01,NFL,2026,Cincinnati Bengals,Tennessee Titans,43,36,False
+401873032,2026-11-01,NFL,2026,Los Angeles Rams,Los Angeles Chargers,24,9,False
+401873033,2026-11-01,NFL,2026,Denver Broncos,Kansas City Chiefs,28,24,False
+401873034,2026-11-01,NFL,2026,Miami Dolphins,New England Patriots,19,24,False
+401873035,2026-11-01,NFL,2026,Washington Commanders,Philadelphia Eagles,27,10,False
 2026020227,2026-11-01,NHL,20262027,Carolina Hurricanes,Winnipeg Jets,7,0,False
 2026020228,2026-11-01,NHL,20262027,Washington Capitals,Minnesota Wild,1,5,False
 2026020229,2026-11-01,NHL,20262027,Philadelphia Flyers,Utah Mammoth,6,3,False
 2026020230,2026-11-01,NHL,20262027,New York Rangers,Edmonton Oilers,1,4,False
 2026020231,2026-11-01,NHL,20262027,Anaheim Ducks,Ottawa Senators,6,3,False
+21718012,2026-11-02,NBA,2026,Cleveland Cavaliers,Oklahoma City Thunder,112,117,False
+21718013,2026-11-02,NBA,2026,Charlotte Hornets,Detroit Pistons,91,124,False
+21718014,2026-11-02,NBA,2026,Indiana Pacers,Atlanta Hawks,104,108,False
+21718015,2026-11-02,NBA,2026,New York Knicks,Brooklyn Nets,103,90,False
+21718016,2026-11-02,NBA,2026,Orlando Magic,Washington Wizards,94,103,False
+21718017,2026-11-02,NBA,2026,Philadelphia 76ers,Chicago Bulls,126,107,False
+21718018,2026-11-02,NBA,2026,Dallas Mavericks,Sacramento Kings,100,115,False
+21718019,2026-11-02,NBA,2026,Memphis Grizzlies,New Orleans Pelicans,134,135,False
+21718020,2026-11-02,NBA,2026,Minnesota Timberwolves,Milwaukee Bucks,112,100,False
+21718021,2026-11-02,NBA,2026,Houston Rockets,Boston Celtics,109,93,False
+21718022,2026-11-02,NBA,2026,San Antonio Spurs,Utah Jazz,119,97,False
+21718023,2026-11-02,NBA,2026,Denver Nuggets,Portland Trail Blazers,110,118,False
+21718024,2026-11-02,NBA,2026,Golden State Warriors,Phoenix Suns,116,113,False
+21718025,2026-11-02,NBA,2026,LA Clippers,Toronto Raptors,118,125,False
+21718026,2026-11-02,NBA,2026,Los Angeles Lakers,Miami Heat,138,117,False
+401873036,2026-11-02,NFL,2026,Seattle Seahawks,Chicago Bears,17,34,False
 2026020232,2026-11-02,NHL,20262027,Boston Bruins,Vegas Golden Knights,3,2,False
 2026020233,2026-11-02,NHL,20262027,Florida Panthers,Detroit Red Wings,3,5,False
 2026020234,2026-11-02,NHL,20262027,Chicago Blackhawks,Colorado Avalanche,2,5,False
@@ -3141,10 +3304,27 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020244,2026-11-03,NHL,20262027,Columbus Blue Jackets,Colorado Avalanche,7,2,False
 2026020245,2026-11-03,NHL,20262027,Nashville Predators,Carolina Hurricanes,4,1,False
 2026020246,2026-11-03,NHL,20262027,Vancouver Canucks,Anaheim Ducks,4,5,False
+21718027,2026-11-04,NBA,2026,Detroit Pistons,Philadelphia 76ers,106,112,False
+21718028,2026-11-04,NBA,2026,Washington Wizards,Atlanta Hawks,105,120,False
+21718029,2026-11-04,NBA,2026,Boston Celtics,Milwaukee Bucks,109,102,False
+21718030,2026-11-04,NBA,2026,Brooklyn Nets,Charlotte Hornets,114,104,False
+21718031,2026-11-04,NBA,2026,New York Knicks,Chicago Bulls,135,105,False
+21718032,2026-11-04,NBA,2026,Memphis Grizzlies,Indiana Pacers,103,107,False
+21718033,2026-11-04,NBA,2026,New Orleans Pelicans,Utah Jazz,120,113,False
+21718034,2026-11-04,NBA,2026,Oklahoma City Thunder,Cleveland Cavaliers,124,116,False
+21718035,2026-11-04,NBA,2026,Houston Rockets,Minnesota Timberwolves,107,117,False
+21718036,2026-11-04,NBA,2026,Denver Nuggets,Toronto Raptors,128,109,False
+21718037,2026-11-04,NBA,2026,Phoenix Suns,Portland Trail Blazers,119,132,False
+21718038,2026-11-04,NBA,2026,San Antonio Spurs,Dallas Mavericks,112,111,False
+21718039,2026-11-04,NBA,2026,Sacramento Kings,Los Angeles Lakers,103,116,False
+21718040,2026-11-04,NBA,2026,LA Clippers,Miami Heat,116,117,False
 2026020247,2026-11-04,NHL,20262027,Buffalo Sabres,Ottawa Senators,1,2,False
 2026020248,2026-11-04,NHL,20262027,Florida Panthers,Chicago Blackhawks,5,3,False
 2026020249,2026-11-04,NHL,20262027,Los Angeles Kings,San Jose Sharks,7,2,False
 2026020250,2026-11-04,NHL,20262027,Seattle Kraken,Calgary Flames,2,1,False
+21718041,2026-11-05,NBA,2026,Phoenix Suns,Orlando Magic,117,104,False
+21718042,2026-11-05,NBA,2026,Golden State Warriors,Miami Heat,120,100,False
+401873037,2026-11-05,NFL,2026,Baltimore Ravens,Jacksonville Jaguars,10,33,False
 2026020251,2026-11-05,NHL,20262027,Montréal Canadiens,Utah Mammoth,5,4,False
 2026020252,2026-11-05,NHL,20262027,Detroit Red Wings,Vegas Golden Knights,1,2,False
 2026020253,2026-11-05,NHL,20262027,Tampa Bay Lightning,Chicago Blackhawks,4,1,False
@@ -3156,9 +3336,25 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020259,2026-11-05,NHL,20262027,Winnipeg Jets,Vancouver Canucks,6,2,False
 2026020260,2026-11-05,NHL,20262027,Edmonton Oilers,Anaheim Ducks,4,5,False
 2026020261,2026-11-05,NHL,20262027,Colorado Avalanche,Nashville Predators,2,3,False
+21718043,2026-11-06,NBA,2026,Atlanta Hawks,Washington Wizards,139,132,False
+21718044,2026-11-06,NBA,2026,Charlotte Hornets,Boston Celtics,80,119,False
+21718045,2026-11-06,NBA,2026,Cleveland Cavaliers,Philadelphia 76ers,119,95,False
+21718046,2026-11-06,NBA,2026,Dallas Mavericks,Utah Jazz,112,100,False
+21718047,2026-11-06,NBA,2026,Memphis Grizzlies,Oklahoma City Thunder,97,128,False
+21718048,2026-11-06,NBA,2026,Milwaukee Bucks,Toronto Raptors,107,121,False
+21718049,2026-11-06,NBA,2026,New Orleans Pelicans,Minnesota Timberwolves,109,115,False
+21718050,2026-11-06,NBA,2026,Los Angeles Lakers,Portland Trail Blazers,124,118,False
+21718051,2026-11-06,NBA,2026,Sacramento Kings,San Antonio Spurs,109,124,False
 2026020262,2026-11-06,NHL,20262027,Buffalo Sabres,Columbus Blue Jackets,5,2,False
 2026020263,2026-11-06,NHL,20262027,Minnesota Wild,San Jose Sharks,4,1,False
 2026020264,2026-11-06,NHL,20262027,Calgary Flames,Anaheim Ducks,3,5,False
+21718052,2026-11-07,NBA,2026,Indiana Pacers,Denver Nuggets,102,114,False
+21718053,2026-11-07,NBA,2026,Atlanta Hawks,Brooklyn Nets,124,121,False
+21718054,2026-11-07,NBA,2026,Cleveland Cavaliers,New York Knicks,97,109,False
+21718055,2026-11-07,NBA,2026,Oklahoma City Thunder,Washington Wizards,114,75,False
+21718056,2026-11-07,NBA,2026,Golden State Warriors,Orlando Magic,126,119,False
+21718057,2026-11-07,NBA,2026,Phoenix Suns,Houston Rockets,102,99,False
+21718058,2026-11-07,NBA,2026,Portland Trail Blazers,San Antonio Spurs,103,125,False
 2026020265,2026-11-07,NHL,20262027,Washington Capitals,Florida Panthers,4,3,False
 2026020266,2026-11-07,NHL,20262027,Nashville Predators,St. Louis Blues,3,1,False
 2026020267,2026-11-07,NHL,20262027,Seattle Kraken,New York Rangers,3,4,False
@@ -3171,15 +3367,50 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020274,2026-11-07,NHL,20262027,Colorado Avalanche,Detroit Red Wings,4,0,False
 2026020275,2026-11-07,NHL,20262027,Los Angeles Kings,Pittsburgh Penguins,2,5,False
 2026020276,2026-11-07,NHL,20262027,Edmonton Oilers,Vancouver Canucks,4,2,False
+21718059,2026-11-08,NBA,2026,Chicago Bulls,Philadelphia 76ers,121,127,False
+21718060,2026-11-08,NBA,2026,Detroit Pistons,Los Angeles Lakers,116,121,False
+21718061,2026-11-08,NBA,2026,Minnesota Timberwolves,Utah Jazz,115,100,False
+21718062,2026-11-08,NBA,2026,Dallas Mavericks,Brooklyn Nets,130,93,False
+21718063,2026-11-08,NBA,2026,Milwaukee Bucks,Boston Celtics,97,117,False
+21718064,2026-11-08,NBA,2026,LA Clippers,New Orleans Pelicans,139,123,False
+21718065,2026-11-08,NBA,2026,Sacramento Kings,Miami Heat,108,114,False
+401873038,2026-11-08,NFL,2026,Atlanta Falcons,Cincinnati Bengals,17,34,True
+401873039,2026-11-08,NFL,2026,New Orleans Saints,Cleveland Browns,23,22,False
+401873040,2026-11-08,NFL,2026,Indianapolis Colts,Dallas Cowboys,23,27,False
+401873041,2026-11-08,NFL,2026,Carolina Panthers,Denver Broncos,21,26,False
+401873042,2026-11-08,NFL,2026,Miami Dolphins,Detroit Lions,9,19,False
+401873043,2026-11-08,NFL,2026,Washington Commanders,Los Angeles Rams,13,20,False
+401873044,2026-11-08,NFL,2026,Philadelphia Eagles,New York Giants,11,19,False
+401873045,2026-11-08,NFL,2026,Kansas City Chiefs,New York Jets,35,12,False
+401873046,2026-11-08,NFL,2026,Los Angeles Chargers,Houston Texans,22,44,False
+401873047,2026-11-08,NFL,2026,San Francisco 49ers,Las Vegas Raiders,38,17,False
+401873048,2026-11-08,NFL,2026,Seattle Seahawks,Arizona Cardinals,17,3,False
+401873049,2026-11-08,NFL,2026,New England Patriots,Green Bay Packers,27,45,False
+401873050,2026-11-08,NFL,2026,Chicago Bears,Tampa Bay Buccaneers,27,24,False
 2026020277,2026-11-08,NHL,20262027,Boston Bruins,Florida Panthers,4,1,False
 2026020278,2026-11-08,NHL,20262027,Buffalo Sabres,Vegas Golden Knights,1,4,False
 2026020279,2026-11-08,NHL,20262027,Toronto Maple Leafs,New Jersey Devils,0,4,False
 2026020280,2026-11-08,NHL,20262027,Winnipeg Jets,Tampa Bay Lightning,4,3,False
 2026020281,2026-11-08,NHL,20262027,Calgary Flames,Philadelphia Flyers,4,3,False
 2026020282,2026-11-08,NHL,20262027,Anaheim Ducks,Pittsburgh Penguins,5,2,False
+21718066,2026-11-09,NBA,2026,Atlanta Hawks,Los Angeles Lakers,114,124,False
+21718067,2026-11-09,NBA,2026,Charlotte Hornets,Cleveland Cavaliers,124,112,False
+21718068,2026-11-09,NBA,2026,Detroit Pistons,Washington Wizards,122,111,False
+21718069,2026-11-09,NBA,2026,Toronto Raptors,Memphis Grizzlies,102,118,False
+21718070,2026-11-09,NBA,2026,Dallas Mavericks,Indiana Pacers,125,122,False
+21718071,2026-11-09,NBA,2026,Houston Rockets,Denver Nuggets,110,100,False
+21718072,2026-11-09,NBA,2026,Phoenix Suns,San Antonio Spurs,96,122,False
+21718073,2026-11-09,NBA,2026,Golden State Warriors,New Orleans Pelicans,138,87,False
+401873051,2026-11-09,NFL,2026,Minnesota Vikings,Buffalo Bills,6,23,False
 2026020283,2026-11-09,NHL,20262027,Edmonton Oilers,New York Rangers,3,1,False
 2026020284,2026-11-09,NHL,20262027,Vancouver Canucks,Philadelphia Flyers,1,3,False
 2026020285,2026-11-09,NHL,20262027,San Jose Sharks,New York Islanders,3,2,False
+21718074,2026-11-10,NBA,2026,New York Knicks,Milwaukee Bucks,117,85,False
+21718075,2026-11-10,NBA,2026,Philadelphia 76ers,Boston Celtics,101,123,False
+21718076,2026-11-10,NBA,2026,Phoenix Suns,LA Clippers,133,110,False
+21718078,2026-11-10,NBA,2026,Utah Jazz,Miami Heat,109,115,False
+21718079,2026-11-10,NBA,2026,Sacramento Kings,Orlando Magic,100,107,False
+21718080,2026-11-10,NBA,2026,Portland Trail Blazers,Oklahoma City Thunder,123,103,False
 2026020286,2026-11-10,NHL,20262027,Toronto Maple Leafs,Colorado Avalanche,3,6,False
 2026020287,2026-11-10,NHL,20262027,Montréal Canadiens,Minnesota Wild,1,2,False
 2026020288,2026-11-10,NHL,20262027,Ottawa Senators,Washington Capitals,2,3,False
@@ -3187,12 +3418,27 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020290,2026-11-10,NHL,20262027,St. Louis Blues,Detroit Red Wings,3,2,False
 2026020291,2026-11-10,NHL,20262027,Winnipeg Jets,New Jersey Devils,4,2,False
 2026020292,2026-11-10,NHL,20262027,Los Angeles Kings,Nashville Predators,0,3,False
+21718081,2026-11-11,NBA,2026,Indiana Pacers,Washington Wizards,114,101,False
+21718082,2026-11-11,NBA,2026,New York Knicks,Cleveland Cavaliers,107,115,False
+21718083,2026-11-11,NBA,2026,Toronto Raptors,Boston Celtics,93,98,False
+21718084,2026-11-11,NBA,2026,Chicago Bulls,San Antonio Spurs,119,124,False
+21718085,2026-11-11,NBA,2026,Memphis Grizzlies,Denver Nuggets,118,123,False
+21718086,2026-11-11,NBA,2026,Milwaukee Bucks,Los Angeles Lakers,112,123,False
+21718087,2026-11-11,NBA,2026,New Orleans Pelicans,Brooklyn Nets,111,145,False
+21718088,2026-11-11,NBA,2026,Utah Jazz,Orlando Magic,108,123,False
+21718089,2026-11-11,NBA,2026,Houston Rockets,Golden State Warriors,115,108,False
+21718090,2026-11-11,NBA,2026,Portland Trail Blazers,Oklahoma City Thunder,118,108,False
 2026020293,2026-11-11,NHL,20262027,Buffalo Sabres,Tampa Bay Lightning,3,8,False
 2026020294,2026-11-11,NHL,20262027,Calgary Flames,New York Rangers,1,3,False
 2026020295,2026-11-11,NHL,20262027,Edmonton Oilers,Philadelphia Flyers,3,2,False
 2026020296,2026-11-11,NHL,20262027,Vegas Golden Knights,Utah Mammoth,5,3,False
 2026020297,2026-11-11,NHL,20262027,Anaheim Ducks,Nashville Predators,2,4,False
 2026020298,2026-11-11,NHL,20262027,San Jose Sharks,Pittsburgh Penguins,2,3,False
+21718091,2026-11-12,NBA,2026,Philadelphia 76ers,Toronto Raptors,123,112,False
+21718092,2026-11-12,NBA,2026,Washington Wizards,Detroit Pistons,140,144,False
+21718093,2026-11-12,NBA,2026,Minnesota Timberwolves,Dallas Mavericks,133,94,False
+21718094,2026-11-12,NBA,2026,Phoenix Suns,Charlotte Hornets,101,96,False
+401873052,2026-11-12,NFL,2026,New York Giants,Washington Commanders,21,24,False
 2026020299,2026-11-12,NHL,20262027,Boston Bruins,Montréal Canadiens,2,5,False
 2026020300,2026-11-12,NHL,20262027,Toronto Maple Leafs,Minnesota Wild,2,5,False
 2026020301,2026-11-12,NHL,20262027,Ottawa Senators,Colorado Avalanche,4,3,False
@@ -3204,8 +3450,22 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020307,2026-11-12,NHL,20262027,Utah Mammoth,St. Louis Blues,0,1,False
 2026020308,2026-11-12,NHL,20262027,Los Angeles Kings,New York Islanders,2,5,False
 2026020309,2026-11-12,NHL,20262027,Seattle Kraken,Carolina Hurricanes,1,4,True
+21718095,2026-11-13,NBA,2026,Indiana Pacers,New York Knicks,106,104,False
+21718096,2026-11-13,NBA,2026,Orlando Magic,Milwaukee Bucks,107,99,False
+21718097,2026-11-13,NBA,2026,Miami Heat,Cleveland Cavaliers,133,121,False
+21718098,2026-11-13,NBA,2026,Chicago Bulls,Atlanta Hawks,125,117,False
+21718099,2026-11-13,NBA,2026,New Orleans Pelicans,Memphis Grizzlies,111,142,False
+21718100,2026-11-13,NBA,2026,Houston Rockets,Utah Jazz,125,118,False
+21718101,2026-11-13,NBA,2026,San Antonio Spurs,Golden State Warriors,123,85,False
+21718102,2026-11-13,NBA,2026,Sacramento Kings,Portland Trail Blazers,107,120,False
+21718103,2026-11-13,NBA,2026,LA Clippers,Oklahoma City Thunder,113,112,False
 2026020310,2026-11-13,NHL,20262027,Vancouver Canucks,New York Rangers,1,5,False
 2026020311,2026-11-13,NHL,20262027,Vegas Golden Knights,Nashville Predators,2,3,False
+21718104,2026-11-14,NBA,2026,New Orleans Pelicans,Denver Nuggets,108,116,False
+21718105,2026-11-14,NBA,2026,Cleveland Cavaliers,Dallas Mavericks,127,117,False
+21718106,2026-11-14,NBA,2026,Miami Heat,Detroit Pistons,137,117,False
+21718107,2026-11-14,NBA,2026,Memphis Grizzlies,Brooklyn Nets,129,110,False
+21718108,2026-11-14,NBA,2026,Minnesota Timberwolves,Chicago Bulls,106,117,False
 2026020312,2026-11-14,NHL,20262027,Chicago Blackhawks,Winnipeg Jets,4,5,False
 2026020313,2026-11-14,NHL,20262027,Boston Bruins,Minnesota Wild,2,6,False
 2026020314,2026-11-14,NHL,20262027,Toronto Maple Leafs,Edmonton Oilers,0,1,False
@@ -3220,13 +3480,48 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020323,2026-11-14,NHL,20262027,Utah Mammoth,San Jose Sharks,5,6,False
 2026020324,2026-11-14,NHL,20262027,Anaheim Ducks,New York Islanders,2,6,False
 2026020325,2026-11-14,NHL,20262027,Los Angeles Kings,Calgary Flames,2,3,False
+21718109,2026-11-15,NBA,2026,Philadelphia 76ers,Indiana Pacers,131,124,False
+21718110,2026-11-15,NBA,2026,Phoenix Suns,Los Angeles Lakers,123,131,False
+21718111,2026-11-15,NBA,2026,LA Clippers,Charlotte Hornets,113,105,False
+21718112,2026-11-15,NBA,2026,Utah Jazz,San Antonio Spurs,102,110,False
+21718113,2026-11-15,NBA,2026,Boston Celtics,Dallas Mavericks,131,94,False
+21718114,2026-11-15,NBA,2026,Toronto Raptors,New York Knicks,108,112,False
+21718115,2026-11-15,NBA,2026,Washington Wizards,Houston Rockets,119,147,False
+21718116,2026-11-15,NBA,2026,Milwaukee Bucks,Atlanta Hawks,106,113,False
+21718117,2026-11-15,NBA,2026,Sacramento Kings,Oklahoma City Thunder,103,125,False
+401873053,2026-11-15,NFL,2026,Detroit Lions,New England Patriots,35,10,True
+401873054,2026-11-15,NFL,2026,New York Jets,Buffalo Bills,12,31,False
+401873055,2026-11-15,NFL,2026,New Orleans Saints,Carolina Panthers,17,20,False
+401873056,2026-11-15,NFL,2026,Cleveland Browns,Houston Texans,27,24,False
+401873057,2026-11-15,NFL,2026,Tennessee Titans,Jacksonville Jaguars,23,40,False
+401873058,2026-11-15,NFL,2026,Atlanta Falcons,Kansas City Chiefs,13,35,False
+401873059,2026-11-15,NFL,2026,Indianapolis Colts,Miami Dolphins,24,22,False
+401873060,2026-11-15,NFL,2026,Green Bay Packers,Minnesota Vikings,10,30,False
+401873061,2026-11-15,NFL,2026,Arizona Cardinals,Los Angeles Rams,6,34,False
+401873062,2026-11-15,NFL,2026,Las Vegas Raiders,Seattle Seahawks,13,21,False
+401873063,2026-11-15,NFL,2026,Dallas Cowboys,San Francisco 49ers,40,46,False
+401873064,2026-11-15,NFL,2026,Cincinnati Bengals,Pittsburgh Steelers,38,18,False
 2026020326,2026-11-15,NHL,20262027,Philadelphia Flyers,Edmonton Oilers,2,5,False
 2026020327,2026-11-15,NHL,20262027,Dallas Stars,Florida Panthers,2,1,False
 2026020328,2026-11-15,NHL,20262027,Anaheim Ducks,Calgary Flames,6,1,False
 2026020329,2026-11-15,NHL,20262027,Vegas Golden Knights,Vancouver Canucks,3,6,False
 2026020330,2026-11-15,NHL,20262027,San Jose Sharks,Nashville Predators,4,2,False
+21718118,2026-11-16,NBA,2026,Boston Celtics,Orlando Magic,105,115,False
+21718119,2026-11-16,NBA,2026,Cleveland Cavaliers,Chicago Bulls,126,115,False
+21718120,2026-11-16,NBA,2026,Washington Wizards,Memphis Grizzlies,120,136,False
+21718121,2026-11-16,NBA,2026,Brooklyn Nets,Philadelphia 76ers,123,135,False
+21718122,2026-11-16,NBA,2026,Miami Heat,Houston Rockets,128,110,False
+21718123,2026-11-16,NBA,2026,Minnesota Timberwolves,Portland Trail Blazers,106,98,False
+21718124,2026-11-16,NBA,2026,New Orleans Pelicans,Golden State Warriors,115,94,False
+21718125,2026-11-16,NBA,2026,Denver Nuggets,Phoenix Suns,105,117,False
+401873065,2026-11-16,NFL,2026,Baltimore Ravens,Los Angeles Chargers,20,23,False
 2026020331,2026-11-16,NHL,20262027,New York Rangers,Montréal Canadiens,3,1,False
 2026020332,2026-11-16,NHL,20262027,Utah Mammoth,Vancouver Canucks,2,3,False
+21718126,2026-11-17,NBA,2026,Toronto Raptors,New York Knicks,102,111,False
+21718127,2026-11-17,NBA,2026,Minnesota Timberwolves,Portland Trail Blazers,106,105,False
+21718128,2026-11-17,NBA,2026,San Antonio Spurs,Detroit Pistons,93,105,False
+21718129,2026-11-17,NBA,2026,Los Angeles Lakers,Charlotte Hornets,118,114,False
+21718130,2026-11-17,NBA,2026,LA Clippers,Utah Jazz,107,132,False
 2026020333,2026-11-17,NHL,20262027,Boston Bruins,Los Angeles Kings,0,3,False
 2026020334,2026-11-17,NHL,20262027,Tampa Bay Lightning,Washington Capitals,5,2,False
 2026020335,2026-11-17,NHL,20262027,Florida Panthers,Edmonton Oilers,2,5,False
@@ -3238,9 +3533,26 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020341,2026-11-17,NHL,20262027,Winnipeg Jets,Ottawa Senators,1,2,False
 2026020342,2026-11-17,NHL,20262027,Vegas Golden Knights,Dallas Stars,3,4,False
 2026020343,2026-11-17,NHL,20262027,San Jose Sharks,Calgary Flames,2,5,False
+21718131,2026-11-18,NBA,2026,Cleveland Cavaliers,Memphis Grizzlies,121,124,False
+21718132,2026-11-18,NBA,2026,Indiana Pacers,Houston Rockets,104,119,False
+21718133,2026-11-18,NBA,2026,Miami Heat,Milwaukee Bucks,137,130,False
+21718134,2026-11-18,NBA,2026,Orlando Magic,Philadelphia 76ers,116,121,False
+21718135,2026-11-18,NBA,2026,Brooklyn Nets,Chicago Bulls,107,137,False
+21718136,2026-11-18,NBA,2026,Toronto Raptors,Washington Wizards,99,103,False
+21718137,2026-11-18,NBA,2026,New Orleans Pelicans,Detroit Pistons,109,122,False
+21718138,2026-11-18,NBA,2026,Oklahoma City Thunder,Atlanta Hawks,112,117,False
+21718139,2026-11-18,NBA,2026,Denver Nuggets,Boston Celtics,105,101,False
+21718140,2026-11-18,NBA,2026,Dallas Mavericks,Golden State Warriors,116,94,False
+21718141,2026-11-18,NBA,2026,Los Angeles Lakers,Utah Jazz,97,109,False
+21718142,2026-11-18,NBA,2026,Sacramento Kings,Phoenix Suns,107,128,False
 2026020344,2026-11-18,NHL,20262027,Detroit Red Wings,Boston Bruins,1,4,False
 2026020345,2026-11-18,NHL,20262027,New Jersey Devils,Montréal Canadiens,2,3,False
 2026020346,2026-11-18,NHL,20262027,Utah Mammoth,Colorado Avalanche,4,1,False
+21718143,2026-11-19,NBA,2026,Memphis Grizzlies,Golden State Warriors,126,98,False
+21718144,2026-11-19,NBA,2026,Milwaukee Bucks,Portland Trail Blazers,114,124,False
+21718145,2026-11-19,NBA,2026,Minnesota Timberwolves,New York Knicks,99,102,False
+21718146,2026-11-19,NBA,2026,San Antonio Spurs,LA Clippers,124,112,False
+401873066,2026-11-19,NFL,2026,Houston Texans,Indianapolis Colts,26,3,False
 2026020347,2026-11-19,NHL,20262027,Toronto Maple Leafs,Los Angeles Kings,3,4,False
 2026020348,2026-11-19,NHL,20262027,Ottawa Senators,Philadelphia Flyers,5,6,False
 2026020349,2026-11-19,NHL,20262027,Tampa Bay Lightning,Edmonton Oilers,3,1,False
@@ -3253,6 +3565,21 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020356,2026-11-19,NHL,20262027,Colorado Avalanche,Anaheim Ducks,4,0,False
 2026020357,2026-11-19,NHL,20262027,Seattle Kraken,Vancouver Canucks,5,1,False
 2026020358,2026-11-19,NHL,20262027,Vegas Golden Knights,Dallas Stars,3,4,False
+21718147,2026-11-20,NBA,2026,Atlanta Hawks,Charlotte Hornets,111,97,False
+21718148,2026-11-20,NBA,2026,Brooklyn Nets,Orlando Magic,111,113,False
+21718149,2026-11-20,NBA,2026,Cleveland Cavaliers,Indiana Pacers,128,119,False
+21718150,2026-11-20,NBA,2026,Detroit Pistons,Toronto Raptors,102,105,False
+21718151,2026-11-20,NBA,2026,Chicago Bulls,Washington Wizards,94,98,False
+21718152,2026-11-20,NBA,2026,Oklahoma City Thunder,New Orleans Pelicans,126,120,False
+21718153,2026-11-20,NBA,2026,Utah Jazz,Phoenix Suns,101,111,False
+21718154,2026-11-20,NBA,2026,Denver Nuggets,Houston Rockets,133,124,False
+21718155,2026-11-20,NBA,2026,Los Angeles Lakers,Sacramento Kings,106,104,False
+21718156,2026-11-21,NBA,2026,Philadelphia 76ers,Milwaukee Bucks,132,129,False
+21718157,2026-11-21,NBA,2026,New York Knicks,Portland Trail Blazers,97,96,False
+21718158,2026-11-21,NBA,2026,Dallas Mavericks,LA Clippers,110,100,False
+21718159,2026-11-21,NBA,2026,Minnesota Timberwolves,Memphis Grizzlies,104,95,False
+21718160,2026-11-21,NBA,2026,San Antonio Spurs,New Orleans Pelicans,114,91,False
+21718161,2026-11-21,NBA,2026,Sacramento Kings,Boston Celtics,97,96,False
 2026020359,2026-11-21,NHL,20262027,Carolina Hurricanes,Edmonton Oilers,7,4,False
 2026020360,2026-11-21,NHL,20262027,Calgary Flames,Chicago Blackhawks,3,4,False
 2026020361,2026-11-21,NHL,20262027,Florida Panthers,Buffalo Sabres,4,3,False
@@ -3267,11 +3594,40 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020370,2026-11-21,NHL,20262027,Utah Mammoth,Anaheim Ducks,3,2,False
 2026020371,2026-11-21,NHL,20262027,Vancouver Canucks,Minnesota Wild,4,3,False
 2026020372,2026-11-21,NHL,20262027,San Jose Sharks,Seattle Kraken,4,3,False
+21718162,2026-11-22,NBA,2026,Atlanta Hawks,Detroit Pistons,107,97,False
+21718163,2026-11-22,NBA,2026,Miami Heat,Oklahoma City Thunder,123,113,False
+21718165,2026-11-22,NBA,2026,Washington Wizards,Orlando Magic,116,96,False
+21718166,2026-11-22,NBA,2026,Chicago Bulls,Denver Nuggets,145,151,False
+21718167,2026-11-22,NBA,2026,Utah Jazz,Dallas Mavericks,114,116,False
+21718169,2026-11-22,NBA,2026,New York Knicks,Indiana Pacers,113,106,False
+21718170,2026-11-22,NBA,2026,Golden State Warriors,Boston Celtics,88,87,False
+401873067,2026-11-22,NFL,2026,Kansas City Chiefs,Arizona Cardinals,34,7,False
+401873068,2026-11-22,NFL,2026,Carolina Panthers,Baltimore Ravens,35,33,False
+401873069,2026-11-22,NFL,2026,New York Giants,Jacksonville Jaguars,23,18,False
+401873070,2026-11-22,NFL,2026,Buffalo Bills,Miami Dolphins,26,9,False
+401873071,2026-11-22,NFL,2026,Chicago Bears,New Orleans Saints,21,13,False
+401873072,2026-11-22,NFL,2026,Detroit Lions,Tampa Bay Buccaneers,31,21,False
+401873073,2026-11-22,NFL,2026,Dallas Cowboys,Tennessee Titans,51,30,False
+401873074,2026-11-22,NFL,2026,Los Angeles Chargers,New York Jets,24,27,False
+401873075,2026-11-22,NFL,2026,Denver Broncos,Las Vegas Raiders,38,24,False
+401873076,2026-11-22,NFL,2026,Philadelphia Eagles,Pittsburgh Steelers,19,16,False
+401873077,2026-11-22,NFL,2026,San Francisco 49ers,Minnesota Vikings,35,10,True
 2026020373,2026-11-22,NHL,20262027,New York Rangers,Carolina Hurricanes,2,5,False
 2026020374,2026-11-22,NHL,20262027,Tampa Bay Lightning,Buffalo Sabres,2,6,False
 2026020375,2026-11-22,NHL,20262027,St. Louis Blues,Edmonton Oilers,5,4,False
 2026020376,2026-11-22,NHL,20262027,Dallas Stars,Pittsburgh Penguins,1,0,False
 2026020377,2026-11-22,NHL,20262027,Vancouver Canucks,Chicago Blackhawks,3,6,False
+21718171,2026-11-23,NBA,2026,Charlotte Hornets,Memphis Grizzlies,111,117,False
+21718172,2026-11-23,NBA,2026,Philadelphia 76ers,Portland Trail Blazers,111,128,False
+21718173,2026-11-23,NBA,2026,Indiana Pacers,Oklahoma City Thunder,125,120,False
+21718174,2026-11-23,NBA,2026,Toronto Raptors,Milwaukee Bucks,111,116,False
+21718175,2026-11-23,NBA,2026,Minnesota Timberwolves,Brooklyn Nets,142,116,False
+21718176,2026-11-23,NBA,2026,Chicago Bulls,Cleveland Cavaliers,122,108,False
+21718177,2026-11-23,NBA,2026,New Orleans Pelicans,Phoenix Suns,119,123,False
+21718178,2026-11-23,NBA,2026,Houston Rockets,LA Clippers,116,104,False
+21718179,2026-11-23,NBA,2026,Los Angeles Lakers,Utah Jazz,109,94,False
+21718180,2026-11-23,NBA,2026,Sacramento Kings,San Antonio Spurs,107,123,False
+401873078,2026-11-23,NFL,2026,Washington Commanders,Cincinnati Bengals,22,20,False
 2026020378,2026-11-23,NHL,20262027,New Jersey Devils,Columbus Blue Jackets,3,2,False
 2026020379,2026-11-23,NHL,20262027,Montréal Canadiens,Los Angeles Kings,1,2,False
 2026020380,2026-11-23,NHL,20262027,Ottawa Senators,Calgary Flames,2,1,False
@@ -3279,7 +3635,20 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020382,2026-11-23,NHL,20262027,Winnipeg Jets,Utah Mammoth,4,2,False
 2026020383,2026-11-23,NHL,20262027,Seattle Kraken,Anaheim Ducks,3,2,False
 2026020384,2026-11-23,NHL,20262027,San Jose Sharks,Minnesota Wild,2,5,False
+21718181,2026-11-24,NBA,2026,Orlando Magic,Detroit Pistons,86,104,False
+21718182,2026-11-24,NBA,2026,Washington Wizards,Boston Celtics,116,131,False
+21718183,2026-11-24,NBA,2026,Denver Nuggets,Dallas Mavericks,101,120,False
 2026020385,2026-11-24,NHL,20262027,Edmonton Oilers,Vegas Golden Knights,3,5,False
+21718184,2026-11-25,NBA,2026,Philadelphia 76ers,Miami Heat,111,104,False
+21718185,2026-11-25,NBA,2026,Charlotte Hornets,Chicago Bulls,105,107,False
+21718186,2026-11-25,NBA,2026,New York Knicks,Cleveland Cavaliers,121,102,False
+21718187,2026-11-25,NBA,2026,Oklahoma City Thunder,Minnesota Timberwolves,106,113,False
+21718188,2026-11-25,NBA,2026,Memphis Grizzlies,LA Clippers,115,97,False
+21718189,2026-11-25,NBA,2026,Milwaukee Bucks,Brooklyn Nets,97,104,False
+21718190,2026-11-25,NBA,2026,Houston Rockets,Phoenix Suns,116,104,False
+21718191,2026-11-25,NBA,2026,Golden State Warriors,Sacramento Kings,129,110,False
+21718192,2026-11-25,NBA,2026,Portland Trail Blazers,San Antonio Spurs,116,111,False
+401873079,2026-11-25,NFL,2026,Los Angeles Rams,Green Bay Packers,26,13,False
 2026020386,2026-11-25,NHL,20262027,Boston Bruins,Winnipeg Jets,2,4,False
 2026020387,2026-11-25,NHL,20262027,Buffalo Sabres,New York Rangers,5,1,False
 2026020388,2026-11-25,NHL,20262027,Tampa Bay Lightning,Carolina Hurricanes,1,3,False
@@ -3294,6 +3663,21 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020397,2026-11-25,NHL,20262027,Colorado Avalanche,Montréal Canadiens,6,0,False
 2026020398,2026-11-25,NHL,20262027,Anaheim Ducks,San Jose Sharks,7,0,False
 2026020399,2026-11-25,NHL,20262027,Seattle Kraken,Chicago Blackhawks,1,3,False
+401873080,2026-11-26,NFL,2026,Dallas Cowboys,Philadelphia Eagles,38,39,False
+401873081,2026-11-26,NFL,2026,Detroit Lions,Chicago Bears,35,39,False
+401873082,2026-11-26,NFL,2026,Buffalo Bills,Kansas City Chiefs,13,10,False
+21718193,2026-11-27,NBA,2026,New York Knicks,Miami Heat,105,108,False
+21718194,2026-11-27,NBA,2026,Detroit Pistons,Milwaukee Bucks,113,98,False
+21718195,2026-11-27,NBA,2026,Indiana Pacers,Philadelphia 76ers,87,111,False
+21718196,2026-11-27,NBA,2026,Toronto Raptors,Brooklyn Nets,124,100,False
+21718197,2026-11-27,NBA,2026,Boston Celtics,Atlanta Hawks,86,87,False
+21718198,2026-11-27,NBA,2026,Minnesota Timberwolves,Memphis Grizzlies,109,114,False
+21718199,2026-11-27,NBA,2026,Phoenix Suns,Dallas Mavericks,109,113,False
+21718200,2026-11-27,NBA,2026,San Antonio Spurs,Los Angeles Lakers,99,96,False
+21718201,2026-11-27,NBA,2026,Utah Jazz,Denver Nuggets,107,120,False
+21718202,2026-11-27,NBA,2026,LA Clippers,New Orleans Pelicans,104,105,False
+21718203,2026-11-27,NBA,2026,Portland Trail Blazers,Golden State Warriors,116,94,False
+401873083,2026-11-27,NFL,2026,Pittsburgh Steelers,Denver Broncos,27,5,False
 2026020400,2026-11-27,NHL,20262027,Boston Bruins,Toronto Maple Leafs,1,3,False
 2026020401,2026-11-27,NHL,20262027,New Jersey Devils,Calgary Flames,5,3,False
 2026020402,2026-11-27,NHL,20262027,Nashville Predators,Utah Mammoth,5,6,False
@@ -3309,6 +3693,11 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020412,2026-11-27,NHL,20262027,New York Islanders,Winnipeg Jets,1,3,False
 2026020413,2026-11-27,NHL,20262027,Buffalo Sabres,Pittsburgh Penguins,3,6,False
 2026020414,2026-11-27,NHL,20262027,Edmonton Oilers,Seattle Kraken,2,4,False
+21718204,2026-11-28,NBA,2026,Washington Wizards,Orlando Magic,91,116,False
+21718205,2026-11-28,NBA,2026,Charlotte Hornets,Brooklyn Nets,116,118,False
+21718206,2026-11-28,NBA,2026,Chicago Bulls,Indiana Pacers,108,107,False
+21718207,2026-11-28,NBA,2026,Milwaukee Bucks,Oklahoma City Thunder,119,111,False
+21718208,2026-11-28,NBA,2026,Houston Rockets,Philadelphia 76ers,131,93,False
 2026020415,2026-11-28,NHL,20262027,Vegas Golden Knights,Montréal Canadiens,6,2,False
 2026020416,2026-11-28,NHL,20262027,Florida Panthers,Tampa Bay Lightning,1,2,False
 2026020417,2026-11-28,NHL,20262027,Detroit Red Wings,Nashville Predators,2,3,False
@@ -3322,14 +3711,50 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020425,2026-11-28,NHL,20262027,Colorado Avalanche,San Jose Sharks,6,3,False
 2026020426,2026-11-28,NHL,20262027,Los Angeles Kings,Anaheim Ducks,5,4,False
 2026020427,2026-11-28,NHL,20262027,Seattle Kraken,Edmonton Oilers,2,3,False
+21718209,2026-11-29,NBA,2026,Memphis Grizzlies,Los Angeles Lakers,95,103,False
+21718210,2026-11-29,NBA,2026,San Antonio Spurs,Boston Celtics,126,105,False
+21718211,2026-11-29,NBA,2026,Utah Jazz,Phoenix Suns,112,105,False
+21718212,2026-11-29,NBA,2026,Cleveland Cavaliers,Miami Heat,119,124,False
+21718213,2026-11-29,NBA,2026,Detroit Pistons,Orlando Magic,101,108,False
+21718214,2026-11-29,NBA,2026,New York Knicks,Atlanta Hawks,108,132,False
+21718215,2026-11-29,NBA,2026,Toronto Raptors,Denver Nuggets,118,105,False
+21718216,2026-11-29,NBA,2026,Portland Trail Blazers,New Orleans Pelicans,112,109,False
+21718217,2026-11-29,NBA,2026,Golden State Warriors,LA Clippers,105,103,False
+21718218,2026-11-29,NBA,2026,Sacramento Kings,Minnesota Timberwolves,98,116,False
+401873084,2026-11-29,NFL,2026,Minnesota Vikings,Atlanta Falcons,28,14,False
+401873085,2026-11-29,NFL,2026,Houston Texans,Baltimore Ravens,26,23,False
+401873086,2026-11-29,NFL,2026,Cleveland Browns,Las Vegas Raiders,13,16,False
+401873087,2026-11-29,NFL,2026,Cincinnati Bengals,New Orleans Saints,19,9,False
+401873088,2026-11-29,NFL,2026,Indianapolis Colts,New York Giants,30,34,False
+401873089,2026-11-29,NFL,2026,Miami Dolphins,New York Jets,12,23,False
+401873090,2026-11-29,NFL,2026,Jacksonville Jaguars,Tennessee Titans,37,20,False
+401873091,2026-11-29,NFL,2026,San Francisco 49ers,Seattle Seahawks,20,17,False
+401873092,2026-11-29,NFL,2026,Arizona Cardinals,Washington Commanders,17,27,False
+401873093,2026-11-29,NFL,2026,Los Angeles Chargers,New England Patriots,10,35,False
 2026020428,2026-11-29,NHL,20262027,Chicago Blackhawks,Minnesota Wild,3,2,False
 2026020429,2026-11-29,NHL,20262027,Boston Bruins,Vancouver Canucks,4,3,False
+21718219,2026-11-30,NBA,2026,Charlotte Hornets,Washington Wizards,115,103,False
+21718220,2026-11-30,NBA,2026,Detroit Pistons,Denver Nuggets,112,99,False
+21718221,2026-11-30,NBA,2026,Brooklyn Nets,Oklahoma City Thunder,101,109,False
+21718222,2026-11-30,NBA,2026,Houston Rockets,Los Angeles Lakers,110,105,False
+21718223,2026-11-30,NBA,2026,Dallas Mavericks,Boston Celtics,101,125,False
+21718224,2026-11-30,NBA,2026,Milwaukee Bucks,San Antonio Spurs,132,125,False
+21718225,2026-11-30,NBA,2026,Sacramento Kings,New Orleans Pelicans,105,113,False
+401873094,2026-11-30,NFL,2026,Tampa Bay Buccaneers,Carolina Panthers,20,38,False
 2026020430,2026-11-30,NHL,20262027,Nashville Predators,Ottawa Senators,2,3,False
 2026020431,2026-11-30,NHL,20262027,New York Rangers,Carolina Hurricanes,0,5,False
 2026020432,2026-11-30,NHL,20262027,Pittsburgh Penguins,Columbus Blue Jackets,3,5,False
 2026020433,2026-11-30,NHL,20262027,Toronto Maple Leafs,Philadelphia Flyers,3,2,False
 2026020434,2026-11-30,NHL,20262027,Winnipeg Jets,Chicago Blackhawks,2,3,False
 2026020435,2026-11-30,NHL,20262027,Utah Mammoth,Montréal Canadiens,1,0,False
+21718226,2026-12-01,NBA,2026,Cleveland Cavaliers,Indiana Pacers,107,124,False
+21718227,2026-12-01,NBA,2026,Philadelphia 76ers,Memphis Grizzlies,103,97,False
+21718228,2026-12-01,NBA,2026,Miami Heat,Atlanta Hawks,105,100,False
+21718229,2026-12-01,NBA,2026,Chicago Bulls,New York Knicks,123,117,False
+21718230,2026-12-01,NBA,2026,Houston Rockets,Toronto Raptors,119,114,False
+21718231,2026-12-01,NBA,2026,Phoenix Suns,LA Clippers,94,104,False
+21718232,2026-12-01,NBA,2026,Portland Trail Blazers,Minnesota Timberwolves,104,113,False
+21718233,2026-12-01,NBA,2026,Golden State Warriors,Utah Jazz,110,114,False
 2026020436,2026-12-01,NHL,20262027,Detroit Red Wings,Calgary Flames,1,3,False
 2026020437,2026-12-01,NHL,20262027,New Jersey Devils,San Jose Sharks,5,2,False
 2026020438,2026-12-01,NHL,20262027,New York Islanders,Florida Panthers,3,6,False
@@ -3339,9 +3764,24 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020442,2026-12-01,NHL,20262027,Seattle Kraken,Dallas Stars,2,4,False
 2026020443,2026-12-01,NHL,20262027,Anaheim Ducks,Minnesota Wild,4,5,False
 2026020444,2026-12-01,NHL,20262027,Los Angeles Kings,Vegas Golden Knights,4,3,False
+21718234,2026-12-02,NBA,2026,Detroit Pistons,Memphis Grizzlies,97,89,False
+21718235,2026-12-02,NBA,2026,Philadelphia 76ers,Denver Nuggets,119,103,False
+21718236,2026-12-02,NBA,2026,Boston Celtics,Charlotte Hornets,105,99,False
+21718237,2026-12-02,NBA,2026,Dallas Mavericks,Orlando Magic,96,104,False
+21718238,2026-12-02,NBA,2026,Milwaukee Bucks,New York Knicks,114,103,False
+21718240,2026-12-02,NBA,2026,New Orleans Pelicans,Los Angeles Lakers,123,129,False
+21718241,2026-12-02,NBA,2026,Oklahoma City Thunder,Brooklyn Nets,111,119,False
+21718242,2026-12-02,NBA,2026,Phoenix Suns,Sacramento Kings,116,101,False
+21718243,2026-12-02,NBA,2026,LA Clippers,Minnesota Timberwolves,122,124,False
+21718244,2026-12-02,NBA,2026,Atlanta Hawks,Indiana Pacers,119,127,False
+21718247,2026-12-02,NBA,2026,San Antonio Spurs,Toronto Raptors,120,109,False
 2026020445,2026-12-02,NHL,20262027,Montréal Canadiens,Tampa Bay Lightning,1,2,False
 2026020446,2026-12-02,NHL,20262027,St. Louis Blues,Pittsburgh Penguins,2,3,False
 2026020447,2026-12-02,NHL,20262027,Utah Mammoth,Winnipeg Jets,6,5,False
+21718245,2026-12-03,NBA,2026,Miami Heat,Washington Wizards,125,121,False
+21718246,2026-12-03,NBA,2026,Chicago Bulls,Cleveland Cavaliers,104,116,False
+21718248,2026-12-03,NBA,2026,Portland Trail Blazers,Utah Jazz,118,109,False
+401873096,2026-12-03,NFL,2026,Los Angeles Rams,Kansas City Chiefs,10,17,False
 2026020448,2026-12-03,NHL,20262027,Toronto Maple Leafs,Florida Panthers,1,2,False
 2026020449,2026-12-03,NHL,20262027,Ottawa Senators,New Jersey Devils,1,5,False
 2026020450,2026-12-03,NHL,20262027,Detroit Red Wings,Colorado Avalanche,0,4,False
@@ -3354,10 +3794,14 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020457,2026-12-03,NHL,20262027,Seattle Kraken,Dallas Stars,4,3,False
 2026020458,2026-12-03,NHL,20262027,Vegas Golden Knights,Utah Mammoth,6,1,False
 2026020459,2026-12-03,NHL,20262027,Los Angeles Kings,Minnesota Wild,3,5,False
+24974479,2026-12-04,NBA,2026,Atlanta Hawks,Philadelphia 76ers,107,98,False
+24974480,2026-12-04,NBA,2026,Dallas Mavericks,San Antonio Spurs,122,129,False
 2026020460,2026-12-04,NHL,20262027,New York Islanders,San Jose Sharks,2,3,False
 2026020461,2026-12-04,NHL,20262027,St. Louis Blues,Chicago Blackhawks,3,0,False
 2026020462,2026-12-04,NHL,20262027,Vancouver Canucks,Buffalo Sabres,4,6,False
 2026020463,2026-12-04,NHL,20262027,Anaheim Ducks,Seattle Kraken,7,4,False
+24974481,2026-12-05,NBA,2026,Detroit Pistons,Boston Celtics,103,117,False
+24974482,2026-12-05,NBA,2026,Portland Trail Blazers,Memphis Grizzlies,88,102,False
 2026020464,2026-12-05,NHL,20262027,Boston Bruins,Detroit Red Wings,6,3,False
 2026020465,2026-12-05,NHL,20262027,Montréal Canadiens,Florida Panthers,4,2,False
 2026020466,2026-12-05,NHL,20262027,Nashville Predators,Columbus Blue Jackets,1,2,False
@@ -3370,16 +3814,42 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020473,2026-12-05,NHL,20262027,Minnesota Wild,Philadelphia Flyers,2,1,False
 2026020474,2026-12-05,NHL,20262027,Los Angeles Kings,Utah Mammoth,4,1,False
 2026020475,2026-12-05,NHL,20262027,Vancouver Canucks,Dallas Stars,2,5,False
+24975406,2026-12-06,NBA,2026,Houston Rockets,Phoenix Suns,121,110,False
+24975407,2026-12-06,NBA,2026,Utah Jazz,Milwaukee Bucks,136,109,False
+24975408,2026-12-06,NBA,2026,Cleveland Cavaliers,Orlando Magic,105,118,False
+24975409,2026-12-06,NBA,2026,New York Knicks,Washington Wizards,112,115,False
+24975410,2026-12-06,NBA,2026,Minnesota Timberwolves,LA Clippers,105,104,False
+24975411,2026-12-06,NBA,2026,Oklahoma City Thunder,Los Angeles Lakers,113,117,False
+24975412,2026-12-06,NBA,2026,Denver Nuggets,Sacramento Kings,115,102,False
+401873095,2026-12-06,NFL,2026,New York Giants,San Francisco 49ers,23,33,False
+401873097,2026-12-06,NFL,2026,Cleveland Browns,Cincinnati Bengals,27,10,False
+401873098,2026-12-06,NFL,2026,Atlanta Falcons,Detroit Lions,12,20,False
+401873099,2026-12-06,NFL,2026,New Orleans Saints,Green Bay Packers,20,33,False
+401873100,2026-12-06,NFL,2026,Chicago Bears,Jacksonville Jaguars,27,9,False
+401873101,2026-12-06,NFL,2026,Tampa Bay Buccaneers,Los Angeles Chargers,20,12,False
+401873102,2026-12-06,NFL,2026,Tennessee Titans,Washington Commanders,27,20,False
+401873103,2026-12-06,NFL,2026,Denver Broncos,Miami Dolphins,41,10,False
+401873104,2026-12-06,NFL,2026,Arizona Cardinals,Philadelphia Eagles,39,38,False
+401873105,2026-12-06,NFL,2026,New England Patriots,Buffalo Bills,26,24,False
+401873106,2026-12-06,NFL,2026,Minnesota Vikings,Carolina Panthers,30,17,False
+401873107,2026-12-06,NFL,2026,Pittsburgh Steelers,Houston Texans,13,10,False
 2026020476,2026-12-06,NHL,20262027,Pittsburgh Penguins,San Jose Sharks,3,2,False
 2026020477,2026-12-06,NHL,20262027,St. Louis Blues,Nashville Predators,5,4,False
 2026020478,2026-12-06,NHL,20262027,Montréal Canadiens,Ottawa Senators,1,2,False
 2026020479,2026-12-06,NHL,20262027,Chicago Blackhawks,Edmonton Oilers,2,4,False
 2026020480,2026-12-06,NHL,20262027,Anaheim Ducks,Winnipeg Jets,4,3,False
 2026020481,2026-12-06,NHL,20262027,Seattle Kraken,Buffalo Sabres,5,3,False
+24975413,2026-12-07,NBA,2026,Indiana Pacers,Miami Heat,138,110,False
+24975414,2026-12-07,NBA,2026,Toronto Raptors,Charlotte Hornets,117,111,False
+24975415,2026-12-07,NBA,2026,Chicago Bulls,Brooklyn Nets,91,118,False
+24975416,2026-12-07,NBA,2026,New Orleans Pelicans,Golden State Warriors,119,120,False
+401873108,2026-12-07,NFL,2026,Seattle Seahawks,Dallas Cowboys,36,10,False
 2026020482,2026-12-07,NHL,20262027,New York Islanders,Colorado Avalanche,1,2,False
 2026020483,2026-12-07,NHL,20262027,Tampa Bay Lightning,Columbus Blue Jackets,2,3,False
 2026020484,2026-12-07,NHL,20262027,New York Rangers,New Jersey Devils,2,9,False
 2026020485,2026-12-07,NHL,20262027,Vancouver Canucks,Washington Capitals,2,4,False
+25173183,2026-12-08,NBA,2026,Atlanta Hawks,Boston Celtics,97,111,False
+25175305,2026-12-08,NBA,2026,Memphis Grizzlies,San Antonio Spurs,91,109,False
 2026020486,2026-12-08,NHL,20262027,Montréal Canadiens,Vegas Golden Knights,3,5,False
 2026020487,2026-12-08,NHL,20262027,Ottawa Senators,Anaheim Ducks,6,1,False
 2026020488,2026-12-08,NHL,20262027,Florida Panthers,Boston Bruins,7,3,False
@@ -3393,6 +3863,20 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020496,2026-12-09,NHL,20262027,New Jersey Devils,Detroit Red Wings,7,1,False
 2026020497,2026-12-09,NHL,20262027,Dallas Stars,Toronto Maple Leafs,3,0,False
 2026020498,2026-12-09,NHL,20262027,Los Angeles Kings,San Jose Sharks,6,3,False
+24975417,2026-12-10,NBA,2026,Charlotte Hornets,New York Knicks,103,114,False
+24975418,2026-12-10,NBA,2026,Orlando Magic,Chicago Bulls,101,106,False
+24975419,2026-12-10,NBA,2026,Washington Wizards,Indiana Pacers,106,105,False
+24975420,2026-12-10,NBA,2026,Brooklyn Nets,New Orleans Pelicans,121,116,False
+24975421,2026-12-10,NBA,2026,Miami Heat,Cleveland Cavaliers,139,89,False
+24975422,2026-12-10,NBA,2026,Milwaukee Bucks,Toronto Raptors,119,130,False
+24975423,2026-12-10,NBA,2026,Phoenix Suns,Oklahoma City Thunder,104,123,False
+24975424,2026-12-10,NBA,2026,Golden State Warriors,Denver Nuggets,142,117,False
+24975425,2026-12-10,NBA,2026,Los Angeles Lakers,Utah Jazz,119,120,False
+24975426,2026-12-10,NBA,2026,Sacramento Kings,Minnesota Timberwolves,109,106,False
+24975427,2026-12-10,NBA,2026,LA Clippers,Houston Rockets,113,127,False
+25173195,2026-12-10,NBA,2026,Philadelphia 76ers,Detroit Pistons,93,110,False
+25175318,2026-12-10,NBA,2026,Dallas Mavericks,Portland Trail Blazers,129,95,False
+401873109,2026-12-10,NFL,2026,New England Patriots,Minnesota Vikings,9,10,False
 2026020499,2026-12-10,NHL,20262027,Buffalo Sabres,Edmonton Oilers,1,3,False
 2026020500,2026-12-10,NHL,20262027,Montréal Canadiens,Anaheim Ducks,3,4,False
 2026020501,2026-12-10,NHL,20262027,Ottawa Senators,Vegas Golden Knights,5,2,False
@@ -3404,10 +3888,19 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020507,2026-12-10,NHL,20262027,Utah Mammoth,St. Louis Blues,3,1,False
 2026020508,2026-12-10,NHL,20262027,Vancouver Canucks,Nashville Predators,1,5,False
 2026020509,2026-12-10,NHL,20262027,Seattle Kraken,Washington Capitals,3,6,False
+25248214,2026-12-11,NBA,2026,Boston Celtics,San Antonio Spurs,94,84,False
 2026020510,2026-12-11,NHL,20262027,Detroit Red Wings,New York Rangers,4,5,False
 2026020511,2026-12-11,NHL,20262027,Philadelphia Flyers,Calgary Flames,4,0,False
 2026020512,2026-12-11,NHL,20262027,Carolina Hurricanes,New York Islanders,3,2,False
 2026020513,2026-12-11,NHL,20262027,San Jose Sharks,Los Angeles Kings,5,2,False
+21718250,2026-12-12,NBA,2026,Memphis Grizzlies,Milwaukee Bucks,136,103,False
+21718251,2026-12-12,NBA,2026,Washington Wizards,Charlotte Hornets,90,96,False
+21718252,2026-12-12,NBA,2026,Philadelphia 76ers,Orlando Magic,100,118,False
+21718253,2026-12-12,NBA,2026,Cleveland Cavaliers,Golden State Warriors,106,116,False
+21718254,2026-12-12,NBA,2026,Miami Heat,New York Knicks,104,98,False
+21718255,2026-12-12,NBA,2026,Phoenix Suns,Minnesota Timberwolves,119,131,False
+21718256,2026-12-12,NBA,2026,Utah Jazz,Denver Nuggets,123,137,False
+21718257,2026-12-12,NBA,2026,Portland Trail Blazers,Atlanta Hawks,114,121,False
 2026020514,2026-12-12,NHL,20262027,Boston Bruins,New Jersey Devils,3,5,False
 2026020515,2026-12-12,NHL,20262027,Columbus Blue Jackets,Montréal Canadiens,2,5,False
 2026020516,2026-12-12,NHL,20262027,Tampa Bay Lightning,Pittsburgh Penguins,1,2,False
@@ -3421,15 +3914,48 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020524,2026-12-12,NHL,20262027,Colorado Avalanche,Washington Capitals,0,2,False
 2026020525,2026-12-12,NHL,20262027,Los Angeles Kings,Vancouver Canucks,2,3,False
 2026020526,2026-12-12,NHL,20262027,Seattle Kraken,Nashville Predators,2,3,False
+21718258,2026-12-13,NBA,2026,Brooklyn Nets,Boston Celtics,105,115,False
+21718259,2026-12-13,NBA,2026,Oklahoma City Thunder,Toronto Raptors,116,110,False
+21718260,2026-12-13,NBA,2026,Indiana Pacers,Detroit Pistons,122,108,False
+21718261,2026-12-13,NBA,2026,Chicago Bulls,Houston Rockets,115,107,False
+21718262,2026-12-13,NBA,2026,San Antonio Spurs,LA Clippers,111,106,False
+21718263,2026-12-13,NBA,2026,Sacramento Kings,New Orleans Pelicans,110,122,False
+401873110,2026-12-13,NFL,2026,Cleveland Browns,Atlanta Falcons,27,13,False
+401873111,2026-12-13,NFL,2026,Miami Dolphins,Chicago Bears,23,29,False
+401873112,2026-12-13,NFL,2026,New York Jets,Denver Broncos,22,24,False
+401873113,2026-12-13,NFL,2026,Washington Commanders,Houston Texans,22,19,False
+401873114,2026-12-13,NFL,2026,Philadelphia Eagles,Indianapolis Colts,0,27,False
+401873115,2026-12-13,NFL,2026,Carolina Panthers,New Orleans Saints,52,35,False
+401873116,2026-12-13,NFL,2026,Baltimore Ravens,Tampa Bay Buccaneers,32,33,False
+401873117,2026-12-13,NFL,2026,Detroit Lions,Tennessee Titans,31,24,False
+401873118,2026-12-13,NFL,2026,Las Vegas Raiders,Los Angeles Chargers,18,41,False
+401873119,2026-12-13,NFL,2026,Cincinnati Bengals,Kansas City Chiefs,30,20,False
+401873120,2026-12-13,NFL,2026,San Francisco 49ers,Los Angeles Rams,27,12,False
+401873121,2026-12-13,NFL,2026,Seattle Seahawks,New York Giants,38,10,False
+401873122,2026-12-13,NFL,2026,Green Bay Packers,Buffalo Bills,37,40,False
 2026020527,2026-12-13,NHL,20262027,Carolina Hurricanes,Boston Bruins,4,1,False
 2026020528,2026-12-13,NHL,20262027,New York Rangers,Columbus Blue Jackets,2,1,False
 2026020529,2026-12-13,NHL,20262027,Toronto Maple Leafs,Anaheim Ducks,3,4,False
 2026020530,2026-12-13,NHL,20262027,St. Louis Blues,Tampa Bay Lightning,2,7,False
+21718264,2026-12-14,NBA,2026,Charlotte Hornets,Toronto Raptors,110,99,False
+21718265,2026-12-14,NBA,2026,Detroit Pistons,Brooklyn Nets,106,108,False
+21718266,2026-12-14,NBA,2026,Orlando Magic,Philadelphia 76ers,133,101,False
+21718267,2026-12-14,NBA,2026,Boston Celtics,Washington Wizards,134,103,False
+21718268,2026-12-14,NBA,2026,Chicago Bulls,Miami Heat,120,125,False
+21718269,2026-12-14,NBA,2026,Dallas Mavericks,Milwaukee Bucks,119,104,False
+21718270,2026-12-14,NBA,2026,Memphis Grizzlies,Golden State Warriors,135,129,False
+21718271,2026-12-14,NBA,2026,Houston Rockets,New York Knicks,107,113,False
+21718272,2026-12-14,NBA,2026,Phoenix Suns,Atlanta Hawks,124,106,False
+21718273,2026-12-14,NBA,2026,Utah Jazz,Minnesota Timberwolves,115,119,False
+21718274,2026-12-14,NBA,2026,Los Angeles Lakers,New Orleans Pelicans,111,103,False
+401873123,2026-12-14,NFL,2026,Jacksonville Jaguars,Pittsburgh Steelers,27,9,False
 2026020531,2026-12-14,NHL,20262027,Ottawa Senators,Buffalo Sabres,3,4,False
 2026020532,2026-12-14,NHL,20262027,Philadelphia Flyers,Florida Panthers,4,3,False
 2026020533,2026-12-14,NHL,20262027,Montréal Canadiens,Edmonton Oilers,4,1,False
 2026020534,2026-12-14,NHL,20262027,Colorado Avalanche,Utah Mammoth,2,3,False
 2026020535,2026-12-14,NHL,20262027,San Jose Sharks,Vancouver Canucks,5,2,False
+21718275,2026-12-15,NBA,2026,Cleveland Cavaliers,San Antonio Spurs,113,117,False
+21718276,2026-12-15,NBA,2026,Portland Trail Blazers,Denver Nuggets,111,120,False
 2026020536,2026-12-15,NHL,20262027,Boston Bruins,Florida Panthers,4,3,False
 2026020537,2026-12-15,NHL,20262027,Buffalo Sabres,Calgary Flames,4,3,False
 2026020538,2026-12-15,NHL,20262027,Detroit Red Wings,Los Angeles Kings,3,0,False
@@ -3441,10 +3967,27 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020544,2026-12-15,NHL,20262027,Minnesota Wild,Toronto Maple Leafs,3,2,False
 2026020545,2026-12-15,NHL,20262027,Utah Mammoth,New York Islanders,2,3,False
 2026020546,2026-12-15,NHL,20262027,Dallas Stars,Washington Capitals,1,3,False
+21718277,2026-12-16,NBA,2026,Boston Celtics,Washington Wizards,119,114,False
+21718278,2026-12-16,NBA,2026,Charlotte Hornets,LA Clippers,109,86,False
+21718279,2026-12-16,NBA,2026,Detroit Pistons,Phoenix Suns,108,120,False
+21718280,2026-12-16,NBA,2026,Indiana Pacers,Golden State Warriors,129,106,False
+21718281,2026-12-16,NBA,2026,Orlando Magic,Cleveland Cavaliers,112,130,False
+21718282,2026-12-16,NBA,2026,Brooklyn Nets,Dallas Mavericks,118,124,False
+21718283,2026-12-16,NBA,2026,Toronto Raptors,San Antonio Spurs,93,106,False
+21718284,2026-12-16,NBA,2026,Chicago Bulls,Utah Jazz,131,96,False
+21718285,2026-12-16,NBA,2026,Memphis Grizzlies,Miami Heat,113,106,False
+21718286,2026-12-16,NBA,2026,New Orleans Pelicans,New York Knicks,113,114,False
+21718288,2026-12-16,NBA,2026,Oklahoma City Thunder,Sacramento Kings,113,102,False
+21718289,2026-12-16,NBA,2026,Houston Rockets,Milwaukee Bucks,122,111,False
+21718290,2026-12-16,NBA,2026,Minnesota Timberwolves,Los Angeles Lakers,118,121,False
 2026020547,2026-12-16,NHL,20262027,Philadelphia Flyers,New York Rangers,4,2,False
 2026020548,2026-12-16,NHL,20262027,Colorado Avalanche,New York Islanders,5,3,False
 2026020549,2026-12-16,NHL,20262027,Anaheim Ducks,Vancouver Canucks,4,2,False
 2026020550,2026-12-16,NHL,20262027,Vegas Golden Knights,San Jose Sharks,3,4,False
+21718291,2026-12-17,NBA,2026,Indiana Pacers,Portland Trail Blazers,100,108,False
+21718292,2026-12-17,NBA,2026,Philadelphia 76ers,Dallas Mavericks,111,108,False
+21718293,2026-12-17,NBA,2026,Denver Nuggets,Atlanta Hawks,115,122,False
+401873124,2026-12-17,NFL,2026,Los Angeles Chargers,San Francisco 49ers,21,31,False
 2026020551,2026-12-17,NHL,20262027,Boston Bruins,St. Louis Blues,3,5,False
 2026020552,2026-12-17,NHL,20262027,Tampa Bay Lightning,Calgary Flames,4,3,False
 2026020553,2026-12-17,NHL,20262027,New Jersey Devils,Toronto Maple Leafs,2,1,False
@@ -3453,6 +3996,18 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020556,2026-12-17,NHL,20262027,Columbus Blue Jackets,Seattle Kraken,4,3,False
 2026020557,2026-12-17,NHL,20262027,Edmonton Oilers,Dallas Stars,5,1,False
 2026020558,2026-12-17,NHL,20262027,Utah Mammoth,Carolina Hurricanes,1,0,False
+21718294,2026-12-18,NBA,2026,Charlotte Hornets,Oklahoma City Thunder,121,109,False
+21718295,2026-12-18,NBA,2026,Miami Heat,LA Clippers,117,106,False
+21718296,2026-12-18,NBA,2026,Washington Wizards,New York Knicks,108,105,False
+21718297,2026-12-18,NBA,2026,Boston Celtics,Utah Jazz,144,129,False
+21718299,2026-12-18,NBA,2026,Brooklyn Nets,Orlando Magic,97,101,False
+21718300,2026-12-18,NBA,2026,Detroit Pistons,Cleveland Cavaliers,118,109,False
+21718301,2026-12-18,NBA,2026,Toronto Raptors,Golden State Warriors,115,112,False
+21718302,2026-12-18,NBA,2026,Memphis Grizzlies,Houston Rockets,104,131,False
+21718303,2026-12-18,NBA,2026,Milwaukee Bucks,Phoenix Suns,113,119,False
+21718304,2026-12-18,NBA,2026,Minnesota Timberwolves,Los Angeles Lakers,116,131,False
+21718305,2026-12-18,NBA,2026,New Orleans Pelicans,Sacramento Kings,112,123,False
+21718306,2026-12-18,NBA,2026,San Antonio Spurs,Chicago Bulls,107,111,False
 2026020559,2026-12-18,NHL,20262027,Buffalo Sabres,Montréal Canadiens,4,3,False
 2026020560,2026-12-18,NHL,20262027,Ottawa Senators,Chicago Blackhawks,1,5,True
 2026020561,2026-12-18,NHL,20262027,New York Rangers,Nashville Predators,1,5,False
@@ -3461,6 +4016,12 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020564,2026-12-18,NHL,20262027,Minnesota Wild,Anaheim Ducks,3,2,False
 2026020565,2026-12-18,NHL,20262027,Colorado Avalanche,Carolina Hurricanes,3,4,False
 2026020566,2026-12-18,NHL,20262027,Vegas Golden Knights,New York Islanders,2,3,False
+21718307,2026-12-19,NBA,2026,Charlotte Hornets,Portland Trail Blazers,108,119,False
+21718308,2026-12-19,NBA,2026,Atlanta Hawks,Orlando Magic,99,91,False
+21718309,2026-12-19,NBA,2026,Dallas Mavericks,Chicago Bulls,128,107,False
+21718310,2026-12-19,NBA,2026,Denver Nuggets,Los Angeles Lakers,106,114,False
+401873125,2026-12-19,NFL,2026,Philadelphia Eagles,Seattle Seahawks,17,25,False
+401873126,2026-12-19,NFL,2026,Buffalo Bills,Chicago Bears,34,28,False
 2026020567,2026-12-19,NHL,20262027,New Jersey Devils,Boston Bruins,5,2,False
 2026020568,2026-12-19,NHL,20262027,Florida Panthers,Calgary Flames,4,1,False
 2026020569,2026-12-19,NHL,20262027,Edmonton Oilers,Utah Mammoth,3,2,False
@@ -3470,4 +4031,3 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020573,2026-12-19,NHL,20262027,Minnesota Wild,Montréal Canadiens,3,4,False
 2026020574,2026-12-19,NHL,20262027,Winnipeg Jets,Dallas Stars,4,2,False
 2026020575,2026-12-19,NHL,20262027,Vancouver Canucks,San Jose Sharks,1,2,False
-2026020577,2026-12-20,NHL,20262027,Chicago Blackhawks,Ottawa Senators,0,2,True

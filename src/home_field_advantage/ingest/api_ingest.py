@@ -2,12 +2,15 @@ from __future__ import annotations
 
 import csv
 import json
-from dataclasses import dataclass
+import time
+from dataclasses import dataclass, replace
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any, Callable
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
 import os
 
 
@@ -20,6 +23,16 @@ class APISource:
     query: dict[str, str] | None = None
     adapter: str | None = None
     paginated: bool = False
+
+
+# First month of each league's season; earlier months belong to last year's season.
+_SEASON_START_MONTH = {"nfl": 8, "nba": 10, "mlb": 1}
+
+
+def current_season(league: str, today: date | None = None) -> int:
+    """Season label (its starting year) in progress, or most recently finished, on ``today``."""
+    today = today or date.today()
+    return today.year if today.month >= _SEASON_START_MONTH.get(league.lower(), 1) else today.year - 1
 
 
 def _with_query(url: str, query: dict[str, str] | None) -> str:
@@ -40,11 +53,17 @@ def _headers(token_env: str | None) -> dict[str, str]:
 
 def _fetch_url(url: str, token_env: str | None) -> bytes:
     request = Request(url=url, headers=_headers(token_env))
-    try:
-        with urlopen(request, timeout=30) as response:
-            return response.read()
-    except (HTTPError, URLError, TimeoutError) as exc:
-        raise RuntimeError(f"Failed to fetch {url}: {exc}") from exc
+    for attempt in range(6):
+        try:
+            with urlopen(request, timeout=30) as response:
+                return response.read()
+        except (HTTPError, URLError, TimeoutError) as exc:
+            # BallDontLie's free tier allows 5 requests a minute.
+            if isinstance(exc, HTTPError) and exc.code == 429 and attempt < 5:
+                time.sleep(20)
+                continue
+            raise RuntimeError(f"Failed to fetch {url}: {exc}") from exc
+    raise AssertionError("unreachable")
 
 
 # --- Adapters: transform each API's JSON response → canonical list[dict] ---
@@ -78,8 +97,10 @@ def _adapt_nhl_api_web(raw_bytes: bytes) -> list[dict[str, Any]]:
     records: list[dict[str, Any]] = []
     for day in payload.get("gameWeek", []):
         for game in day.get("games", []):
-            if game.get("gameState") in ("FUT", "PRE"):
-                continue  # not yet played
+            if game.get("gameState") not in ("FINAL", "OFF"):
+                continue  # not finished: scheduled, or still being played
+            if game.get("gameType") not in (2, 3):
+                continue  # regular season and playoffs only, like the other leagues
             home = game.get("homeTeam", {})
             away = game.get("awayTeam", {})
             home_score = home.get("score")
@@ -114,6 +135,8 @@ def _adapt_nba_balldontlie(raw_bytes: bytes) -> list[dict[str, Any]]:
     payload = json.loads(raw_bytes.decode("utf-8"))
     records: list[dict[str, Any]] = []
     for game in payload.get("data", []):
+        if game.get("status") != "Final":
+            continue  # unplayed games are listed with a 0-0 score
         home_score = game.get("home_team_score")
         away_score = game.get("visitor_team_score")
         if home_score is None or away_score is None:
@@ -131,9 +154,15 @@ def _adapt_nba_balldontlie(raw_bytes: bytes) -> list[dict[str, Any]]:
     return records
 
 
-def _nba_has_next_page(raw_bytes: bytes) -> bool:
-    payload = json.loads(raw_bytes.decode("utf-8"))
-    return bool(payload.get("meta", {}).get("next_page"))
+def _nba_next_cursor(raw_bytes: bytes) -> str | None:
+    cursor = json.loads(raw_bytes.decode("utf-8")).get("meta", {}).get("next_cursor")
+    return str(cursor) if cursor else None
+
+
+def _us_date(utc_timestamp: str) -> str:
+    """ESPN times are UTC, which puts night games on the next day."""
+    when = datetime.fromisoformat(utc_timestamp.replace("Z", "+00:00"))
+    return when.astimezone(ZoneInfo("America/New_York")).date().isoformat()
 
 
 def _adapt_nfl_espn(raw_bytes: bytes) -> list[dict[str, Any]]:
@@ -141,6 +170,8 @@ def _adapt_nfl_espn(raw_bytes: bytes) -> list[dict[str, Any]]:
     payload = json.loads(raw_bytes.decode("utf-8"))
     records: list[dict[str, Any]] = []
     for event in payload.get("events", []):
+        if not event.get("status", {}).get("type", {}).get("completed"):
+            continue  # unplayed games are listed with a 0-0 score
         season_year = str(event.get("season", {}).get("year", ""))
         for comp in event.get("competitions", []):
             neutral = comp.get("neutralSite", False)
@@ -153,7 +184,7 @@ def _adapt_nfl_espn(raw_bytes: bytes) -> list[dict[str, Any]]:
                 continue  # game not yet played
             records.append({
                 "game_id": str(event["id"]),
-                "date": comp["date"][:10],
+                "date": _us_date(comp["date"]),
                 "season": season_year,
                 "home_team": home.get("team", {}).get("displayName", ""),
                 "away_team": away.get("team", {}).get("displayName", ""),
@@ -236,24 +267,62 @@ def _fetch_paginated(
     source: APISource,
     adapter_fn: Callable[[bytes], list[dict[str, Any]]],
 ) -> list[dict[str, Any]]:
-    """Fetch all pages from a BallDontLie-style paginated API."""
+    """Fetch all pages from a BallDontLie-style cursor-paginated API."""
     all_records: list[dict[str, Any]] = []
-    page = 1
+    query = dict(source.query or {})
     while True:
-        query = dict(source.query or {})
-        query["page"] = str(page)
         url = _with_query(source.url, query)
         raw_bytes = _fetch_url(url, source.token_env)
         records = adapter_fn(raw_bytes)
         all_records.extend(records)
-        if not _nba_has_next_page(raw_bytes):
+        cursor = _nba_next_cursor(raw_bytes)
+        if cursor is None:
             break
-        page += 1
+        query["cursor"] = cursor
     return all_records
+
+
+# ESPN rejects date ranges, so a season is read one week at a time: (season type, last week).
+_NFL_WEEKS = ((2, 18), (3, 5))  # regular season, playoffs
+
+
+def _fetch_nfl_weeks(
+    source: APISource,
+    adapter_fn: Callable[[bytes], list[dict[str, Any]]],
+) -> list[dict[str, Any]]:
+    records: list[dict[str, Any]] = []
+    for season_type, last_week in _NFL_WEEKS:
+        for week in range(1, last_week + 1):
+            query = {**(source.query or {}), "seasontype": str(season_type), "week": str(week)}
+            records.extend(adapter_fn(_fetch_url(_with_query(source.url, query), source.token_env)))
+    return records
+
+
+def _latest_stored_date(output_file: Path, season: int) -> date | None:
+    if not output_file.exists():
+        return None
+    with output_file.open(newline="", encoding="utf-8") as handle:
+        dates = [r["date"] for r in csv.DictReader(handle) if r["season"] == str(season)]
+    return date.fromisoformat(max(dates)) if dates else None
+
+
+def _resolve_query(source: APISource, output_file: Path, today: date) -> dict[str, str] | None:
+    """Fill in ``{season}``; for paginated sources, ask only for days not stored yet."""
+    if not source.query:
+        return source.query
+    season = current_season(source.league, today)
+    query = {k: v.replace("{season}", str(season)) for k, v in source.query.items()}
+    if source.paginated:
+        query["end_date"] = today.isoformat()
+        latest = _latest_stored_date(output_file, season)
+        if latest:  # re-read a week, in case a score was late or corrected
+            query["start_date"] = (latest - timedelta(days=7)).isoformat()
+    return query
 
 
 def fetch_api_source(source: APISource, raw_dir: Path) -> Path:
     output_file = raw_dir / f"{source.league.lower()}_games.csv"
+    source = replace(source, query=_resolve_query(source, output_file, date.today()))
 
     if source.adapter and source.format.lower() == "json":
         adapter_fn = _ADAPTERS.get(source.adapter)
@@ -262,6 +331,8 @@ def fetch_api_source(source: APISource, raw_dir: Path) -> Path:
 
         if source.paginated:
             records = _fetch_paginated(source, adapter_fn)
+        elif source.adapter == "nfl_espn":
+            records = _fetch_nfl_weeks(source, adapter_fn)
         else:
             url = _with_query(source.url, source.query)
             raw_bytes = _fetch_url(url, source.token_env)
