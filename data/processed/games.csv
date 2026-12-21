@@ -4031,3 +4031,34 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020573,2026-12-19,NHL,20262027,Minnesota Wild,Montréal Canadiens,3,4,False
 2026020574,2026-12-19,NHL,20262027,Winnipeg Jets,Dallas Stars,4,2,False
 2026020575,2026-12-19,NHL,20262027,Vancouver Canucks,San Jose Sharks,1,2,False
+21718311,2026-12-20,NBA,2026,Brooklyn Nets,Washington Wizards,105,102,False
+21718312,2026-12-20,NBA,2026,Toronto Raptors,Houston Rockets,108,106,False
+21718313,2026-12-20,NBA,2026,Memphis Grizzlies,Phoenix Suns,96,105,False
+21718314,2026-12-20,NBA,2026,Cleveland Cavaliers,Utah Jazz,119,115,False
+21718315,2026-12-20,NBA,2026,Miami Heat,Sacramento Kings,119,107,False
+21718316,2026-12-20,NBA,2026,Atlanta Hawks,Oklahoma City Thunder,110,120,False
+21718317,2026-12-20,NBA,2026,New Orleans Pelicans,San Antonio Spurs,96,109,False
+21718318,2026-12-20,NBA,2026,Boston Celtics,Detroit Pistons,118,115,False
+21718319,2026-12-20,NBA,2026,Milwaukee Bucks,Golden State Warriors,101,116,False
+21718320,2026-12-20,NBA,2026,LA Clippers,Indiana Pacers,124,132,False
+401873127,2026-12-20,NFL,2026,Washington Commanders,Atlanta Falcons,21,22,False
+401873128,2026-12-20,NFL,2026,Pittsburgh Steelers,Baltimore Ravens,13,13,False
+401873129,2026-12-20,NFL,2026,Carolina Panthers,Cincinnati Bengals,45,20,False
+401873130,2026-12-20,NFL,2026,New York Giants,Cleveland Browns,21,13,False
+401873131,2026-12-20,NFL,2026,Tennessee Titans,Indianapolis Colts,20,14,False
+401873132,2026-12-20,NFL,2026,Houston Texans,Jacksonville Jaguars,10,16,False
+401873133,2026-12-20,NFL,2026,Green Bay Packers,Miami Dolphins,28,7,False
+401873134,2026-12-20,NFL,2026,Tampa Bay Buccaneers,New Orleans Saints,20,32,False
+401873135,2026-12-20,NFL,2026,Arizona Cardinals,New York Jets,14,35,False
+401873136,2026-12-20,NFL,2026,Los Angeles Rams,Dallas Cowboys,30,23,False
+401873137,2026-12-20,NFL,2026,Las Vegas Raiders,Denver Broncos,30,31,False
+401873138,2026-12-20,NFL,2026,Minnesota Vikings,Detroit Lions,24,27,False
+2026020576,2026-12-20,NHL,20262027,Boston Bruins,Philadelphia Flyers,1,4,False
+2026020577,2026-12-20,NHL,20262027,Chicago Blackhawks,Ottawa Senators,2,5,True
+2026020578,2026-12-20,NHL,20262027,Detroit Red Wings,Tampa Bay Lightning,4,1,False
+2026020579,2026-12-20,NHL,20262027,Buffalo Sabres,Los Angeles Kings,5,2,False
+2026020580,2026-12-20,NHL,20262027,Winnipeg Jets,Dallas Stars,3,5,False
+2026020581,2026-12-20,NHL,20262027,New Jersey Devils,Nashville Predators,2,3,False
+2026020582,2026-12-20,NHL,20262027,New York Islanders,New York Rangers,4,3,False
+2026020583,2026-12-20,NHL,20262027,Edmonton Oilers,Anaheim Ducks,3,2,False
+2026020584,2026-12-20,NHL,20262027,Colorado Avalanche,Seattle Kraken,5,4,False
