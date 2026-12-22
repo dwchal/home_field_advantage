@@ -4062,3 +4062,19 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020582,2026-12-20,NHL,20262027,New York Islanders,New York Rangers,4,3,False
 2026020583,2026-12-20,NHL,20262027,Edmonton Oilers,Anaheim Ducks,3,2,False
 2026020584,2026-12-20,NHL,20262027,Colorado Avalanche,Seattle Kraken,5,4,False
+21718321,2026-12-21,NBA,2026,Charlotte Hornets,Philadelphia 76ers,107,96,False
+21718322,2026-12-21,NBA,2026,Cleveland Cavaliers,New York Knicks,107,100,False
+21718324,2026-12-21,NBA,2026,Orlando Magic,Sacramento Kings,136,103,False
+21718325,2026-12-21,NBA,2026,Brooklyn Nets,Portland Trail Blazers,112,95,False
+21718326,2026-12-21,NBA,2026,Miami Heat,Chicago Bulls,128,122,False
+21718327,2026-12-21,NBA,2026,Minnesota Timberwolves,Phoenix Suns,113,119,False
+21718328,2026-12-21,NBA,2026,New Orleans Pelicans,Memphis Grizzlies,90,102,False
+21718329,2026-12-21,NBA,2026,San Antonio Spurs,Milwaukee Bucks,118,103,False
+21718330,2026-12-21,NBA,2026,Los Angeles Lakers,Indiana Pacers,109,108,False
+21718331,2026-12-21,NBA,2026,LA Clippers,Denver Nuggets,88,126,False
+401873139,2026-12-21,NFL,2026,Kansas City Chiefs,New England Patriots,20,23,False
+2026020585,2026-12-21,NHL,20262027,Toronto Maple Leafs,Washington Capitals,0,3,False
+2026020586,2026-12-21,NHL,20262027,Florida Panthers,St. Louis Blues,5,7,False
+2026020587,2026-12-21,NHL,20262027,Philadelphia Flyers,Columbus Blue Jackets,3,4,False
+2026020588,2026-12-21,NHL,20262027,Vancouver Canucks,Utah Mammoth,5,1,False
+2026020589,2026-12-21,NHL,20262027,Vegas Golden Knights,Carolina Hurricanes,4,1,False
