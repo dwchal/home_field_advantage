@@ -4092,3 +4092,18 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020598,2026-12-22,NHL,20262027,Minnesota Wild,Los Angeles Kings,3,9,False
 2026020599,2026-12-22,NHL,20262027,Seattle Kraken,San Jose Sharks,2,5,False
 2026020600,2026-12-22,NHL,20262027,Anaheim Ducks,Vegas Golden Knights,3,1,False
+21718335,2026-12-23,NBA,2026,Atlanta Hawks,Detroit Pistons,129,102,False
+21718336,2026-12-23,NBA,2026,Orlando Magic,Charlotte Hornets,114,129,False
+21718337,2026-12-23,NBA,2026,Washington Wizards,Cleveland Cavaliers,112,125,False
+21718338,2026-12-23,NBA,2026,Boston Celtics,Portland Trail Blazers,107,104,False
+21718339,2026-12-23,NBA,2026,Brooklyn Nets,San Antonio Spurs,90,94,False
+21718340,2026-12-23,NBA,2026,Miami Heat,Chicago Bulls,110,143,False
+21718341,2026-12-23,NBA,2026,New York Knicks,Utah Jazz,114,127,False
+21718342,2026-12-23,NBA,2026,Philadelphia 76ers,Houston Rockets,97,124,False
+21718343,2026-12-23,NBA,2026,Memphis Grizzlies,Toronto Raptors,141,104,False
+21718344,2026-12-23,NBA,2026,Milwaukee Bucks,Minnesota Timberwolves,96,104,False
+21718345,2026-12-23,NBA,2026,New Orleans Pelicans,Oklahoma City Thunder,98,108,False
+21718346,2026-12-23,NBA,2026,Phoenix Suns,Indiana Pacers,82,111,False
+21718347,2026-12-23,NBA,2026,Los Angeles Lakers,Denver Nuggets,110,132,False
+21718348,2026-12-23,NBA,2026,Sacramento Kings,Dallas Mavericks,111,117,False
+21718349,2026-12-23,NBA,2026,LA Clippers,Golden State Warriors,114,109,False
