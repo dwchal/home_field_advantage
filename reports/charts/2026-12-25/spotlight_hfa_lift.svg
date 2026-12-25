@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="system-ui, -apple-system, sans-serif" font-size="12">
+<rect width="760" height="360" fill="white"/>
+<text x="380.0" y="22" text-anchor="middle" font-size="16" font-weight="600">Home Win % minus Away Win % (Spotlight Teams)</text>
+<rect x="450.0" y="46.2" width="250.0" height="29.0" fill="#2ca02c"/>
+<text x="192" y="64.7" text-anchor="end" fill="#333">Pittsburgh Steelers (NFL)</text>
+<text x="704.0" y="64.7" text-anchor="start" fill="#333">+69.0%</text>
+<rect x="450.0" y="87.6" width="35.1" height="29.0" fill="#2ca02c"/>
+<text x="192" y="106.1" text-anchor="end" fill="#333">Pittsburgh Penguins (NHL)</text>
+<text x="489.1" y="106.1" text-anchor="start" fill="#333">+9.7%</text>
+<rect x="450.0" y="129.1" width="31.3" height="29.0" fill="#2ca02c"/>
+<text x="192" y="147.6" text-anchor="end" fill="#333">Minnesota Twins (MLB)</text>
+<text x="485.3" y="147.6" text-anchor="start" fill="#333">+8.6%</text>
+<rect x="450.0" y="170.5" width="26.8" height="29.0" fill="#2ca02c"/>
+<text x="192" y="189.0" text-anchor="end" fill="#333">Pittsburgh Pirates (MLB)</text>
+<text x="480.8" y="189.0" text-anchor="start" fill="#333">+7.4%</text>
+<rect x="432.6" y="211.9" width="17.4" height="29.0" fill="#d62728"/>
+<text x="192" y="230.4" text-anchor="end" fill="#333">Minnesota Wild (NHL)</text>
+<text x="428.6" y="230.4" text-anchor="end" fill="#333">-4.8%</text>
+<rect x="406.9" y="253.4" width="43.1" height="29.0" fill="#d62728"/>
+<text x="192" y="271.9" text-anchor="end" fill="#333">Minnesota Vikings (NFL)</text>
+<text x="402.9" y="271.9" text-anchor="end" fill="#333">-11.9%</text>
+<rect x="378.5" y="294.8" width="71.5" height="29.0" fill="#d62728"/>
+<text x="192" y="313.3" text-anchor="end" fill="#333">Minnesota Timberwolves (NBA)</text>
+<text x="374.5" y="313.3" text-anchor="end" fill="#333">-19.7%</text>
+<line x1="450.0" y1="40" x2="450.0" y2="330" stroke="#444"/>
+</svg>
