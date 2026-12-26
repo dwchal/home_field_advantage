@@ -4108,3 +4108,11 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 21718348,2026-12-23,NBA,2026,Sacramento Kings,Dallas Mavericks,111,117,False
 21718349,2026-12-23,NBA,2026,LA Clippers,Golden State Warriors,114,109,False
 401873140,2026-12-24,NFL,2026,Philadelphia Eagles,Houston Texans,13,17,False
+21717864,2026-12-25,NBA,2026,New York Knicks,San Antonio Spurs,91,93,False
+21717865,2026-12-25,NBA,2026,Boston Celtics,Miami Heat,131,85,False
+21717866,2026-12-25,NBA,2026,Los Angeles Lakers,Philadelphia 76ers,104,126,False
+21717867,2026-12-25,NBA,2026,Minnesota Timberwolves,Oklahoma City Thunder,107,114,False
+21717868,2026-12-25,NBA,2026,Golden State Warriors,Denver Nuggets,108,116,False
+401873141,2026-12-25,NFL,2026,Chicago Bears,Green Bay Packers,21,19,False
+401873142,2026-12-25,NFL,2026,Denver Broncos,Buffalo Bills,20,24,False
+401873143,2026-12-25,NFL,2026,Seattle Seahawks,Los Angeles Rams,20,13,False
