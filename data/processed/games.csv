@@ -4226,3 +4226,14 @@ game_id,date,league,season,home_team,away_team,home_score,away_score,neutral_sit
 2026020647,2026-12-31,NHL,20262027,Utah Mammoth,Colorado Avalanche,2,1,True
 2026020648,2026-12-31,NHL,20262027,Calgary Flames,Winnipeg Jets,5,2,False
 2026020649,2026-12-31,NHL,20262027,Dallas Stars,New York Rangers,4,5,False
+21718407,2027-01-01,NBA,2026,Washington Wizards,San Antonio Spurs,101,120,False
+21718408,2027-01-01,NBA,2026,Detroit Pistons,Orlando Magic,119,104,False
+21718409,2027-01-01,NBA,2026,Toronto Raptors,LA Clippers,130,95,False
+21718410,2027-01-01,NBA,2026,Milwaukee Bucks,Philadelphia 76ers,101,113,False
+21718411,2027-01-01,NBA,2026,Houston Rockets,Dallas Mavericks,104,114,False
+21718412,2027-01-01,NBA,2026,Utah Jazz,Boston Celtics,107,121,False
+2026020650,2027-01-01,NHL,20262027,Nashville Predators,Florida Panthers,4,3,False
+2026020651,2027-01-01,NHL,20262027,Chicago Blackhawks,Boston Bruins,3,2,False
+2026020652,2027-01-01,NHL,20262027,Anaheim Ducks,New Jersey Devils,3,1,False
+2026020653,2027-01-01,NHL,20262027,San Jose Sharks,Philadelphia Flyers,1,2,False
+2026020654,2027-01-01,NHL,20262027,Pittsburgh Penguins,Minnesota Wild,2,5,False
